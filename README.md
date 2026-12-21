@@ -1,45 +1,49 @@
-# Gboard特殊符号中文字典 (Gboard Chinese Dictionary)
+<div align="center">
 
-这是一个专为 Gboard (Google 键盘) 中文拼音用户设计的增强字典。
+# 谷歌键盘（Gboard）中文符号词库
 
-它解决了 Gboard 中文模式下特殊符号输入困难的问题，让你可以像使用搜狗/百度输入法一样，通过拼音快速打出各种符号。
+用拼音输入特殊符号。输入 `sheshidu` 或 `ssd`，在候选栏里选择 **℃**。
 
-## ✨ 特性 (Features)
+**[下载 1.0 版词库（压缩包）](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/download/v1.0/PersonalDictionary-7756105208736891092.zip)**　·　[导入方法](#导入方法)　·　[常用符号](#常用符号)　·　[历史版本](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases)
 
-* **覆盖全面**：包含约 1000+ 个常用符号。
-    * 希腊字母 (α, β, Ω...)
-    * 数学与集合符号 (∑, ∫, ∪, ⊥...)
-    * 常用箭头 (→, ➽, ↺...)
-    * 货币符号 (₿, ฿, ₪...)
-    * IPA 英语音标 (ə, æ, ʃ...)
-    * CJK 特殊字符与生僻字结构 (々, ㊊, ⿰, ⿱...)
-* **四维触发逻辑**：大部分符号支持 4 种输入方式，不再为了记快捷键而头秃。
-    * **全拼**：输入 `weifen` → ∂
-    * **缩写**：输入 `wf` → ∂
-    * **首字**：输入 `wei` → ∂
-    * **语义/通用词**：输入 `fu` (符号) → ∂
+</div>
 
-## 📥 下载 (Download)
+## 导入方法
 
-请点击右侧的 [Releases](https://github.com/hoyotao/Gboard-zh-CN-Dictionary/releases) 下载最新的 `.zip` 文件。
+1. 用手机下载上方的词库压缩包，保留 `.zip` 格式，无需解压。
+2. 打开谷歌键盘设置，依次选择 **词典 → 个人词典 → 中文**。
+3. 点击右上角的 **⋮**，选择 **导入**，再选中刚下载的压缩包。
+4. 导入完成后，切换到中文拼音键盘，输入 `youjiantou`，看看候选栏中是否出现 **→**。
 
-## 🚀 如何安装 (How to Import)
+> 请下载上方的词库压缩包。仓库打包下载的文件还包含说明文档，不能直接作为词库导入。
 
-1.  下载本项目的 `.zip` 压缩包到手机。
-2.  打开 Gboard **设置 (Settings)** -> **词典 (Dictionary)**。
-3.  选择 **个人词典 (Personal dictionary)** -> **中文 (Chinese)**。
-4.  点击右上角的三个点 **...** -> **导入 (Import)**。
-5.  选择刚才下载的 `.zip` 文件。
-6.  等待显示 "Import finished" 即可。
+## 常用符号
 
-## 🤝 贡献 (Contributing)
+| 符号 | 名称 | 全拼 | 简码 |
+| :---: | --- | --- | --- |
+| ℃ | 摄氏度 | `sheshidu` | `ssd` |
+| ¥ | 人民币 | `renminbi` | `rmb` |
+| € | 欧元 | `ouyuan` | `oy` |
+| ← | 左箭头 | `zuojiantou` | `zjt` |
+| → | 右箭头 | `youjiantou` | `yjt` |
+| ≈ | 约等于 | `yuedengyu` | `ydy` |
+| ≠ | 不等于 | `budengyu` | `bdy` |
+| √ | 根号 | `genhao` | `gh` |
+| ∞ | 无穷大 | `wuqiongda` | `wqd` |
+| π | 圆周率 | `yuanzhoulv` | `pai` |
+| ★ | 五角星 | `wujiaoxing` | `wjx` |
+| ♥ | 爱心 | `aixin` | `ax` |
 
-如果你发现有缺失的符号，欢迎提交 Issue 或 Pull Request。
-字典格式请严格遵守：
-`Shortcut` + `Tab` + `Word` + `Tab` + `zh-CN`
+同一个简码可能对应多个符号。例如，乘号 **×** 和除号 **÷** 都可以用 `ch` 输入。想缩小候选范围，可以分别输入 `chenghao` 和 `chuhao`。
 
-## 📄 协议 (License)
+## 词库与贡献
 
-本项目采用 [MIT License](LICENSE) 开源协议。
+1.0 版收录 **1,199 条快捷码映射**，对应 **312 种不同的输出内容**（含空格）。同一个符号可以有多个快捷码。
 
-协力：Gemini 3 Pro。以上皆为Gemini生成。目前的版本姑且能用，大家可以直接根据这个1基础版本稍作修改，然后直接提交分支，供更多人使用。不用提交议题，我暂时不想再折腾这玩意儿。
+欢迎在现有词库的基础上修改并提交合并请求。编辑压缩包内的 `dictionary.txt` 时，请保留文件头和原有列顺序，各列用制表符分隔。
+
+| 快捷码 | 输出内容 | 语言标记 | 词性标记 |
+| --- | --- | --- | --- |
+| `ssd` | ℃ | `zh-CN` | 留空 |
+
+初版词库由谷歌双子座（Gemini 3 Pro）生成。项目采用[麻省理工学院许可证（MIT）](LICENSE)。
