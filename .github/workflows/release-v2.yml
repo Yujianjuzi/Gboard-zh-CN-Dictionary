@@ -1,0 +1,31 @@
+name: 发布中文符号词库 2.0
+on:
+  push:
+    branches: [release/v2.0]
+    paths: ['.github/workflows/release-v2.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5a2c7bb09145d4c5867fb314b9331d501c4ba6f2
+          persist-credentials: false
+      - name: 发布已校验的词库及查询表
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/说明.md" <<'EOF'
+          综合版收录 9,852 种字符及组合，共 80,567 条词条。包含全部 214 个康熙部首和 19 个构字描述字符。每种输出都有不超过 10 个字母的独占码。
+
+          **建议下载 PersonalDictionary.zip**。也可选择精简版或按需下载分类包，避免重复导入。空格包可单独选用。请先备份个人词典，导入时保留压缩包格式。
+
+          [分类包和输入说明](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/tree/v2.0) · [历史版本](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/tag/v1.0)
+
+          已通过程序校验，未做手机导入测试。
+          EOF
+          gh release create v2.0 --target 5a2c7bb09145d4c5867fb314b9331d501c4ba6f2 --title '2.0 中文符号词库' --notes-file "$RUNNER_TEMP/说明.md" --latest 导入包/*.zip 导入包/分类/*.zip 预览/离线查询.html 预览/独占码速查.tsv 预览/简码.tsv
+          gh release view v2.0 --json assets,isDraft --jq 'select(.isDraft == false and (.assets|length)==24) | .assets[].name' | grep -Fx PersonalDictionary.zip
