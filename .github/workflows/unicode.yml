@@ -1,0 +1,27 @@
+name: 统一码更新检查
+on:
+  schedule:
+    - cron: '23 1 * * 1'
+  workflow_dispatch:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 核对统一码正式版
+        run: ./统一码.ps1 -Refresh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unicode-diff
+          path: 统一码差异-*.tsv
+          if-no-files-found: error
+      - name: 构建并校验词库
+        run: ./构建.ps1
+      - name: 提醒维护者审阅新版
+        run: |
+          $v=(Get-Content 统一码版本.json -Raw | ConvertFrom-Json).version
+          if(!(Test-Path "统一码差异-$v-$v.tsv")){throw '发现统一码新版本，请下载差异清单并审阅。'}
