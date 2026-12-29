@@ -362,7 +362,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ↴	xgdxyjt	xiaguaidexiangyoujiantou
 ↶	nszsbyjt	nishizhenshangbanyuanjiantou
 ↷	czuo	chongzuo sszsbyjt shunshizhenshangbanyuanjiantou
-⇧	dang	xskxjt shangdang huandangjian shangdangjian xiangshangkongxinjiantou
+⇧	dang	sdaj qhdxx xskxjt shangdang huandangjian shangdangjian shangdanganjian qiehuandaxiaoxie xiangshangkongxinjiantou
 ⇪	dxj	dxsd dxsdj daxiejian suodingjian wbdgdxskxjt daxiesuoding daxiesuodingjian weibudaigangdexiangshangkongxinjiantou
 ∅	kjh	kjfh kongji kongjihe kongjifuhao
 ∈	yssy	shuyu shuyuhao yuansushuyu
@@ -395,12 +395,12 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⊕	mej	qjh zhihe moerjia quanjia quanjiahao daiyuanquanjiahao
 ⊙	yxin	dyqdysf yuanxin quandian daiyuanquandianyunsuanfu
 ⊥	ddz	chui czfh hengjia diyuansu chuizhiyu daodingzi zhengjiao chuizhifuhao
-⌘	mlj	mingling hualianjian zhilingjian minglingjian
-⌥	xxj	xzj xuanzejian xuanxiangjian
-⌦	xysc	shanchujian xiangyoushanchu
-⌫	tgj	xzsc tuige tuigejian xiangzuoshanchu
-⎋	tuicj	tuichujian
-⏎	hcj	hui huichejian fanhuifuhao huanhangjian
+⌘	mlj	pgj pgmlj mingling hualianjian pingguojian zhilingjian minglingjian pingguominglingjian
+⌥	xxj	xzj pgxxj xuanzejian xuanxiangjian pingguoxuanxiangjian
+⌦	xqsc	xysc shanchujian wangyoushan xiangyoushanchu xiangqianshanchu
+⌫	tgj	wzs htsc tgsc xzsc tuige tuigejian wangzuoshan tuigeshanchu houtuishanchu xiangzuoshanchu
+⎋	qxaj	tcaj tuicj tuichujian quxiaoanjian tuichuanjian
+⏎	hcj	hui hcaj qraj huichejian fanhuifuhao huanhangjian huicheanjian querenanjian
 ⏻	kjj	dyfh kaiguan dianyuan kaijijian dianyuanjian dianyuanfuhao
 ①	yqy	dqszy quanyi yuanquanyi daiquanshuziyi
 ②	dqsze	quaner daiquanshuzier
@@ -426,15 +426,15 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 □	kxf	kxfk kxfx kxzfx kongxinfang kongxinfangkuai kongxinfangxing kongxinzhengfangxing
 ▲	sxs	sxsj sxxssj shixinsanjiao shixinxiangshangsanjiao
 △	kxs	kxsj sjxfh kxxssj kongxinsanjiao jihesanjiaoxing sanjiaoxingfuhao kongxinzhengsanjiao kongxinxiangshangsanjiao
-○	byq	kxyq baiyuanquan kongxinyuanquan kongxinyuanfuhao
+○	byq	kxyq kxdxk wxzyq baiyuanquan kongxinyuanquan kongxinyuanfuhao kongxindanxuankuang weixuanzhongyuanquan
 ●	hyd	sxyq shixinyuan heiyuandian shixinyuanquan
 ☀	tywzfh	taiyangwenzifuhao
 ☁	ywzfh	yunduo yunwenzifuhao
 ☂	sanwzfh	sanwenzifuhao
 ★	sxx	sxwx sxwjx shixinxing shixinwuxing shixinwujiaoxing
 ☆	kwj	kxx kxwx kxwjx kongwujiao kongxinxing kongxinwuxing kongxinwujiaoxing
-☑	ygx	gxkwzfh duikuang yigouxuan xuanzhongkuang gouxuankuangwenzifuhao
-☒	cxk	dck chakuang dachakuang chaxuankuang
+☑	dgk	ygx yxz fkdg gxfk fxkyxz gxkwzfh duikuang yigouxuan duigoukuang yixuanzhong fangkuanggou fangkuangdagou xuanzhongkuang gouxuanfangkuang fuxuankuangyixuanzhong gouxuankuangwenzifuhao
+☒	chk	cxk dck cxfk fkdc chakuang dachakuang chahaokuang chaxuankuang fangkuangdacha chaxuanfangkuang
 ☚	sxxzsz	shixinxiangzuoshizhi
 ☛	sxxysz	shixinxiangyoushizhi
 ☠	klwzfh	kulouwenzifuhao
@@ -449,7 +449,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ♣	mhwzfh	meihuawenzifuhao
 ♥	hong	hongtaowenzifuhao
 ♦	fpwzfh	fangpianwenzifuhao
-✔	dgfh	ghwzfh duigoufuhao gouhaowenzifuhao
+✔	cdg	dgfh hsdg ghwzfh cuduigou duigoufuhao heiseduigou gouhaowenzifuhao
 ✖	cwzfh	cuchahao chengwenzifuhao
 ❄	xhwzfh	xuehuawenzifuhao
 ❶	hqy	hqszy heiquanyi zsfbdqszy heiquanshuziyi zhuangshifanbaidaiquanshuziyi
@@ -820,7 +820,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⩍	bhjjdcx	bihejiaojidaichenxian
 ⩎	sfxjj	shuangfangxingjiaoji
 ⩏	sfxbj	shuangfangxingbingji
-⩐	bbfsj	bhbjdcxhpzcj bibingfensuiji bihebingjidaichenxianhepengzhuangchengji
+⩐	bbfsj	dcxbbyfsj bibingfensuiji daichenxianbibingyufensuiji
 ⩑	ljysjd	luojiyushangjiadian
 ⩒	ljhsjd	luojihuoshangjiadian
 ⩓	sljy	shuangluojiyu
@@ -1654,7 +1654,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ↮	dscxdzyjt	daishanchuxiandezuoyoujiantou
 ↯	xxjcxjt	xiangxiajuchixingjiantou
 ↳	xyxw	tcydxxjt xiangyouxiawan touchaoyoudexiangxiajiantou
-↵	hcf	hhf zgdxxjt huichefu huanhangfu zuoguaidexiangxiajiantou
+↵	hcf	hhf hchh hhjt zgdxxjt huichefu huanhangfu huichehuanhang huanhangjiantou zuoguaidexiangxiajiantou
 ↸	czsjtl	zxcgdxbjt changzuoshangjiantoulei zhixiangchanggangdexibeijiantou
 ↹	sxzbiao	shuangxiangzhibiao smstdgdxzjtxmstdgdxyjt shangmianshitoudaigangdexiangzuojiantouxiamianshitoudaigangdexiangyoujiantou
 ↺	zuox	zuoxuan nszkkyjt nishizhenkaikouyuanjiantou
@@ -2751,7 +2751,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ◆	shixzlx	shixinzhenglingxing
 ◇	kxlx	kongxinlingxing
 ◈	lzlx	bhsxlxdkxlx lingzhonglingxing baohanshixinlingxingdekongxinlingxing
-◉	yzhd	bhsxyqdkxyq yuanzhongheidian baohanshixinyuanquandekongxinyuanquan
+◉	yzhd	dxyxz yqzjyd bhsxyqdkxyq yuanzhongheidian danxuanyixuanzhong yuanquanzhongjianyoudian baohanshixinyuanquandekongxinyuanquan
 ◊	kxclx	kongxinchanglingxing
 ◌	xxyq	xuxianyuanquan
 ◍	dcztcfdyq	daichuizhitianchongfudeyuanquan
@@ -3108,10 +3108,10 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ☍	cxiang	chongxiang
 ☎	hszj	heisezuoji
 ☏	dhj	dianhuaji
-☐	kxk	wgx wxk weigouxuan weixuankuang kongxuankuang
+☐	kfk	kxk wgx wxk wxz wxzk kbfxk fxkwxz weigouxuan weixuankuang weixuanzhong kongfangkuang kongxuankuang weixuanzhongkuang kongbaifuxuankuang fuxuankuangweixuanzhong
 ☓	xsz	xieshizi
 ☔	yusbq	yusanbiaoqing
-☕	hkf	kafei reyin hekafei
+☕	hkf	kfb kafei reyin hekafei kafeibei
 ☖	kxjqp	kongxinjiangqipian
 ☗	sxjqp	shixinjiangqipian
 ☘	sycwzfh	sanyecaowenzifuhao
@@ -3270,7 +3270,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ⛑	bsztkwzfh	baishizitoukuiwenzifuhao
 ⛒	dqjccd	daiquanjiaochachedao
 ⛓	ltwzfh	liantiaowenzifuhao
-⛔	jztx	jinzhitongxing
+⛔	jrbz	jztx jinrubiaozhi jinzhitongxing
 ⛕	jtdxzx	jiaotidanxiangzuoxing
 ⛖	sxefxzfxjt	shixinerfangxiangzuofangxiangjiaotong
 ⛗	kxefxzfxjt	kongxinerfangxiangzuofangxiangjiaotong
@@ -3319,7 +3319,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ✂	jdwzfh	jiandaowenzifuhao
 ✃	xrjd	xiarenjiandao
 ✄	kxjd	kongxinjiandao
-✅	ghan	gouhaoanniu
+✅	ghan	lsdg lsgg shtg wcrw lvgou lvseduigou lvsegougou gouhaoanniu shenhetongguo wanchengrenwu
 ✆	dhwz	dianhuaweizhi
 ✇	cidai	
 ✈	fjwzfh	feijiwenzifuhao
@@ -3333,10 +3333,10 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ✐	kxqb	kongxinqianbi
 ✑	kxbj	kongxinbijian
 ✒	gbjwzfh	gangbijianwenzifuhao
-✓	dgjh	duigoujihao
+✓	xdg	dgjh xiduigou xiaoduigou duigoujihao
 ✕	chc	xichahao chenghaocha
-✗	xpch	xuanpiaochahao
-✘	cxpch	cuxuanpiaochahao
+✗	xpch	xicha xuanpiaochahao
+✘	cucha	cxpch cuxuanpiaochahao
 ✙	mbxlsz	miaobianxilashizi
 ✚	cxlsz	cuxilashizi
 ✛	kkzxsz	kaikouzhongxinshizi
@@ -3387,9 +3387,9 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ❉	qqfxh	qiqiufuxinghao
 ❊	bldflxjxh	baleidifuluoxuanjiangxinghao
 ❋	cbldflxjxh	cubaleidifuluoxuanjiangxinghao
-❌	chbq	chahaobiaoqing
+❌	btg	chbq cwts hsch hongcha butongguo cuowutishi hongsechahao chahaobiaoqing
 ❍	dyykxy	daiyinyingkongxinyuan
-❎	chann	chahaoanniu
+❎	lsch	chann lvcha lvsechahao chahaoanniu
 ❏	yxyfk	yxsddyykxfx youxiayingfangkuang youxiashuididaiyinyingkongxinfangxing
 ❐	ysyfk	yssddyykxfx youshangyingfangkuang youshangshuididaiyinyingkongxinfangxing
 ❑	yxdyykxfx	youxiadaiyinyingkongxinfangxing
@@ -5796,10 +5796,10 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 😃	hahbq	hahabiaoqing
 😄	dxbq	daxiaobiaoqing
 😁	xixi	ziya
-😆	xieyx	xieyanxiao
-😅	maohan	gangaxiao
-🤣	xdmddg	xiaodemandidagun
-😂	xkl	xiaokule
+😆	dxl	xieyx daxiaolian xieyanxiao
+😅	lhx	maohan hanxiao gangaxiao liuhanxiao
+🤣	xpl	xddg xdmddg xiaopale xiaodedagun xiaodemandidagun
+😂	xkl	xcyl xdll xiaokule xiaosile xiaochuyanlei xiaodaoliulei
 🙂	hehe	
 🙃	daol	daolian
 🫠	rh	ronghua
@@ -5815,20 +5815,20 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ☺️	wxbq	weixiaobiaoqing
 😚	xsqq	xiuseqinqin
 😙	wxqq	weixiaoqinqin
-🥲	xzdl	hldxl xiaozhongdailei hanleidexiaolian
+🥲	hlwx	xzdl hldxl hanleiweixiao xiaozhongdailei hanleidexiaolian
 😋	haochi	
 😛	tsbq	tushebiaoqing
 😜	dyts	danyantushe
 🤪	huaji	
 😝	myts	miyantushe
 🤑	fcbq	facaibiaoqing
-🤗	ybxl	yongbaoxiaolian
+🤗	bbl	ybxl baobaolian yongbaoxiaolian
 🤭	bushuo	touxiao
 🫢	zywz	zhengyanwuzui
 🫣	toukan	
-🤫	ajdl	anjingdelian
-🤔	kaolv	sikao yiwen xiangxiang xiangyixiang
-🫡	jingli	
+🤫	xds	ajdl baomi bieshuohua anjingdelian xiaodiansheng
+🤔	skz	kaolv sikao yiwen sikaozhong xiangxiang xiangyixiang
+🫡	mbl	sdl jingli zunming mingbaile shoudaola
 🤐	bizui	
 🤨	tm	tiaomei
 😐	lengmo	
@@ -5838,7 +5838,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 😶‍🌫️	mimang	
 😏	deyi	
 😒	bgx	bugaoxing
-🙄	fby	baiyan fanbaiyan
+🙄	fby	wyl fgby baiyan wuyule fanbaiyan fangebaiyan
 😬	zylz	ziyaliezui
 😮‍💨	huqi	
 🤥	shuohuang	
@@ -5849,7 +5849,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 😔	chensi	
 😪	daks	dakeshui kunbiaoqing
 🤤	liuks	liukoushui
-😴	szl	shuimian shuizhaole
+😴	szl	wal hhds wananla shuimian huhudashui shuizhaole
 🫩	yyd	youyandai
 😷	ganmao	
 🤒	fashao	
@@ -5864,7 +5864,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 😵‍💫	xyunl	xuanyunlian
 🤯	bzt	baozhatou
 🤠	nzml	niuzaimaolian
-🥳	jhxl	paidui juhuixiaolian
+🥳	pdl	jhxl paidui paiduilian juhuixiaolian
 🥸	wzdl	weizhuangdelian
 😎	mjxl	mojingxiaolian
 🤓	sdzl	shudaizilian
@@ -5879,23 +5879,23 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 😲	zjbq	zhenjingbiaoqing
 😳	lhbq	lianhongbiaoqing
 🫪	bxdl	bianxingdelian
-🥺	kqdl	kenqiudelian
-🥹	rzls	gandong renzhuleishui
+🥺	qql	klbb kqdl qiuqiule kelianbaba kenqiudelian
+🥹	gdk	rzls rzyl gandong gandongku renzhuyanlei renzhuleishui
 😦	a	
 😧	jdtk	jidutongku
 😨	hpbq	haipabiaoqing
 😰	lhan	lenghan
 😥	swdrszf	shiwangdanrushizhongfu
 😢	kubq	kubiaoqing
-😭	daku	fsdk fangshengdaku
+😭	dkl	daku fsdk llmm dakulian fangshengdaku leiliumanmian
 😱	xsl	xiasile
 😖	kunhuo	
 😣	tkbq	tongkubiaoqing
 😞	shiw	shiwang
-😓	hanbq	hanbiaoqing
+😓	hanbq	hanyan hanbiaoqing lenghanlian
 😩	lsl	leisile
-😫	leibq	leibiaoqing
-🥱	dahq	daheqian
+😫	leibq	leisi haolei leibiaoqing
+🥱	dahq	dghq daheqian fankunle dagehaqian
 😤	aoman	
 😡	nhzs	nuhuozhongshao
 😠	sqibq	shengqibiaoqing
@@ -5934,10 +5934,10 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 💕	lkx	liangkexin
 💟	xxzshi	xinxingzhuangshi
 ❣️	xthbq	xintanhaobiaoqing
-💔	xinsui	shilian
+💔	psdx	xinsui shilian xinsuile posuidexin
 ❤️‍🔥	hszx	huoshangzhixin
 ❤️‍🩹	xfssdxl	xiufushoushangdexinling
-❤️	hxinbq	hongxinbiaoqing
+❤️	hsax	hxinbq hongseaixin hongxinbiaoqing
 🩷	fhsdx	fenhongsedexin
 🧡	cxin	chengxin
 💛	hxin	huangxin
@@ -5964,7 +5964,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🗯️	fnhyqp	fennuhuayuqipao
 💭	nxhdqp	neixinhuodongqipao
 💤	szhao	shuizhao
-👋	baibai	huishou zaijian
+👋	hhs	xcj baibai huishou zaijian xiacijian huihuishou huitoujian
 🤚	lqdsb	liqideshoubei
 🖐️	shouz	shouzhang
 🖖	wkjsl	wakenjushouli
@@ -5974,7 +5974,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🫴	zxxsds	zhangxinxiangshangdeshou
 🫷	xzt	xiangzuotui
 🫸	xyt	xiangyoutui
-👌	hdss	haodeshoushi
+👌	kyd	mmb mwt hdss haode keyide meiwenti meimaobing haodeshoushi
 🤌	nszhi	nieshouzhi
 🤏	nhdss	niehedeshoushi
 ✌️	slssbq	shengli shenglishoushibiaoqing
@@ -5990,20 +5990,20 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 👇	fsszxxz	fanshoushizhixiangxiazhi
 ☝️	szxszbq	shizhixiangshangzhibiaoqing
 🫵	zxgczdsz	zhixiangguanchazhedeshizhi
-👍	mzxs	muzhi damuzhi muzhixiangshang
+👍	tbl	zbc mzxs muzhi damuzhi lihaile zanshang haoyangde taibangle zhenbucuo muzhixiangshang
 👎	cp	mzxx fandui chaping muzhixiangxia
 🫹	xzmz	xiangzuomuzhi
 🫺	xymz	xiangyoumuzhi
 👊	cq	chuquan
 🤛	czdqt	chaozuodequantou
 🤜	cydqt	chaoyoudequantou
-👏	guzhang	zhangsheng
+👏	gzhc	psjh guzhang zhangsheng guzhanghecai paishoujiaohao
 🙌	jss	jushuangshou
-🫶	zcxxdss	zuochengxinxingdeshuangshou
+🫶	ssbx	szbx zcxxdss shouzhibixin shuangshoubixin zuochengxinxingdeshuangshou
 👐	zkss	zhangkaishuangshou
 🤲	zxxstq	zhangxinxiangshangtuoqi
-🤝	hezuo	woshou
-🙏	sshs	qidao baituo ganxie xiexie shuangshouheshi
+🤝	wgs	dcyz hzyk hezuo woshou wogeshou hezuoyukuai dachengyizhi
+🙏	btl	sshs qidao baituo ganxie xiexie baoqian hezhang xinkule baituole buhaoyisi shuangshouheshi
 ✍️	xzis	xiezishou
 💅	tzjy	tuzhijiayou
 🤳	zipai	
@@ -6043,7 +6043,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🙋	jushou	
 🧏	scz	shicongzhe
 🙇	jugong	
-🤦	wulian	
+🤦	myk	wltq wulian meiyankan wuliantanqi
 🤷	wunai	tanshou songjian
 🧑‍⚕️	wsgzz	weishenggongzuozhe
 🧑‍🎓	xsheng	xuesheng
@@ -6093,19 +6093,19 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🫈	maog	maoguai
 💆	anmo	
 💇	lifa	
-🚶	zoulu	xingren
-🚶‍➡️	xyzl	xrmxyb xiangyouzoulu xingrenmianxiangyoubian
+🚶	czz	wzz xzz bxxz czbx czxz czzl wzbx wzxz wzzl xzbx xzxz xzzl zlxz zoulu xingren chaozuozou wangzuozou xiangzuozou zouxiangzuo chaozuozoulu wangzuozoulu chaozuobuxing wangzuobuxing xiangzuozoulu zouluxiangzuo buxingxiangzuo chaozuoxingzou wangzuoxingzou xiangzuobuxing xiangzuoxingzou xingzouxiangzuo
+🚶‍➡️	cyz	wyz xyz cybx cyxz cyzl wybx wyxz wyzl xybx xyxz xyzl xzxy zlxy xrmxyb chaoyouzou wangyouzou xiangyouzou zouxiangyou chaoyouzoulu wangyouzoulu chaoyoubuxing wangyoubuxing xiangyouzoulu zouluxiangyou buxingxiangyou chaoyouxingzou wangyouxingzou xiangyoubuxing xiangyouxingzou xingzouxiangyou xingrenmianxiangyoubian
 🧍	zliz	zhanlizhe
-🧎	xgz	guixia xiaguizhe
-🧎‍➡️	xygx	xgzmxyb xiangyouguixia xiaguizhemianxiangyoubian
-🧑‍🦯	zmz	zmzdr zhumangzhang zhumangzhangderen
-🧑‍🦯‍➡️	xyzmz	zmzdrmxyb xiangyouzhumangzhang zhumangzhangderenmianxiangyoubian
-🧑‍🦼	zddlydr	zuodiandonglunyideren
-🧑‍🦼‍➡️	xyddly	zddlydrmxyb xiangyoudiandonglunyi zuodiandonglunyiderenmianxiangyoubian
-🧑‍🦽	zsdlydr	zuoshoudonglunyideren
-🧑‍🦽‍➡️	xysdly	zsdlydrmxyb xiangyoushoudonglunyi zuoshoudonglunyiderenmianxiangyoubian
-🏃	pbz	paobu paobuzhe
-🏃‍➡️	xypb	pbzmxyb xiangyoupaobu paobuzhemianxiangyoubian
+🧎	czg	gxz wzg xgz xzg czgx czxg gxxz wzgx wzxg xgxz xzgx xzxg guixia xiaguizhe chaozuogui wangzuogui guixiangzuo xiangzuogui chaozuoguixia chaozuoxiagui wangzuoguixia wangzuoxiagui guixiaxiangzuo xiaguixiangzuo xiangzuoguixia xiangzuoxiagui
+🧎‍➡️	cyg	gxy wyg xyg cygx cyxg gxxy wygx wyxg xgxy xygx xyxg xgzmxyb chaoyougui wangyougui guixiangyou xiangyougui chaoyouguixia chaoyouxiagui wangyouguixia wangyouxiagui guixiaxiangyou xiaguixiangyou xiangyouguixia xiangyouxiagui xiaguizhemianxiangyoubian
+🧑‍🦯	zmz	czzmz wzzmz xzzmz zmzdr zmzxz czmzxz mzxzxz wzmzxz xzmzxz zhumangzhang zhumangzhangderen chaozuozhumangzhang wangzuozhumangzhang xiangzuozhumangzhang zhumangzhangxiangzuo chaozuomangzhangxingzou wangzuomangzhangxingzou mangzhangxingzouxiangzuo xiangzuomangzhangxingzou
+🧑‍🦯‍➡️	cyzmz	wyzmz xyzmz zmzxy cymzxz mzxzxy wymzxz xymzxz zmzdrmxyb chaoyouzhumangzhang wangyouzhumangzhang xiangyouzhumangzhang zhumangzhangxiangyou chaoyoumangzhangxingzou wangyoumangzhangxingzou mangzhangxingzouxiangyou xiangyoumangzhangxingzou zhumangzhangderenmianxiangyoubian
+🧑‍🦼	czzddly	wzzddly xzzddly zddlydr zddlyxz zuodiandonglunyideren chaozuozuodiandonglunyi wangzuozuodiandonglunyi xiangzuozuodiandonglunyi zuodiandonglunyixiangzuo
+🧑‍🦼‍➡️	xyddly	cyzddly wyzddly xyzddly zddlyxy zddlydrmxyb xiangyoudiandonglunyi chaoyouzuodiandonglunyi wangyouzuodiandonglunyi xiangyouzuodiandonglunyi zuodiandonglunyixiangyou zuodiandonglunyiderenmianxiangyoubian
+🧑‍🦽	czzsdly	wzzsdly xzzsdly zsdlydr zsdlyxz zuoshoudonglunyideren chaozuozuoshoudonglunyi wangzuozuoshoudonglunyi xiangzuozuoshoudonglunyi zuoshoudonglunyixiangzuo
+🧑‍🦽‍➡️	xysdly	cyzsdly wyzsdly xyzsdly zsdlyxy zsdlydrmxyb xiangyoushoudonglunyi chaoyouzuoshoudonglunyi wangyouzuoshoudonglunyi xiangyouzuoshoudonglunyi zuoshoudonglunyixiangyou zuoshoudonglunyiderenmianxiangyoubian
+🏃	czp	pbz pxz wzp xzp bpxz czbp czpb pbxz wzbp wzpb xzbp xzpb paobu paobuzhe chaozuopao wangzuopao paoxiangzuo xiangzuopao chaozuopaobu wangzuopaobu chaozuobenpao paobuxiangzuo wangzuobenpao xiangzuopaobu benpaoxiangzuo xiangzuobenpao
+🏃‍➡️	cyp	wyp xyp cybp cypb pbxy wybp wypb xybp xypb pbzmxyb chaoyoupao wangyoupao paoxiangyou xiangyoupao chaoyoupaobu wangyoupaobu chaoyoubenpao paobuxiangyou wangyoubenpao xiangyoupaobu benpaoxiangyou xiangyoubenpao paobuzhemianxiangyoubian
 🧑‍🩰	blwz	baleiwuzhe
 🕴️	xzgldr	xizhuanggelvderen
 👯	dteddr	daituerduoderen
@@ -6137,7 +6137,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🗣️	shuohua	
 👤	rx	renxiang
 👥	srx	shuangrenxiang
-🫂	rdyb	rendeyongbao
+🫂	awn	gnyb rdyb anweini baoyixia geiniyongbao rendeyongbao
 👪	jiat	jiating
 👣	jyin	jiaoyin
 🫆	zhiwen	
@@ -6379,9 +6379,9 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🍱	hefan	
 🍘	mibing	
 🍙	fant	fantuan
-🍚	mifan	
+🍚	bmf	cfl mifan baimifan chifanle
 🍛	kalf	kalifan
-🍜	mtiao	miantiao
+🍜	mtiao	chimian miantiao
 🍝	yifen	
 🍠	khshu	kaohongshu
 🍢	gdz	guandongzhu
@@ -6390,7 +6390,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🍥	yuban	
 🥮	yueb	yuebing
 🍡	tuanzi	
-🥟	jiaozi	
+🥟	cjz	jiaozi chijiaozi
 🥠	xybg	xingyunbinggan
 🥡	wmh	waimaihe
 🍦	ytbjl	yuantongbingjiling
@@ -6398,7 +6398,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🍨	bql	bingqilin
 🍩	ttq	tiantianquan
 🍪	bgan	binggan
-🎂	srdg	shengridangao
+🎂	gsr	srdg guoshengri shengridangao
 🍰	sgdg	shuiguodangao
 🧁	zbdg	zhibeidangao
 🥧	paibq	paibiaoqing
@@ -6417,12 +6417,12 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🍸	jwj	jiweijiu
 🍹	rdsgyl	redaishuiguoyinliao
 🍺	pijiu	
-🍻	ganbbq	ganbeibiaoqing
+🍻	ganbbq	ganyibei ganbeibiaoqing
 🥂	pbbq	pengbeibiaoqing
 🥃	pdb	pingdibei
 🫗	qdyt	qingdaoyeti
 🥤	dxgb	daixiguanbei
-🧋	zznc	zhenzhunaicha
+🧋	hnc	zznc henaicha zhenzhunaicha
 🧃	ylh	yinliaohe
 🧉	mdc	madaicha
 🧊	bkuai	bingkuai
@@ -6600,7 +6600,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🌒	emy	emeiyue
 🌓	sxybq	shangxianyuebiaoqing
 🌔	yty	yingtuyue
-🌕	manyue	
+🌕	manyue	yueyuan
 🌖	kty	kuituyue
 🌗	xxy	xiaxianyue
 🌘	canyue	
@@ -6644,9 +6644,9 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🎄	sds	shengdanshu
 🎆	yanhuo	
 🎇	yanhua	
-🧨	baozhu	
+🧨	bzs	fbp baozhu baozhusheng fangbianpao
 🎈	qiqiu	
-🎉	lpcd	lapaocaidai
+🎉	shl	lpcd sahuala lapaocaidai
 🎊	wczxq	wucaizhixieqiu
 🎋	qxs	qixishu
 🎍	mens	mensong
@@ -6654,7 +6654,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🎏	liyuqi	
 🎐	fling	fengling
 🎑	syue	shangyue
-🧧	hbao	hongbao
+🧧	fhb	hbao xnhb hongbao fahongbao xinnianhongbao
 🎀	hudj	hudiejie
 🎁	liwu	
 🎗️	tssd	tishisidai
@@ -6828,7 +6828,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🕯️	lazhu	
 💡	lg	dengpao linggan xiangfa
 🔦	sdt	shoudiantong
-🏮	hdl	hongdenglong
+🏮	hdl	dhdl hongdenglong dahongdenglong
 🪔	ydyd	yinduyoudeng
 📔	jzbjb	jingzhuangbijiben
 📕	hsdsb	heshangdeshuben
@@ -6901,7 +6901,7 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ✂️	jdaobq	jiandaobiaoqing
 🗃️	kph	kapianhe
 🗄️	wjg	wenjiangui
-🗑️	hsz	huishouzhan
+🗑️	fzl	hsz ljt rlj lajitong renglaji feizhilou huishouzhan
 🔒	ssuo	shangsuo heshangdesuo
 🔓	dkds	jiesuo dakaidesuo
 🔏	msbhs	moshuibihesuo
@@ -6994,9 +6994,9 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🛃	haig	haiguan
 🛄	tqxl	tiquxingli
 🛅	jcxl	jicunxingli
-⚠️	jgbq	zysx zhuyishixiang jinggaobiaoqing
+⚠️	jgbq	jgbz zyaq zysx sjgth zhuyianquan zhuyishixiang jinggaobiaozhi jinggaobiaoqing sanjiaogantanhao
 🚸	etgj	ertongguojie
-🚫	jzbq	jinzhibiaoqing
+🚫	jzbq	jzbz buyunxu jinzhibiaozhi jinzhibiaoqing
 🚳	jzzxc	jinzhizixingche
 🚭	jzxy	jinzhixiyan
 🚯	jzlrlj	jinzhiluanrenglaji
@@ -7155,279 +7155,279 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🔺	hszsj	hongsezhengsanjiao
 🔻	hsdsj	hongsedaosanjiao
 💠	dyddlx	daiyuandiandelingxing
-🔘	dxan	danxuananniu
+🔘	dxan	dxanbq danxuananniu danxuananniubiaoqing
 🔳	bsfxan	baisefangxinganniu
 🔲	hsfxan	heisefangxinganniu
-🏁	hbfgq	heibaifanggeqi
-🚩	hongqi	sanjiaoqi
+🏁	fgq	scq zdq hbfgq fanggeqi saicheqi zhongdianqi heibaifanggeqi
+🚩	xhq	hssjq hongqi sanjiaoqi xiaohongqi hongsesanjiaoqi
 🎌	jcq	jiaochaqi
 🏴	heiqi	
-🏳️	baiqi	touxiang
-🏳️‍🌈	chq	caihongqi
+🏳️	jbq	bsqz baiqi jubaiqi touxiang baiseqizhi
+🏳️‍🌈	chq	lschq caihongqi liusecaihongqi
 🏳️‍⚧️	kxbq	kuaxingbieqi
-🏴‍☠️	hdq	haidaoqi
-🇦🇨	assd	qassd asensongdao asensongdaoqi qiasensongdao asensongdaoguoqi
-🇦🇩	ade	qade andaoer andaoerqi qiandaoer andaoerguoqi
-🇦🇪	alblhqzg	qalblhqzg alabolianheqiuzhangguo alabolianheqiuzhangguoqi qialabolianheqiuzhangguo alabolianheqiuzhangguoguoqi
-🇦🇫	qafh	afuhan afuhanqi qiafuhan afuhanguoqi
-🇦🇬	atghbbd	qatghbbd antiguahebabuda antiguahebabudaqi qiantiguahebabuda antiguahebabudaguoqi
-🇦🇮	agla	anguila anguilaqi qianguila anguilaguoqi
-🇦🇱	aebny	qaebny aerbaniya aerbaniyaqi qiaerbaniya aerbaniyaguoqi
-🇦🇲	ymny	qymny yameiniya qiyameiniya yameiniyaqi yameiniyaguoqi
-🇦🇴	angela	angelaqi qiangela angelaguoqi
-🇦🇶	njz	qnjz nanjizhou nanjizhouqi qinanjizhou nanjizhouguoqi
-🇦🇷	agt	qagt agenting agentingqi qiagenting agentingguoqi
-🇦🇸	mssmy	qmssmy meishusamoya meishusamoyaqi qimeishusamoya meishusamoyaguoqi
-🇦🇹	adl	qadl aodili aodiliqi qiaodili aodiliguoqi
-🇦🇺	adly	qadly aodaliya aodaliyaqi qiaodaliya aodaliyaguoqi
-🇦🇼	alb	qalb aluba alubaqi qialuba alubaguoqi
-🇦🇽	alqd	qalqd aolanqundao aolanqundaoqi qiaolanqundao aolanqundaoguoqi
-🇦🇿	asbj	qasbj asaibaijiang asaibaijiangqi qiasaibaijiang asaibaijiangguoqi
-🇧🇦	bsnyhhsgwn	qbsnyhhsgwn bosiniyaheheisaigeweina bosiniyaheheisaigeweinaqi qibosiniyaheheisaigeweina bosiniyaheheisaigeweinaguoqi
-🇧🇧	bbds	qbbds babaduosi babaduosiqi qibabaduosi babaduosiguoqi
-🇧🇩	mjlg	qmjlg mengjialaguo mengjialaguoqi qimengjialaguo mengjialaguoguoqi
-🇧🇪	qbls	bilishiqi qibilishi bilishiguoqi
-🇧🇫	bjnfs	qbjnfs bujinafasuo bujinafasuoqi qibujinafasuo bujinafasuoguoqi
-🇧🇬	bjly	qbjly baojialiya baojialiyaqi qibaojialiya baojialiyaguoqi
-🇧🇭	balin	balinqi qibalin balinguoqi
-🇧🇮	qbld	bulongdi bulongdiqi qibulongdi bulongdiguoqi
-🇧🇯	bn	qbn beining beiningqi qibeining beiningguoqi
-🇧🇱	sbtlm	qsbtlm shengbatailemi qishengbatailemi shengbatailemiqi shengbatailemiguoqi
-🇧🇲	bmd	qbmd baimuda baimudaqi qibaimuda baimudaguoqi
-🇧🇳	qwl	wenlai qiwenlai wenlaiqi wenlaiguoqi
-🇧🇴	blwy	qblwy boliweiya boliweiyaqi qiboliweiya boliweiyaguoqi
-🇧🇶	hsjlbq	qhsjlbq heshujialebiqu heshujialebiquqi qiheshujialebiqu heshujialebiquguoqi
-🇧🇷	qbx	baxi baxiqi qibaxi baxiguoqi
-🇧🇸	bhm	qbhm bahama bahamaqi qibahama bahamaguoqi
-🇧🇹	budan	budanqi qibudan budanguoqi
-🇧🇻	bwd	qbwd buweidao buweidaoqi qibuweidao buweidaoguoqi
-🇧🇼	bcwn	qbcwn bociwana bociwanaqi qibociwana bociwanaguoqi
-🇧🇾	bels	qbels baieluosi baieluosiqi qibaieluosi baieluosiguoqi
-🇧🇿	blz	qblz bolizi boliziqi qibolizi boliziguoqi
-🇨🇦	jnd	qjnd jianada jianadaqi qijianada jianadaguoqi
-🇨🇨	kksjlqd	qkksjlqd kekesijilinqundao kekesijilinqundaoqi qikekesijilinqundao kekesijilinqundaoguoqi
-🇨🇩	ggj	qggj gangguojin gangguojinqi qigangguojin gangguojinguoqi
-🇨🇫	zfghg	qzfghg zhongfeigongheguo qizhongfeigongheguo zhongfeigongheguoqi zhongfeigongheguoguoqi
-🇨🇬	ggb	qggb gangguobu gangguobuqi qigangguobu gangguobuguoqi
-🇨🇭	qrs	ruishi qiruishi ruishiqi ruishiguoqi
-🇨🇮	ktdw	qktdw ketediwa ketediwaqi qiketediwa ketediwaguoqi
-🇨🇰	kkqd	qkkqd kukequndao kukequndaoqi qikukequndao kukequndaoguoqi
-🇨🇱	qzl	zhili qizhili zhiliqi zhiliguoqi
-🇨🇲	kaml	kamailong kamailongqi qikamailong kamailongguoqi
-🇨🇳	zg	qzg wxhq zggq zgqz zhongguo qizhongguo zhongguoqi wuxinghongqi zhongguoguoqi zhongguoqizhi
-🇨🇴	glby	qglby gelunbiya gelunbiyaqi qigelunbiya gelunbiyaguoqi
-🇨🇵	klpdd	qklpdd kelipodundao kelipodundaoqi qikelipodundao kelipodundaoguoqi
-🇨🇶	skd	qskd sakedao qisakedao sakedaoqi sakedaoguoqi
-🇨🇷	gsdlj	qgsdlj gesidalijia gesidalijiaqi qigesidalijia gesidalijiaguoqi
-🇨🇺	qgb	guba gubaqi qiguba gubaguoqi
-🇨🇻	qfdj	fodejiao fodejiaoqi qifodejiao fodejiaoguoqi
-🇨🇼	kls	qkls kulasuo kulasuoqi qikulasuo kulasuoguoqi
-🇨🇽	sdd	qsdd shengdandao qishengdandao shengdandaoqi shengdandaoguoqi
-🇨🇾	spls	qspls saipulusi qisaipulusi saipulusiqi saipulusiguoqi
-🇨🇿	qjk	jieke jiekeqi qijieke jiekeguoqi
-🇩🇪	deguo	deguoqi qideguo deguoguoqi
-🇩🇬	dgjxyd	qdgjxyd digejiaxiyadao digejiaxiyadaoqi qidigejiaxiyadao digejiaxiyadaoguoqi
-🇩🇯	jbt	qjbt jibuti jibutiqi qijibuti jibutiguoqi
-🇩🇰	dm	qdm danmai danmaiqi qidanmai danmaiguoqi
-🇩🇲	dmnk	qdmnk duominike duominikeqi qiduominike duominikeguoqi
-🇩🇴	dmnjghg	qdmnjghg duominijiagongheguo duominijiagongheguoqi qiduominijiagongheguo duominijiagongheguoguoqi
-🇩🇿	aejly	qaejly aerjiliya aerjiliyaqi qiaerjiliya aerjiliyaguoqi
-🇪🇦	xdjmlly	qxdjmlly xiudajimeililiya qixiudajimeililiya xiudajimeililiyaqi xiudajimeililiyaguoqi
-🇪🇨	egde	qegde eguaduoer eguaduoerqi qieguaduoer eguaduoerguoqi
-🇪🇪	asny	qasny aishaniya aishaniyaqi qiaishaniya aishaniyaguoqi
-🇪🇬	qaj	aiji aijiqi qiaiji aijiguoqi
-🇪🇭	xshl	qxshl xisahala qixisahala xisahalaqi xisahalaguoqi
-🇪🇷	eltly	qeltly eliteliya eliteliyaqi qieliteliya eliteliyaguoqi
-🇪🇸	qxby	xibanya qixibanya xibanyaqi xibanyaguoqi
-🇪🇹	aseby	qaseby aisaiebiya aisaiebiyaqi qiaisaiebiya aisaiebiyaguoqi
-🇪🇺	oumeng	oumengqi qioumeng oumengguoqi
-🇫🇮	fenlan	fenlanqi qifenlan fenlanguoqi
-🇫🇯	qfj	feijiqi qifeiji feijiguoqi
-🇫🇰	fklqd	qfklqd fukelanqundao fukelanqundaoqi qifukelanqundao fukelanqundaoguoqi
-🇫🇲	mklnxy	qmklnxy mikeluonixiya mikeluonixiyaqi qimikeluonixiya mikeluonixiyaguoqi
-🇫🇴	flqd	qflqd faluoqundao faluoqundaoqi qifaluoqundao faluoqundaoguoqi
-🇫🇷	qfg	faguo faguoqi qifaguo faguoguoqi
-🇬🇦	qijp	jiapeng jiapengqi qijiapeng jiapengguoqi
-🇬🇧	qyg	yingguo qiyingguo yingguoqi yingguoguoqi
-🇬🇩	glnd	qglnd gelinnada gelinnadaqi qigelinnada gelinnadaguoqi
-🇬🇪	gljy	qgljy gelujiya gelujiyaqi qigelujiya gelujiyaguoqi
-🇬🇫	fsgyn	qfsgyn fashuguiyana fashuguiyanaqi qifashuguiyana fashuguiyanaguoqi
-🇬🇬	gxd	qgxd genxidao genxidaoqi qigenxidao genxidaoguoqi
-🇬🇭	qjn	jiana jianaqi qijiana jianaguoqi
-🇬🇮	zblt	qzblt zhibuluotuo qizhibuluotuo zhibuluotuoqi zhibuluotuoguoqi
-🇬🇱	gll	qgll gelinglan gelinglanqi qigelinglan gelinglanguoqi
-🇬🇲	gby	qgby gangbiya gangbiyaqi qigangbiya gangbiyaguoqi
-🇬🇳	jny	qjny jineiya jineiyaqi qijineiya jineiyaguoqi
-🇬🇵	gdlp	qgdlp guadeluopu guadeluopuqi qiguadeluopu guadeluopuguoqi
-🇬🇶	cdjny	qcdjny chidaojineiya chidaojineiyaqi qichidaojineiya chidaojineiyaguoqi
-🇬🇷	qxl	qixila xilaqi xilaguoqi
-🇬🇸	nqzydq	nqzyhnswqqd qnqzyhnswqqd nanqiaozhiyadaoqi nanqiaozhiyahenansangweiqiqundao nanqiaozhiyahenansangweiqiqundaoqi qinanqiaozhiyahenansangweiqiqundao nanqiaozhiyahenansangweiqiqundaoguoqi
-🇬🇹	wdml	qwdml weidimala qiweidimala weidimalaqi weidimalaguoqi
-🇬🇺	qgd	guandao guandaoqi qiguandao guandaoguoqi
-🇬🇼	jnybs	qjnybs jineiyabishao jineiyabishaoqi qijineiyabishao jineiyabishaoguoqi
-🇬🇾	gyn	qgyn guiyana guiyanaqi qiguiyana guiyanaguoqi
-🇭🇰	zgxgtbxzq	qzgxgtbxzq zhongguoxianggangtebiexingzhengqu qizhongguoxianggangtebiexingzhengqu zhongguoxianggangtebiexingzhengquqi zhongguoxianggangtebiexingzhengquguoqi
-🇭🇲	hddhmktnqd	qhddhmktnqd hededaohemaiketangnaqundao hededaohemaiketangnaqundaoqi qihededaohemaiketangnaqundao hededaohemaiketangnaqundaoguoqi
-🇭🇳	hdls	qhdls hongdoulasi hongdoulasiqi qihongdoulasi hongdoulasiguoqi
-🇭🇷	kldy	qkldy keluodiya keluodiyaqi qikeluodiya keluodiyaguoqi
-🇭🇹	haidi	haidiqi qihaidi haidiguoqi
-🇭🇺	qxyl	xiongyali qixiongyali xiongyaliqi xiongyaliguoqi
-🇮🇨	jnlqd	qjnlqd jianaliqundao jianaliqundaoqi qijianaliqundao jianaliqundaoguoqi
-🇮🇩	ydnxy	qydnxy yindunixiya qiyindunixiya yindunixiyaqi yindunixiyaguoqi
-🇮🇪	ael	qael aierlan aierlanqi qiaierlan aierlanguoqi
-🇮🇱	ysl	qysl yiselie qiyiselie yiselieqi yiselieguoqi
-🇮🇲	med	qmed maendao maendaoqi qimaendao maendaoguoqi
-🇮🇳	yindu	qiyindu yinduqi yinduguoqi
-🇮🇴	ysydyld	qysydyld yingshuyinduyanglingdi qiyingshuyinduyanglingdi yingshuyinduyanglingdiqi yingshuyinduyanglingdiguoqi
-🇮🇶	ylk	qylk yilake qiyilake yilakeqi yilakeguoqi
-🇮🇷	qyl	yilang qiyilang yilangqi yilangguoqi
-🇮🇸	qibd	bingdao bingdaoqi qibingdao bingdaoguoqi
-🇮🇹	ydl	qydl yidali qiyidali yidaliqi yidaliguoqi
-🇯🇪	qzxd	zexidao qizexidao zexidaoqi zexidaoguoqi
-🇯🇲	ymj	qymj yamaijia qiyamaijia yamaijiaqi yamaijiaguoqi
-🇯🇴	yuedan	qiyuedan yuedanqi yuedanguoqi
-🇯🇵	rb	qrb riben qiriben ribenqi ribenguoqi
-🇰🇪	kny	qkny kenniya kenniyaqi qikenniya kenniyaguoqi
-🇰🇬	jejsst	qjejsst jierjisisitan jierjisisitanqi qijierjisisitan jierjisisitanguoqi
-🇰🇭	jpz	qjpz jianpuzhai jianpuzhaiqi qijianpuzhai jianpuzhaiguoqi
-🇰🇮	jlbs	qjlbs jilibasi jilibasiqi qijilibasi jilibasiguoqi
-🇰🇲	keml	kemoluo kemoluoqi qikemoluo kemoluoguoqi
-🇰🇳	sjchnws	qsjchnws shengjiciheniweisi qishengjiciheniweisi shengjiciheniweisiqi shengjiciheniweisiguoqi
-🇰🇵	qcx	chaoxian chaoxianqi qichaoxian chaoxianguoqi
-🇰🇷	qhg	hanguo hanguoqi qihanguo hanguoguoqi
-🇰🇼	kwt	qkwt keweite keweiteqi qikeweite keweiteguoqi
-🇰🇾	kmqd	qkmqd kaimanqundao kaimanqundaoqi qikaimanqundao kaimanqundaoguoqi
-🇰🇿	hskst	qhskst hasakesitan hasakesitanqi qihasakesitan hasakesitanguoqi
-🇱🇦	qlw	laowo laowoqi qilaowo laowoguoqi
-🇱🇧	lbn	qlbn libanen libanenqi qilibanen libanenguoqi
-🇱🇨	slxy	qslxy shengluxiya qishengluxiya shengluxiyaqi shengluxiyaguoqi
-🇱🇮	lzdsd	qlzdsd liezhidunshideng liezhidunshidengqi qiliezhidunshideng liezhidunshidengguoqi
-🇱🇰	sllk	qsllk sililanka qisililanka sililankaqi sililankaguoqi
-🇱🇷	lbly	qlbly libiliya libiliyaqi qilibiliya libiliyaguoqi
-🇱🇸	qlst	laisuotuo laisuotuoqi qilaisuotuo laisuotuoguoqi
-🇱🇹	ltw	qltw litaowan litaowanqi qilitaowan litaowanguoqi
-🇱🇺	lsb	qlsb lusenbao lusenbaoqi qilusenbao lusenbaoguoqi
-🇱🇻	ltwy	qltwy latuoweiya latuoweiyaqi qilatuoweiya latuoweiyaguoqi
-🇱🇾	lby	qlby libiya libiyaqi qilibiya libiyaguoqi
-🇲🇦	mlg	qmlg moluoge moluogeqi qimoluoge moluogeguoqi
-🇲🇨	mng	qmng monage monageqi qimonage monageguoqi
-🇲🇩	medw	qmedw moerduowa moerduowaqi qimoerduowa moerduowaguoqi
-🇲🇪	qhs	heishan heishanqi qiheishan heishanguoqi
-🇲🇫	fssmd	qfssmd fashushengmading fashushengmadingqi qifashushengmading fashushengmadingguoqi
-🇲🇬	mdjsj	qmdjsj madajiasijia madajiasijiaqi qimadajiasijia madajiasijiaguoqi
-🇲🇭	mseqd	qmseqd mashaoerqundao mashaoerqundaoqi qimashaoerqundao mashaoerqundaoguoqi
-🇲🇰	bmqd	qbmqd beimaqidun beimaqidunqi qibeimaqidun beimaqidunguoqi
-🇲🇱	qml	maliqi qimali maliguoqi
-🇲🇲	qimd	miandian miandianqi qimiandian miandianguoqi
-🇲🇳	menggu	mengguqi qimenggu mengguguoqi
-🇲🇴	zgamtbxzq	qzgamtbxzq zhongguoaomentebiexingzhengqu qizhongguoaomentebiexingzhengqu zhongguoaomentebiexingzhengquqi zhongguoaomentebiexingzhengquguoqi
-🇲🇵	bmlynqd	qbmlynqd beimaliyanaqundao beimaliyanaqundaoqi qibeimaliyanaqundao beimaliyanaqundaoguoqi
-🇲🇶	mtnk	qmtnk matinike matinikeqi qimatinike matinikeguoqi
-🇲🇷	mltny	qmltny maolitaniya maolitaniyaqi qimaolitaniya maolitaniyaguoqi
-🇲🇸	mtslt	qmtslt mengtesailate mengtesailateqi qimengtesailate mengtesailateguoqi
-🇲🇹	met	qmet maerta maertaqi qimaerta maertaguoqi
-🇲🇺	mlqs	qmlqs maoliqiusi maoliqiusiqi qimaoliqiusi maoliqiusiguoqi
-🇲🇻	medf	qmedf maerdaifu maerdaifuqi qimaerdaifu maerdaifuguoqi
-🇲🇼	mlw	qmlw malawei malaweiqi qimalawei malaweiguoqi
-🇲🇽	mxg	qmxg moxige moxigeqi qimoxige moxigeguoqi
-🇲🇾	mlxy	qmlxy malaixiya malaixiyaqi qimalaixiya malaixiyaguoqi
-🇲🇿	msbk	qmsbk mosangbike mosangbikeqi qimosangbike mosangbikeguoqi
-🇳🇦	nmby	qnmby namibiya namibiyaqi qinamibiya namibiyaguoqi
-🇳🇨	xkldny	qxkldny xinkaliduoniya qixinkaliduoniya xinkaliduoniyaqi xinkaliduoniyaguoqi
-🇳🇪	nre	qnre nirier nirierqi qinirier nirierguoqi
-🇳🇫	nfkd	qnfkd nuofukedao nuofukedaoqi qinuofukedao nuofukedaoguoqi
-🇳🇬	nrly	qnrly niriliya niriliyaqi qiniriliya niriliyaguoqi
-🇳🇮	njlg	qnjlg nijialagua nijialaguaqi qinijialagua nijialaguaguoqi
-🇳🇱	qhl	helan helanqi qihelan helanguoqi
-🇳🇴	qnw	nuowei nuoweiqi qinuowei nuoweiguoqi
-🇳🇵	nbe	qnbe niboer niboerqi qiniboer niboerguoqi
-🇳🇷	qnl	naolu naoluqi qinaolu naoluguoqi
-🇳🇺	qna	niuai niuaiqi qiniuai niuaiguoqi
-🇳🇿	qxxl	xinxilan qixinxilan xinxilanqi xinxilanguoqi
-🇴🇲	qam	aman amanqi qiaman amanguoqi
-🇵🇦	bnm	qbnm banama banamaqi qibanama banamaguoqi
-🇵🇪	bilu	biluqi qibilu biluguoqi
-🇵🇫	fsblnxy	qfsblnxy fashubolinixiya fashubolinixiyaqi qifashubolinixiya fashubolinixiyaguoqi
-🇵🇬	bbyxjny	qbbyxjny babuyaxinjineiya babuyaxinjineiyaqi qibabuyaxinjineiya babuyaxinjineiyaguoqi
-🇵🇭	flb	qflb feilvbin feilvbinqi qifeilvbin feilvbinguoqi
-🇵🇰	bjst	qbjst bajisitan bajisitanqi qibajisitan bajisitanguoqi
-🇵🇱	bolan	bolanqi qibolan bolanguoqi
-🇵🇲	spaehmklqd	qspaehmklqd shengpiaierhemikelongqundao qishengpiaierhemikelongqundao shengpiaierhemikelongqundaoqi shengpiaierhemikelongqundaoguoqi
-🇵🇳	ptkeqd	qptkeqd pitekaienqundao pitekaienqundaoqi qipitekaienqundao pitekaienqundaoguoqi
-🇵🇷	bdlg	qbdlg boduolige boduoligeqi qiboduolige boduoligeguoqi
-🇵🇸	blstlt	qblstlt balesitanlingtu balesitanlingtuqi qibalesitanlingtu balesitanlingtuguoqi
-🇵🇹	pty	qpty putaoya putaoyaqi qiputaoya putaoyaguoqi
-🇵🇼	pl	qpl palao palaoqi qipalao palaoguoqi
-🇵🇾	blg	qblg balagui balaguiqi qibalagui balaguiguoqi
-🇶🇦	kte	qkte kataer kataerqi qikataer kataerguoqi
-🇷🇪	lnw	qlnw liuniwang liuniwangqi qiliuniwang liuniwangguoqi
-🇷🇴	lmny	qlmny luomaniya luomaniyaqi qiluomaniya luomaniyaguoqi
-🇷🇸	sewy	qsewy saierweiya qisaierweiya saierweiyaqi saierweiyaguoqi
-🇷🇺	els	qels eluosi eluosiqi qieluosi eluosiguoqi
-🇷🇼	lwd	qlwd luwangda luwangdaqi qiluwangda luwangdaguoqi
-🇸🇦	stalb	qstalb shatealabo qishatealabo shatealaboqi shatealaboguoqi
-🇸🇧	slmqd	qslmqd suoluomenqundao qisuoluomenqundao suoluomenqundaoqi suoluomenqundaoguoqi
-🇸🇨	sse	saisheer qisaisheer saisheerqi saisheerguoqi
-🇸🇩	qsd	sudan qisudan sudanqi sudanguoqi
-🇸🇪	rd	qrd ruidian qiruidian ruidianqi ruidianguoqi
-🇸🇬	xjp	qxjp xinjiapo qixinjiapo xinjiapoqi xinjiapoguoqi
-🇸🇭	shln	qshln shenghelena qishenghelena shenghelenaqi shenghelenaguoqi
-🇸🇮	slwny	qslwny siluowenniya qisiluowenniya siluowenniyaqi siluowenniyaguoqi
-🇸🇯	swebhymy	qswebhymy siwaerbaheyangmayan qisiwaerbaheyangmayan siwaerbaheyangmayanqi siwaerbaheyangmayanguoqi
-🇸🇰	slfk	qslfk siluofake qisiluofake siluofakeqi siluofakeguoqi
-🇸🇱	slla	qslla sailaliang qisailaliang sailaliangqi sailaliangguoqi
-🇸🇲	smln	qsmln shengmalinuo qishengmalinuo shengmalinuoqi shengmalinuoguoqi
-🇸🇳	snje	qsnje saineijiaer qisaineijiaer saineijiaerqi saineijiaerguoqi
-🇸🇴	sml	qsml suomali qisuomali suomaliqi suomaliguoqi
-🇸🇷	sln	qsln sulinan qisulinan sulinanqi sulinanguoqi
-🇸🇸	nsd	qnsd nansudan nansudanqi qinansudan nansudanguoqi
-🇸🇹	sdmhplxb	qsdmhplxb shengduomeihepulinxibi qishengduomeihepulinxibi shengduomeihepulinxibiqi shengduomeihepulinxibiguoqi
-🇸🇻	sewd	qsewd saerwaduo qisaerwaduo saerwaduoqi saerwaduoguoqi
-🇸🇽	hssmd	qhssmd heshushengmading heshushengmadingqi qiheshushengmading heshushengmadingguoqi
-🇸🇾	xly	qxly xuliya qixuliya xuliyaqi xuliyaguoqi
-🇸🇿	swsl	qswsl siweishilan qisiweishilan siweishilanqi siweishilanguoqi
-🇹🇦	tlstdknyqd	qtlstdknyqd telisitandakuniyaqundao qitelisitandakuniyaqundao telisitandakuniyaqundaoqi telisitandakuniyaqundaoguoqi
-🇹🇨	tkshkksqd	qtkshkksqd tekesihekaikesiqundao qitekesihekaikesiqundao tekesihekaikesiqundaoqi tekesihekaikesiqundaoguoqi
-🇹🇩	qzd	zhade qizhade zhadeqi zhadeguoqi
-🇹🇫	fsnbld	qfsnbld fashunanbulingdi fashunanbulingdiqi qifashunanbulingdi fashunanbulingdiguoqi
-🇹🇬	duoge	duogeqi qiduoge duogeguoqi
-🇹🇭	qtg	taiguo qitaiguo taiguoqi taiguoguoqi
-🇹🇯	tjkst	qtjkst tajikesitan qitajikesitan tajikesitanqi tajikesitanguoqi
-🇹🇰	tkl	qtkl tuokelao qituokelao tuokelaoqi tuokelaoguoqi
-🇹🇱	qddw	dongdiwen dongdiwenqi qidongdiwen dongdiwenguoqi
-🇹🇲	tkmst	qtkmst tukumansitan qitukumansitan tukumansitanqi tukumansitanguoqi
-🇹🇳	tns	qtns tunisi qitunisi tunisiqi tunisiguoqi
-🇹🇴	qtj	tangjia qitangjia tangjiaqi tangjiaguoqi
-🇹🇷	teq	qteq tuerqi qituerqi tuerqiqi tuerqiguoqi
-🇹🇹	tlndhdbg	qtlndhdbg telinidaheduobage qitelinidaheduobage telinidaheduobageqi telinidaheduobageguoqi
-🇹🇻	twl	qtwl tuwalu qituwalu tuwaluqi tuwaluguoqi
-🇹🇼	qtw	taiwan qitaiwan taiwanqi taiwanguoqi
-🇹🇿	tsny	qtsny tansangniya qitansangniya tansangniyaqi tansangniyaguoqi
-🇺🇦	wkl	qwkl wukelan qiwukelan wukelanqi wukelanguoqi
-🇺🇬	wgd	qwgd wuganda qiwuganda wugandaqi wugandaguoqi
-🇺🇲	mgbtwxdy	qmgbtwxdy meiguobentuwaixiaodaoyu meiguobentuwaixiaodaoyuqi qimeiguobentuwaixiaodaoyu meiguobentuwaixiaodaoyuguoqi
-🇺🇳	lhg	lhgq qlhg lianheguo lianheguoqi qilianheguo lianheguoguoqi
-🇺🇸	meiguo	meiguoqi qimeiguo meiguoguoqi
-🇺🇾	wlg	qwlg wulagui qiwulagui wulaguiqi wulaguiguoqi
-🇺🇿	wzbkst	qwzbkst wuzibiekesitan qiwuzibiekesitan wuzibiekesitanqi wuzibiekesitanguoqi
-🇻🇦	fdg	qfdg fandigang fandigangqi qifandigang fandigangguoqi
-🇻🇨	swsthglnds	qswsthglnds shengwensentehegelinnadingsi qishengwensentehegelinnadingsi shengwensentehegelinnadingsiqi shengwensentehegelinnadingsiguoqi
-🇻🇪	wnrl	qwnrl weineiruila qiweineiruila weineiruilaqi weineiruilaguoqi
-🇻🇬	yswejqd	qyswejqd yingshuweierjingqundao qiyingshuweierjingqundao yingshuweierjingqundaoqi yingshuweierjingqundaoguoqi
-🇻🇮	mswejqd	qmswejqd meishuweierjingqundao meishuweierjingqundaoqi qimeishuweierjingqundao meishuweierjingqundaoguoqi
-🇻🇳	yn	qyn yuenan qiyuenan yuenanqi yuenanguoqi
-🇻🇺	wnat	qwnat wanuatu qiwanuatu wanuatuqi wanuatuguoqi
-🇼🇫	wlshftn	qwlshftn walisihefutuna qiwalisihefutuna walisihefutunaqi walisihefutunaguoqi
-🇼🇸	smy	qsmy samoya qisamoya samoyaqi samoyaguoqi
-🇽🇰	ksw	qksw kesuowo kesuowoqi qikesuowo kesuowoguoqi
-🇾🇪	qym	yemen qiyemen yemenqi yemenguoqi
-🇾🇹	myt	qmyt mayuete mayueteqi qimayuete mayueteguoqi
-🇿🇦	qnf	nanfei nanfeiqi qinanfei nanfeiguoqi
-🇿🇲	qzby	zanbiya qizanbiya zanbiyaqi zanbiyaguoqi
-🇿🇼	jbbw	qjbbw jinbabuwei jinbabuweiqi qijinbabuwei jinbabuweiguoqi
-🏴󠁧󠁢󠁥󠁮󠁧󠁿	ygl	qygl yinggelan qiyinggelan
-🏴󠁧󠁢󠁳󠁣󠁴󠁿	sgl	qsgl sugelan qisugelan
-🏴󠁧󠁢󠁷󠁬󠁳󠁿	wes	qwes weiershi qiweiershi
+🏴‍☠️	hdq	klq hdklq kulouqi haidaoqi haidaokulouqi
+🇦🇨	assd	qassd assdqz asensongdao asensongdaoqi qiasensongdao asensongdaoguoqi asensongdaoqizhi
+🇦🇩	ade	qade adeqz andaoer andaoerqi qiandaoer andaoerguoqi andaoerqizhi
+🇦🇪	alq	alqq alblhqzg alianqiu qalblhqzg alblhqzgqz alianqiuqi alabolianheqiuzhangguo alabolianheqiuzhangguoqi qialabolianheqiuzhangguo alabolianheqiuzhangguoguoqi alabolianheqiuzhangguoqizhi
+🇦🇫	qafh	afhqz afuhan afuhanqi qiafuhan afuhanguoqi afuhanqizhi
+🇦🇬	atghbbd	qatghbbd atghbbdqz antiguahebabuda antiguahebabudaqi qiantiguahebabuda antiguahebabudaguoqi antiguahebabudaqizhi
+🇦🇮	agla	anguila anguilaqi qianguila anguilaguoqi anguilaqizhi
+🇦🇱	aebny	qaebny aebnyqz aerbaniya aerbaniyaqi qiaerbaniya aerbaniyaguoqi aerbaniyaqizhi
+🇦🇲	ymny	qymny ymnyqz yameiniya qiyameiniya yameiniyaqi yameiniyaguoqi yameiniyaqizhi
+🇦🇴	angela	angelaqi qiangela angelaguoqi angelaqizhi
+🇦🇶	njz	qnjz njzqz nanjizhou nanjizhouqi qinanjizhou nanjizhouguoqi nanjizhouqizhi
+🇦🇷	agt	qagt agtqz agenting agentingqi qiagenting agentingguoqi agentingqizhi
+🇦🇸	mssmy	qmssmy mssmyqz meishusamoya meishusamoyaqi qimeishusamoya meishusamoyaguoqi meishusamoyaqizhi
+🇦🇹	adl	qadl adlqz aodili aodiliqi qiaodili aodiliguoqi aodiliqizhi
+🇦🇺	azq	adly qadly adlyqz aozhou aodaliya aozhouqi aodaliyaqi qiaodaliya aodaliyaguoqi aodaliyaqizhi
+🇦🇼	alb	qalb albqz aluba alubaqi qialuba alubaguoqi alubaqizhi
+🇦🇽	alqd	qalqd alqdqz aolanqundao aolanqundaoqi qiaolanqundao aolanqundaoguoqi aolanqundaoqizhi
+🇦🇿	asbj	qasbj asbjqz asaibaijiang asaibaijiangqi qiasaibaijiang asaibaijiangguoqi asaibaijiangqizhi
+🇧🇦	bsnyhhsgwn	qbsnyhhsgwn bsnyhhsgwnqz bosiniyaheheisaigeweina bosiniyaheheisaigeweinaqi qibosiniyaheheisaigeweina bosiniyaheheisaigeweinaguoqi bosiniyaheheisaigeweinaqizhi
+🇧🇧	bbds	qbbds bbdsqz babaduosi babaduosiqi qibabaduosi babaduosiguoqi babaduosiqizhi
+🇧🇩	mjlg	qmjlg mjlgqz mengjialaguo mengjialaguoqi qimengjialaguo mengjialaguoguoqi mengjialaguoqizhi
+🇧🇪	qbls	blsqz bilishiqi qibilishi bilishiguoqi bilishiqizhi
+🇧🇫	bjnfs	qbjnfs bjnfsqz bujinafasuo bujinafasuoqi qibujinafasuo bujinafasuoguoqi bujinafasuoqizhi
+🇧🇬	bjly	qbjly bjlyqz baojialiya baojialiyaqi qibaojialiya baojialiyaguoqi baojialiyaqizhi
+🇧🇭	balin	balinqi qibalin balinguoqi balinqizhi
+🇧🇮	qbld	bldqz bulongdi bulongdiqi qibulongdi bulongdiguoqi bulongdiqizhi
+🇧🇯	bn	qbn bnqz beining beiningqi qibeining beiningguoqi beiningqizhi
+🇧🇱	sbtlm	qsbtlm sbtlmqz shengbatailemi qishengbatailemi shengbatailemiqi shengbatailemiguoqi shengbatailemiqizhi
+🇧🇲	bmd	qbmd bmdqz baimuda baimudaqi qibaimuda baimudaguoqi baimudaqizhi
+🇧🇳	qwl	wlqz wenlai qiwenlai wenlaiqi wenlaiguoqi wenlaiqizhi
+🇧🇴	blwy	qblwy blwyqz boliweiya boliweiyaqi qiboliweiya boliweiyaguoqi boliweiyaqizhi
+🇧🇶	hsjlbq	qhsjlbq hsjlbqqz heshujialebiqu heshujialebiquqi qiheshujialebiqu heshujialebiquguoqi heshujialebiquqizhi
+🇧🇷	qbx	baxi bxqz baxiqi qibaxi baxiguoqi baxiqizhi
+🇧🇸	bhm	qbhm bhmqz bahama bahamaqi qibahama bahamaguoqi bahamaqizhi
+🇧🇹	budan	budanqi qibudan budanguoqi budanqizhi
+🇧🇻	bwd	qbwd bwdqz buweidao buweidaoqi qibuweidao buweidaoguoqi buweidaoqizhi
+🇧🇼	bcwn	qbcwn bcwnqz bociwana bociwanaqi qibociwana bociwanaguoqi bociwanaqizhi
+🇧🇾	bels	qbels belsqz baieluosi baieluosiqi qibaieluosi baieluosiguoqi baieluosiqizhi
+🇧🇿	blz	qblz blzqz bolizi boliziqi qibolizi boliziguoqi boliziqizhi
+🇨🇦	fyq	jnd qjnd jndqz jndfyq jianada fengyeqi jianadaqi qijianada jianadaguoqi jianadaqizhi jianadafengyeqi
+🇨🇨	kksjlqd	qkksjlqd kksjlqdqz kekesijilinqundao kekesijilinqundaoqi qikekesijilinqundao kekesijilinqundaoguoqi kekesijilinqundaoqizhi
+🇨🇩	ggj	qggj ggjqz gangguojin gangguojinqi qigangguojin gangguojinguoqi gangguojinqizhi
+🇨🇫	zfghg	qzfghg zfghgqz zhongfeigongheguo qizhongfeigongheguo zhongfeigongheguoqi zhongfeigongheguoguoqi zhongfeigongheguoqizhi
+🇨🇬	ggb	qggb ggbqz gangguobu gangguobuqi qigangguobu gangguobuguoqi gangguobuqizhi
+🇨🇭	qrs	rsqz ruishi qiruishi ruishiqi ruishiguoqi ruishiqizhi
+🇨🇮	ktdw	qktdw ktdwqz ketediwa ketediwaqi qiketediwa ketediwaguoqi ketediwaqizhi
+🇨🇰	kkqd	qkkqd kkqdqz kukequndao kukequndaoqi qikukequndao kukequndaoguoqi kukequndaoqizhi
+🇨🇱	qzl	zlqz zhili qizhili zhiliqi zhiliguoqi zhiliqizhi
+🇨🇲	kaml	kamailong kamailongqi qikamailong kamailongguoqi kamailongqizhi
+🇨🇳	zg	qzg wxhq zggq zghq zgqz zggqbq zhongguo qizhongguo zhongguoqi wuxinghongqi zhongguoguoqi zhongguoqizhi zhongguohongqi zhongguoguoqibiaoqing
+🇨🇴	glby	qglby glbyqz gelunbiya gelunbiyaqi qigelunbiya gelunbiyaguoqi gelunbiyaqizhi
+🇨🇵	klpdd	qklpdd klpddqz kelipodundao kelipodundaoqi qikelipodundao kelipodundaoguoqi kelipodundaoqizhi
+🇨🇶	skd	qskd skdqz sakedao qisakedao sakedaoqi sakedaoguoqi sakedaoqizhi
+🇨🇷	gsdlj	qgsdlj gsdljqz gesidalijia gesidalijiaqi qigesidalijia gesidalijiaguoqi gesidalijiaqizhi
+🇨🇺	qgb	gbqz guba gubaqi qiguba gubaguoqi gubaqizhi
+🇨🇻	qfdj	fdjqz fodejiao fodejiaoqi qifodejiao fodejiaoguoqi fodejiaoqizhi
+🇨🇼	kls	qkls klsqz kulasuo kulasuoqi qikulasuo kulasuoguoqi kulasuoqizhi
+🇨🇽	sdd	qsdd sddqz shengdandao qishengdandao shengdandaoqi shengdandaoguoqi shengdandaoqizhi
+🇨🇾	spls	qspls splsqz saipulusi qisaipulusi saipulusiqi saipulusiguoqi saipulusiqizhi
+🇨🇿	qjk	jkqz jieke jiekeqi qijieke jiekeguoqi jiekeqizhi
+🇩🇪	deguo	deguoqi qideguo deguoguoqi deguoqizhi
+🇩🇬	dgjxyd	qdgjxyd dgjxydqz digejiaxiyadao digejiaxiyadaoqi qidigejiaxiyadao digejiaxiyadaoguoqi digejiaxiyadaoqizhi
+🇩🇯	jbt	qjbt jbtqz jibuti jibutiqi qijibuti jibutiguoqi jibutiqizhi
+🇩🇰	dm	qdm dmqz danmai danmaiqi qidanmai danmaiguoqi danmaiqizhi
+🇩🇲	dmnk	qdmnk dmnkqz duominike duominikeqi qiduominike duominikeguoqi duominikeqizhi
+🇩🇴	dmnjghg	qdmnjghg dmnjghgqz duominijiagongheguo duominijiagongheguoqi qiduominijiagongheguo duominijiagongheguoguoqi duominijiagongheguoqizhi
+🇩🇿	aejly	qaejly aejlyqz aerjiliya aerjiliyaqi qiaerjiliya aerjiliyaguoqi aerjiliyaqizhi
+🇪🇦	xdjmlly	qxdjmlly xdjmllyqz xiudajimeililiya qixiudajimeililiya xiudajimeililiyaqi xiudajimeililiyaguoqi xiudajimeililiyaqizhi
+🇪🇨	egde	qegde egdeqz eguaduoer eguaduoerqi qieguaduoer eguaduoerguoqi eguaduoerqizhi
+🇪🇪	asny	qasny asnyqz aishaniya aishaniyaqi qiaishaniya aishaniyaguoqi aishaniyaqizhi
+🇪🇬	qaj	aiji ajqz aijiqi qiaiji aijiguoqi aijiqizhi
+🇪🇭	xshl	qxshl xshlqz xisahala qixisahala xisahalaqi xisahalaguoqi xisahalaqizhi
+🇪🇷	eltly	qeltly eltlyqz eliteliya eliteliyaqi qieliteliya eliteliyaguoqi eliteliyaqizhi
+🇪🇸	qxby	xbyqz xibanya qixibanya xibanyaqi xibanyaguoqi xibanyaqizhi
+🇪🇹	aseby	qaseby asebyqz aisaiebiya aisaiebiyaqi qiaisaiebiya aisaiebiyaguoqi aisaiebiyaqizhi
+🇪🇺	omqz	ozlm omqzbq oumeng oumengqi qioumeng oumengguoqi oumengqizhi ouzhoulianmeng oumengqizhibiaoqing
+🇫🇮	flqz	fenlan fenlanqi qifenlan fenlanguoqi fenlanqizhi
+🇫🇯	qfj	fjqz feijiqi qifeiji feijiguoqi feijiqizhi
+🇫🇰	fklqd	qfklqd fklqdqz fukelanqundao fukelanqundaoqi qifukelanqundao fukelanqundaoguoqi fukelanqundaoqizhi
+🇫🇲	mklnxy	qmklnxy mklnxyqz mikeluonixiya mikeluonixiyaqi qimikeluonixiya mikeluonixiyaguoqi mikeluonixiyaqizhi
+🇫🇴	flqd	qflqd flqdqz faluoqundao faluoqundaoqi qifaluoqundao faluoqundaoguoqi faluoqundaoqizhi
+🇫🇷	qfg	fgqz faguo faguoqi qifaguo faguoguoqi faguoqizhi
+🇬🇦	jpqz	qijp jiapeng jiapengqi qijiapeng jiapengguoqi jiapengqizhi
+🇬🇧	mzq	qyg ygqz ygmzq miziqi yingguo qiyingguo yingguoqi yingguoguoqi yingguoqizhi yingguomiziqi
+🇬🇩	glnd	qglnd glndqz gelinnada gelinnadaqi qigelinnada gelinnadaguoqi gelinnadaqizhi
+🇬🇪	gljy	qgljy gljyqz gelujiya gelujiyaqi qigelujiya gelujiyaguoqi gelujiyaqizhi
+🇬🇫	fsgyn	qfsgyn fsgynqz fashuguiyana fashuguiyanaqi qifashuguiyana fashuguiyanaguoqi fashuguiyanaqizhi
+🇬🇬	gxd	qgxd gxdqz genxidao genxidaoqi qigenxidao genxidaoguoqi genxidaoqizhi
+🇬🇭	qjn	jnqz jiana jianaqi qijiana jianaguoqi jianaqizhi
+🇬🇮	zblt	qzblt zbltqz zhibuluotuo qizhibuluotuo zhibuluotuoqi zhibuluotuoguoqi zhibuluotuoqizhi
+🇬🇱	gll	qgll gllqz gelinglan gelinglanqi qigelinglan gelinglanguoqi gelinglanqizhi
+🇬🇲	gby	qgby gbyqz gangbiya gangbiyaqi qigangbiya gangbiyaguoqi gangbiyaqizhi
+🇬🇳	jny	qjny jnyqz jineiya jineiyaqi qijineiya jineiyaguoqi jineiyaqizhi
+🇬🇵	gdlp	qgdlp gdlpqz guadeluopu guadeluopuqi qiguadeluopu guadeluopuguoqi guadeluopuqizhi
+🇬🇶	cdjny	qcdjny cdjnyqz chidaojineiya chidaojineiyaqi qichidaojineiya chidaojineiyaguoqi chidaojineiyaqizhi
+🇬🇷	qxl	xlqz qixila xilaqi xilaguoqi xilaqizhi
+🇬🇸	nqzydq	nqzyhnswqqd qnqzyhnswqqd nqzyhnswqqdqz nanqiaozhiyadaoqi nanqiaozhiyahenansangweiqiqundao nanqiaozhiyahenansangweiqiqundaoqi qinanqiaozhiyahenansangweiqiqundao nanqiaozhiyahenansangweiqiqundaoguoqi nanqiaozhiyahenansangweiqiqundaoqizhi
+🇬🇹	wdml	qwdml wdmlqz weidimala qiweidimala weidimalaqi weidimalaguoqi weidimalaqizhi
+🇬🇺	qgd	gdqz guandao guandaoqi qiguandao guandaoguoqi guandaoqizhi
+🇬🇼	jnybs	qjnybs jnybsqz jineiyabishao jineiyabishaoqi qijineiyabishao jineiyabishaoguoqi jineiyabishaoqizhi
+🇬🇾	gyn	qgyn gynqz guiyana guiyanaqi qiguiyana guiyanaguoqi guiyanaqizhi
+🇭🇰	xgq	xgqq zgxg zjhq xianggang zgxgtbxzq qzgxgtbxzq xianggangqi zgxgtbxzqqz zijinghuaqi xianggangquqi zhongguoxianggang zhongguoxianggangtebiexingzhengqu qizhongguoxianggangtebiexingzhengqu zhongguoxianggangtebiexingzhengquqi zhongguoxianggangtebiexingzhengquguoqi zhongguoxianggangtebiexingzhengquqizhi
+🇭🇲	hddhmktnqd	qhddhmktnqd hddhmktnqdqz hededaohemaiketangnaqundao hededaohemaiketangnaqundaoqi qihededaohemaiketangnaqundao hededaohemaiketangnaqundaoguoqi hededaohemaiketangnaqundaoqizhi
+🇭🇳	hdls	qhdls hdlsqz hongdoulasi hongdoulasiqi qihongdoulasi hongdoulasiguoqi hongdoulasiqizhi
+🇭🇷	kldy	qkldy kldyqz keluodiya keluodiyaqi qikeluodiya keluodiyaguoqi keluodiyaqizhi
+🇭🇹	hdqz	haidi haidiqi qihaidi haidiguoqi haidiqizhi
+🇭🇺	qxyl	xylqz xiongyali qixiongyali xiongyaliqi xiongyaliguoqi xiongyaliqizhi
+🇮🇨	jnlqd	qjnlqd jnlqdqz jianaliqundao jianaliqundaoqi qijianaliqundao jianaliqundaoguoqi jianaliqundaoqizhi
+🇮🇩	ydnxy	qydnxy ydnxyqz yindunixiya qiyindunixiya yindunixiyaqi yindunixiyaguoqi yindunixiyaqizhi
+🇮🇪	ael	qael aelqz aierlan aierlanqi qiaierlan aierlanguoqi aierlanqizhi
+🇮🇱	ysl	qysl yslqz yiselie qiyiselie yiselieqi yiselieguoqi yiselieqizhi
+🇮🇲	med	qmed medqz maendao maendaoqi qimaendao maendaoguoqi maendaoqizhi
+🇮🇳	yindu	qiyindu yinduqi yinduguoqi yinduqizhi
+🇮🇴	ysydyld	qysydyld ysydyldqz yingshuyinduyanglingdi qiyingshuyinduyanglingdi yingshuyinduyanglingdiqi yingshuyinduyanglingdiguoqi yingshuyinduyanglingdiqizhi
+🇮🇶	ylk	qylk ylkqz yilake qiyilake yilakeqi yilakeguoqi yilakeqizhi
+🇮🇷	qyl	ylqz yilang qiyilang yilangqi yilangguoqi yilangqizhi
+🇮🇸	qibd	bingdao bingdaoqi qibingdao bingdaoguoqi bingdaoqizhi
+🇮🇹	ydl	qydl ydlqz yidali qiyidali yidaliqi yidaliguoqi yidaliqizhi
+🇯🇪	qzxd	zxdqz zexidao qizexidao zexidaoqi zexidaoguoqi zexidaoqizhi
+🇯🇲	ymj	qymj ymjqz yamaijia qiyamaijia yamaijiaqi yamaijiaguoqi yamaijiaqizhi
+🇯🇴	yuedan	qiyuedan yuedanqi yuedanguoqi yuedanqizhi
+🇯🇵	rb	qrb rzw rbqz rbtyq riben qiriben ribenqi rizhiwan ribenguoqi ribenqizhi ribentaiyangqi
+🇰🇪	kny	qkny knyqz kenniya kenniyaqi qikenniya kenniyaguoqi kenniyaqizhi
+🇰🇬	jejsst	qjejsst jejsstqz jierjisisitan jierjisisitanqi qijierjisisitan jierjisisitanguoqi jierjisisitanqizhi
+🇰🇭	jpz	qjpz jpzqz jianpuzhai jianpuzhaiqi qijianpuzhai jianpuzhaiguoqi jianpuzhaiqizhi
+🇰🇮	jlbs	qjlbs jlbsqz jilibasi jilibasiqi qijilibasi jilibasiguoqi jilibasiqizhi
+🇰🇲	keml	kemoluo kemoluoqi qikemoluo kemoluoguoqi kemoluoqizhi
+🇰🇳	sjchnws	qsjchnws sjchnwsqz shengjiciheniweisi qishengjiciheniweisi shengjiciheniweisiqi shengjiciheniweisiguoqi shengjiciheniweisiqizhi
+🇰🇵	qcx	cxqz chaoxian chaoxianqi qichaoxian chaoxianguoqi chaoxianqizhi
+🇰🇷	qhg	tjq hgqz hgtjq hanguo taijiqi hanguoqi qihanguo hanguoguoqi hanguoqizhi hanguotaijiqi
+🇰🇼	kwt	qkwt kwtqz keweite keweiteqi qikeweite keweiteguoqi keweiteqizhi
+🇰🇾	kmqd	qkmqd kmqdqz kaimanqundao kaimanqundaoqi qikaimanqundao kaimanqundaoguoqi kaimanqundaoqizhi
+🇰🇿	hskst	qhskst hskstqz hasakesitan hasakesitanqi qihasakesitan hasakesitanguoqi hasakesitanqizhi
+🇱🇦	qlw	lwqz laowo laowoqi qilaowo laowoguoqi laowoqizhi
+🇱🇧	lbn	qlbn lbnqz libanen libanenqi qilibanen libanenguoqi libanenqizhi
+🇱🇨	slxy	qslxy slxyqz shengluxiya qishengluxiya shengluxiyaqi shengluxiyaguoqi shengluxiyaqizhi
+🇱🇮	lzdsd	qlzdsd lzdsdqz liezhidunshideng liezhidunshidengqi qiliezhidunshideng liezhidunshidengguoqi liezhidunshidengqizhi
+🇱🇰	sllk	qsllk sllkqz sililanka qisililanka sililankaqi sililankaguoqi sililankaqizhi
+🇱🇷	lbly	qlbly lblyqz libiliya libiliyaqi qilibiliya libiliyaguoqi libiliyaqizhi
+🇱🇸	qlst	lstqz laisuotuo laisuotuoqi qilaisuotuo laisuotuoguoqi laisuotuoqizhi
+🇱🇹	ltw	qltw ltwqz litaowan litaowanqi qilitaowan litaowanguoqi litaowanqizhi
+🇱🇺	lsb	qlsb lsbqz lusenbao lusenbaoqi qilusenbao lusenbaoguoqi lusenbaoqizhi
+🇱🇻	ltwy	qltwy ltwyqz latuoweiya latuoweiyaqi qilatuoweiya latuoweiyaguoqi latuoweiyaqizhi
+🇱🇾	lby	qlby lbyqz libiya libiyaqi qilibiya libiyaguoqi libiyaqizhi
+🇲🇦	mlg	qmlg mlgqz moluoge moluogeqi qimoluoge moluogeguoqi moluogeqizhi
+🇲🇨	mng	qmng mngqz monage monageqi qimonage monageguoqi monageqizhi
+🇲🇩	medw	qmedw medwqz moerduowa moerduowaqi qimoerduowa moerduowaguoqi moerduowaqizhi
+🇲🇪	qhs	hsqz heishan heishanqi qiheishan heishanguoqi heishanqizhi
+🇲🇫	fssmd	qfssmd fssmdqz fashushengmading fashushengmadingqi qifashushengmading fashushengmadingguoqi fashushengmadingqizhi
+🇲🇬	mdjsj	qmdjsj mdjsjqz madajiasijia madajiasijiaqi qimadajiasijia madajiasijiaguoqi madajiasijiaqizhi
+🇲🇭	mseqd	qmseqd mseqdqz mashaoerqundao mashaoerqundaoqi qimashaoerqundao mashaoerqundaoguoqi mashaoerqundaoqizhi
+🇲🇰	bmqd	qbmqd bmqdqz beimaqidun beimaqidunqi qibeimaqidun beimaqidunguoqi beimaqidunqizhi
+🇲🇱	qml	mlqz maliqi qimali maliguoqi maliqizhi
+🇲🇲	mdqz	qimd miandian miandianqi qimiandian miandianguoqi miandianqizhi
+🇲🇳	menggu	mengguqi qimenggu mengguguoqi mengguqizhi
+🇲🇴	amq	lhq amqq zgam aomen aomenqi aomenquqi lianhuaqi zgamtbxzq qzgamtbxzq zgamtbxzqqz zhongguoaomen zhongguoaomentebiexingzhengqu qizhongguoaomentebiexingzhengqu zhongguoaomentebiexingzhengquqi zhongguoaomentebiexingzhengquguoqi zhongguoaomentebiexingzhengquqizhi
+🇲🇵	bmlynqd	qbmlynqd bmlynqdqz beimaliyanaqundao beimaliyanaqundaoqi qibeimaliyanaqundao beimaliyanaqundaoguoqi beimaliyanaqundaoqizhi
+🇲🇶	mtnk	qmtnk mtnkqz matinike matinikeqi qimatinike matinikeguoqi matinikeqizhi
+🇲🇷	mltny	qmltny mltnyqz maolitaniya maolitaniyaqi qimaolitaniya maolitaniyaguoqi maolitaniyaqizhi
+🇲🇸	mtslt	qmtslt mtsltqz mengtesailate mengtesailateqi qimengtesailate mengtesailateguoqi mengtesailateqizhi
+🇲🇹	met	qmet metqz maerta maertaqi qimaerta maertaguoqi maertaqizhi
+🇲🇺	mlqs	qmlqs mlqsqz maoliqiusi maoliqiusiqi qimaoliqiusi maoliqiusiguoqi maoliqiusiqizhi
+🇲🇻	medf	qmedf medfqz maerdaifu maerdaifuqi qimaerdaifu maerdaifuguoqi maerdaifuqizhi
+🇲🇼	mlw	qmlw mlwqz malawei malaweiqi qimalawei malaweiguoqi malaweiqizhi
+🇲🇽	mxg	qmxg mxgqz moxige moxigeqi qimoxige moxigeguoqi moxigeqizhi
+🇲🇾	mlxy	qmlxy mlxyqz malaixiya malaixiyaqi qimalaixiya malaixiyaguoqi malaixiyaqizhi
+🇲🇿	msbk	qmsbk msbkqz mosangbike mosangbikeqi qimosangbike mosangbikeguoqi mosangbikeqizhi
+🇳🇦	nmby	qnmby nmbyqz namibiya namibiyaqi qinamibiya namibiyaguoqi namibiyaqizhi
+🇳🇨	xkldny	qxkldny xkldnyqz xinkaliduoniya qixinkaliduoniya xinkaliduoniyaqi xinkaliduoniyaguoqi xinkaliduoniyaqizhi
+🇳🇪	nre	qnre nreqz nirier nirierqi qinirier nirierguoqi nirierqizhi
+🇳🇫	nfkd	qnfkd nfkdqz nuofukedao nuofukedaoqi qinuofukedao nuofukedaoguoqi nuofukedaoqizhi
+🇳🇬	nrly	qnrly nrlyqz niriliya niriliyaqi qiniriliya niriliyaguoqi niriliyaqizhi
+🇳🇮	njlg	qnjlg njlgqz nijialagua nijialaguaqi qinijialagua nijialaguaguoqi nijialaguaqizhi
+🇳🇱	qhl	hlqz helan helanqi qihelan helanguoqi helanqizhi
+🇳🇴	qnw	nwqz nuowei nuoweiqi qinuowei nuoweiguoqi nuoweiqizhi
+🇳🇵	nbe	qnbe nbeqz niboer niboerqi qiniboer niboerguoqi niboerqizhi
+🇳🇷	qnl	nlqz naolu naoluqi qinaolu naoluguoqi naoluqizhi
+🇳🇺	qna	naqz niuai niuaiqi qiniuai niuaiguoqi niuaiqizhi
+🇳🇿	nxl	qxxl xxlq xxlqz niuxilan xinxilan qixinxilan xinxilanqi xinxilanguoqi xinxilanqizhi
+🇴🇲	qam	aman amqz amanqi qiaman amanguoqi amanqizhi
+🇵🇦	bnm	qbnm bnmqz banama banamaqi qibanama banamaguoqi banamaqizhi
+🇵🇪	bilu	biluqi qibilu biluguoqi biluqizhi
+🇵🇫	fsblnxy	qfsblnxy fsblnxyqz fashubolinixiya fashubolinixiyaqi qifashubolinixiya fashubolinixiyaguoqi fashubolinixiyaqizhi
+🇵🇬	bbyxjny	qbbyxjny bbyxjnyqz babuyaxinjineiya babuyaxinjineiyaqi qibabuyaxinjineiya babuyaxinjineiyaguoqi babuyaxinjineiyaqizhi
+🇵🇭	flb	qflb flbqz feilvbin feilvbinqi qifeilvbin feilvbinguoqi feilvbinqizhi
+🇵🇰	bjst	qbjst bjstqz bajisitan bajisitanqi qibajisitan bajisitanguoqi bajisitanqizhi
+🇵🇱	bolan	bolanqi qibolan bolanguoqi bolanqizhi
+🇵🇲	spaehmklqd	qspaehmklqd spaehmklqdqz shengpiaierhemikelongqundao qishengpiaierhemikelongqundao shengpiaierhemikelongqundaoqi shengpiaierhemikelongqundaoguoqi shengpiaierhemikelongqundaoqizhi
+🇵🇳	ptkeqd	qptkeqd ptkeqdqz pitekaienqundao pitekaienqundaoqi qipitekaienqundao pitekaienqundaoguoqi pitekaienqundaoqizhi
+🇵🇷	bdlg	qbdlg bdlgqz boduolige boduoligeqi qiboduolige boduoligeguoqi boduoligeqizhi
+🇵🇸	blstlt	qblstlt blstltqz balesitanlingtu balesitanlingtuqi qibalesitanlingtu balesitanlingtuguoqi balesitanlingtuqizhi
+🇵🇹	pty	qpty ptyqz putaoya putaoyaqi qiputaoya putaoyaguoqi putaoyaqizhi
+🇵🇼	pl	qpl plqz palao palaoqi qipalao palaoguoqi palaoqizhi
+🇵🇾	blg	qblg blgqz balagui balaguiqi qibalagui balaguiguoqi balaguiqizhi
+🇶🇦	kte	qkte kteqz kataer kataerqi qikataer kataerguoqi kataerqizhi
+🇷🇪	lnw	qlnw lnwqz liuniwang liuniwangqi qiliuniwang liuniwangguoqi liuniwangqizhi
+🇷🇴	lmny	qlmny lmnyqz luomaniya luomaniyaqi qiluomaniya luomaniyaguoqi luomaniyaqizhi
+🇷🇸	sewy	qsewy sewyqz saierweiya qisaierweiya saierweiyaqi saierweiyaguoqi saierweiyaqizhi
+🇷🇺	egq	els qels elslb elsqz eguoqi eluosi eluosiqi qieluosi eluosiguoqi eluosiqizhi eluosilianbang
+🇷🇼	lwd	qlwd lwdqz luwangda luwangdaqi qiluwangda luwangdaguoqi luwangdaqizhi
+🇸🇦	stq	shate stalb qstalb shateqi stalbqz shatealabo qishatealabo shatealaboqi shatealaboguoqi shatealaboqizhi
+🇸🇧	slmqd	qslmqd slmqdqz suoluomenqundao qisuoluomenqundao suoluomenqundaoqi suoluomenqundaoguoqi suoluomenqundaoqizhi
+🇸🇨	sse	sseqz saisheer qisaisheer saisheerqi saisheerguoqi saisheerqizhi
+🇸🇩	qsd	sdqz sudan qisudan sudanqi sudanguoqi sudanqizhi
+🇸🇪	rd	qrd rdqz ruidian qiruidian ruidianqi ruidianguoqi ruidianqizhi
+🇸🇬	xjp	xyq qxjp xjpqz xjpxyq xinjiapo xingyueqi qixinjiapo xinjiapoqi xinjiapoguoqi xinjiapoqizhi xinjiapoxingyueqi
+🇸🇭	shln	qshln shlnqz shenghelena qishenghelena shenghelenaqi shenghelenaguoqi shenghelenaqizhi
+🇸🇮	slwny	qslwny slwnyqz siluowenniya qisiluowenniya siluowenniyaqi siluowenniyaguoqi siluowenniyaqizhi
+🇸🇯	swebhymy	qswebhymy swebhymyqz siwaerbaheyangmayan qisiwaerbaheyangmayan siwaerbaheyangmayanqi siwaerbaheyangmayanguoqi siwaerbaheyangmayanqizhi
+🇸🇰	slfk	qslfk slfkqz siluofake qisiluofake siluofakeqi siluofakeguoqi siluofakeqizhi
+🇸🇱	slla	qslla sllaqz sailaliang qisailaliang sailaliangqi sailaliangguoqi sailaliangqizhi
+🇸🇲	smln	qsmln smlnqz shengmalinuo qishengmalinuo shengmalinuoqi shengmalinuoguoqi shengmalinuoqizhi
+🇸🇳	snje	qsnje snjeqz saineijiaer qisaineijiaer saineijiaerqi saineijiaerguoqi saineijiaerqizhi
+🇸🇴	sml	qsml smlqz suomali qisuomali suomaliqi suomaliguoqi suomaliqizhi
+🇸🇷	sln	qsln slnqz sulinan qisulinan sulinanqi sulinanguoqi sulinanqizhi
+🇸🇸	nsd	qnsd nsdqz nansudan nansudanqi qinansudan nansudanguoqi nansudanqizhi
+🇸🇹	sdmhplxb	qsdmhplxb sdmhplxbqz shengduomeihepulinxibi qishengduomeihepulinxibi shengduomeihepulinxibiqi shengduomeihepulinxibiguoqi shengduomeihepulinxibiqizhi
+🇸🇻	sewd	qsewd sewdqz saerwaduo qisaerwaduo saerwaduoqi saerwaduoguoqi saerwaduoqizhi
+🇸🇽	hssmd	qhssmd hssmdqz heshushengmading heshushengmadingqi qiheshushengmading heshushengmadingguoqi heshushengmadingqizhi
+🇸🇾	xly	qxly xlyqz xuliya qixuliya xuliyaqi xuliyaguoqi xuliyaqizhi
+🇸🇿	swsl	qswsl swslqz siweishilan qisiweishilan siweishilanqi siweishilanguoqi siweishilanqizhi
+🇹🇦	tlstdknyqd	qtlstdknyqd tlstdknyqdqz telisitandakuniyaqundao qitelisitandakuniyaqundao telisitandakuniyaqundaoqi telisitandakuniyaqundaoguoqi telisitandakuniyaqundaoqizhi
+🇹🇨	tkshkksqd	qtkshkksqd tkshkksqdqz tekesihekaikesiqundao qitekesihekaikesiqundao tekesihekaikesiqundaoqi tekesihekaikesiqundaoguoqi tekesihekaikesiqundaoqizhi
+🇹🇩	qzd	zdqz zhade qizhade zhadeqi zhadeguoqi zhadeqizhi
+🇹🇫	fsnbld	qfsnbld fsnbldqz fashunanbulingdi fashunanbulingdiqi qifashunanbulingdi fashunanbulingdiguoqi fashunanbulingdiqizhi
+🇹🇬	duoge	duogeqi qiduoge duogeguoqi duogeqizhi
+🇹🇭	qtg	tgqz taiguo qitaiguo taiguoqi taiguoguoqi taiguoqizhi
+🇹🇯	tjkst	qtjkst tjkstqz tajikesitan qitajikesitan tajikesitanqi tajikesitanguoqi tajikesitanqizhi
+🇹🇰	tkl	qtkl tklqz tuokelao qituokelao tuokelaoqi tuokelaoguoqi tuokelaoqizhi
+🇹🇱	qddw	ddwqz dongdiwen dongdiwenqi qidongdiwen dongdiwenguoqi dongdiwenqizhi
+🇹🇲	tkmst	qtkmst tkmstqz tukumansitan qitukumansitan tukumansitanqi tukumansitanguoqi tukumansitanqizhi
+🇹🇳	tns	qtns tnsqz tunisi qitunisi tunisiqi tunisiguoqi tunisiqizhi
+🇹🇴	qtj	tjqz tangjia qitangjia tangjiaqi tangjiaguoqi tangjiaqizhi
+🇹🇷	teq	qteq teqqz tuerqi qituerqi tuerqiqi tuerqiguoqi tuerqiqizhi
+🇹🇹	tlndhdbg	qtlndhdbg tlndhdbgqz telinidaheduobage qitelinidaheduobage telinidaheduobageqi telinidaheduobageguoqi telinidaheduobageqizhi
+🇹🇻	twl	qtwl twlqz tuwalu qituwalu tuwaluqi tuwaluguoqi tuwaluqizhi
+🇹🇼	qtw	twqz taiwan qitaiwan taiwanqi taiwanguoqi taiwanqizhi
+🇹🇿	tsny	qtsny tsnyqz tansangniya qitansangniya tansangniyaqi tansangniyaguoqi tansangniyaqizhi
+🇺🇦	wkl	qwkl wklqz wukelan qiwukelan wukelanqi wukelanguoqi wukelanqizhi
+🇺🇬	wgd	qwgd wgdqz wuganda qiwuganda wugandaqi wugandaguoqi wugandaqizhi
+🇺🇲	mgbtwxdy	qmgbtwxdy mgbtwxdyqz meiguobentuwaixiaodaoyu meiguobentuwaixiaodaoyuqi qimeiguobentuwaixiaodaoyu meiguobentuwaixiaodaoyuguoqi meiguobentuwaixiaodaoyuqizhi
+🇺🇳	lhg	lhgq qlhg lhghq lhgqz lianheguo lianheguoqi qilianheguo lianheguoguoqi lianheguohuiqi lianheguoqizhi
+🇺🇸	mgxtq	meiguo meiguoqi qimeiguo xingtiaoqi meiguoguoqi meiguoqizhi meiguoxingtiaoqi
+🇺🇾	wlg	qwlg wlgqz wulagui qiwulagui wulaguiqi wulaguiguoqi wulaguiqizhi
+🇺🇿	wzbkst	qwzbkst wzbkstqz wuzibiekesitan qiwuzibiekesitan wuzibiekesitanqi wuzibiekesitanguoqi wuzibiekesitanqizhi
+🇻🇦	fdg	qfdg fdgqz fandigang fandigangqi qifandigang fandigangguoqi fandigangqizhi
+🇻🇨	swsthglnds	qswsthglnds swsthglndsqz shengwensentehegelinnadingsi qishengwensentehegelinnadingsi shengwensentehegelinnadingsiqi shengwensentehegelinnadingsiguoqi shengwensentehegelinnadingsiqizhi
+🇻🇪	wnrl	qwnrl wnrlqz weineiruila qiweineiruila weineiruilaqi weineiruilaguoqi weineiruilaqizhi
+🇻🇬	yswejqd	qyswejqd yswejqdqz yingshuweierjingqundao qiyingshuweierjingqundao yingshuweierjingqundaoqi yingshuweierjingqundaoguoqi yingshuweierjingqundaoqizhi
+🇻🇮	mswejqd	qmswejqd mswejqdqz meishuweierjingqundao meishuweierjingqundaoqi qimeishuweierjingqundao meishuweierjingqundaoguoqi meishuweierjingqundaoqizhi
+🇻🇳	yn	qyn ynqz ynjxhq yuenan qiyuenan yuenanqi yuenanguoqi yuenanqizhi yuenanjinxinghongqi
+🇻🇺	wnat	qwnat wnatqz wanuatu qiwanuatu wanuatuqi wanuatuguoqi wanuatuqizhi
+🇼🇫	wlshftn	qwlshftn wlshftnqz walisihefutuna qiwalisihefutuna walisihefutunaqi walisihefutunaguoqi walisihefutunaqizhi
+🇼🇸	smy	qsmy smyqz samoya qisamoya samoyaqi samoyaguoqi samoyaqizhi
+🇽🇰	ksw	qksw kswqz kesuowo kesuowoqi qikesuowo kesuowoguoqi kesuowoqizhi
+🇾🇪	qym	ymqz yemen qiyemen yemenqi yemenguoqi yemenqizhi
+🇾🇹	myt	qmyt mytqz mayuete mayueteqi qimayuete mayueteguoqi mayueteqizhi
+🇿🇦	qnf	nfqz nanfei nanfeiqi qinanfei nanfeiguoqi nanfeiqizhi
+🇿🇲	qzby	zbyqz zanbiya qizanbiya zanbiyaqi zanbiyaguoqi zanbiyaqizhi
+🇿🇼	jbbw	qjbbw jbbwqz jinbabuwei jinbabuweiqi qijinbabuwei jinbabuweiguoqi jinbabuweiqizhi
+🏴󠁧󠁢󠁥󠁮󠁧󠁿	ygl	qygl yglq yglqz yinggelan qiyinggelan yinggelanqi yinggelanqizhi
+🏴󠁧󠁢󠁳󠁣󠁴󠁿	sgl	qsgl sglq sglqz sugelan qisugelan sugelanqi sugelanqizhi
+🏴󠁧󠁢󠁷󠁬󠁳󠁿	wes	qwes wesq wesqz weiershi qiweiershi weiershiqi weiershiqizhi
 ℗	lybq	luyinbanquan
 〄	rbgybzfh	ribengongyebiaozhunfuhao
 〠	yzxl	youzhengxiaolian
@@ -8974,9 +8974,9 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 𜻒	dzyfh	daozhiyoufuhao
 𜻓	ymljfh	yuemulianjinfuhao
 𜻔	jsyan	jiushiyan
-𜻝	fxgfxg	fangxinggenfangxinggen
-𜻞	fxgfxgfxg	fangxinggenfangxinggenfangxinggen
-𜻟	sicgh	fxgfxgfxgfxg sichonggenhao fangxinggenfangxinggenfangxinggenfangxinggen
+𜻝	ecgh	lcgh ercenggenhao liangcenggenhao shuangchonggenhao
+𜻞	sancgh	sancenggenhao sanchonggenhao
+𜻟	sicgh	sicenggenhao sichonggenhao
 𜻠	dzdz	dizhandazhong
 𜻡	dzbeis	dizhanbeishang
 𜻢	dzbse	dizhanbaise

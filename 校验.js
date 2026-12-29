@@ -47,6 +47,11 @@ let outputs=new Set
  outputs.add(c)
  }
  const file=f.split('/').pop()
+ if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
+  for(const [k,c] of Object.entries({lajitong:'🗑️',weixuanzhong:'☐',fangkuangdagou:'☑',xianggangquqi:'🇭🇰',aomenquqi:'🇲🇴',wangyouzou:'🚶‍➡️',wangzuozou:'🚶',sichonggenhao:'𜻟',baoqian:'🙏'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
+  for(const k of ['qizi','qizhibiaoqing'])assert.deepStrictEqual(local.get(k),local.get('qizhi'),k)
+  for(const k of ['xiangzuorenwubiaoqing','xiangyourenwubiaoqing'])assert.equal(local.get(k).size,6,k)
+ }
  if(file==='PersonalDictionary.zip'){
   for(const row of read('预览/精确码.tsv').slice(1).filter(Boolean)){
    const [k,c]=row.split('\t')
