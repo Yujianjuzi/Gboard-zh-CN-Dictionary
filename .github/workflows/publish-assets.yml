@@ -1,0 +1,47 @@
+name: 核对并发布词库
+on:
+  push:
+    branches: [release/v2.0]
+    paths: [".github/workflows/publish-assets.yml"]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5a2c7bb09145d4c5867fb314b9331d501c4ba6f2
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cp '导入包/精简版.zip' 'Lite.zip'
+          cp '导入包/可选空格.zip' 'Spaces.zip'
+          cp '导入包/分类/标点与成对符号.zip' 'Punctuation.zip'
+          cp '导入包/分类/表情、星座与旗帜.zip' 'Emoji.zip'
+          cp '导入包/分类/补充部首与笔画.zip' 'Radicals.zip'
+          cp '导入包/分类/卦象.zip' 'Hexagrams.zip'
+          cp '导入包/分类/货币与单位.zip' 'Units.zip'
+          cp '导入包/分类/几何与制表.zip' 'Geometry.zip'
+          cp '导入包/分类/计算机制图.zip' 'Computing.zip'
+          cp '导入包/分类/技术与专业符号.zip' 'Technical.zip'
+          cp '导入包/分类/箭头.zip' 'Arrows.zip'
+          cp '导入包/分类/康熙部首与构字.zip' 'Kangxi-IDS.zip'
+          cp '导入包/分类/拼音与拉丁字母.zip' 'Pinyin-Latin.zip'
+          cp '导入包/分类/其他全角半角符号.zip' 'Width.zip'
+          cp '导入包/分类/棋牌与音乐.zip' 'Games-Music.zip'
+          cp '导入包/分类/上下标与花体字母.zip' 'Styled-Letters.zip'
+          cp '导入包/分类/数学与分数.zip' 'Math.zip'
+          cp '导入包/分类/数字与日期.zip' 'Numbers.zip'
+          cp '导入包/分类/图标与装饰.zip' 'Icons.zip'
+          cp '导入包/分类/希腊字母与音标.zip' 'Greek-IPA.zip'
+          cp '预览/离线查询.html' 'Lookup.html'
+          cp '预览/独占码速查.tsv' 'Unique.tsv'
+          cp '预览/简码.tsv' 'Short.tsv'
+          gh release upload v2.0 'Lite.zip#精简版.zip' 'Spaces.zip#可选空格.zip' 'Punctuation.zip#标点与成对符号.zip' 'Emoji.zip#表情、星座与旗帜.zip' 'Radicals.zip#补充部首与笔画.zip' 'Hexagrams.zip#卦象.zip' 'Units.zip#货币与单位.zip' 'Geometry.zip#几何与制表.zip' 'Computing.zip#计算机制图.zip' 'Technical.zip#技术与专业符号.zip' 'Arrows.zip#箭头.zip' 'Kangxi-IDS.zip#康熙部首与构字.zip' 'Pinyin-Latin.zip#拼音与拉丁字母.zip' 'Width.zip#其他全角半角符号.zip' 'Games-Music.zip#棋牌与音乐.zip' 'Styled-Letters.zip#上下标与花体字母.zip' 'Math.zip#数学与分数.zip' 'Numbers.zip#数字与日期.zip' 'Icons.zip#图标与装饰.zip' 'Greek-IPA.zip#希腊字母与音标.zip' 'Lookup.html#离线查询.html' 'Unique.tsv#独占码速查.tsv' 'Short.tsv#简码.tsv' --clobber
+          for f in default.zip default.tsv default.html; do
+           if gh release view v2.0 --json assets -q '.assets[].name' | grep -Fx "$f"; then gh release delete-asset v2.0 "$f" -y; fi
+          done
+          gh release view v2.0 --json assets -q '.assets|length' | grep -x 24
