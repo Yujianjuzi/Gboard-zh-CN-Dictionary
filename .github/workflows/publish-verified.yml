@@ -1,0 +1,27 @@
+name: 核对并发布词库
+on:
+  push:
+    branches: [release/v2.0]
+    paths: [".github/workflows/publish-verified.yml"]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5a2c7bb09145d4c5867fb314b9331d501c4ba6f2
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view v2.0 >/dev/null 2>&1; then
+           gh release create v2.0 --target 5a2c7bb09145d4c5867fb314b9331d501c4ba6f2 --title '2.0 中文符号词库' --latest --notes '综合版收录 9,852 种字符及组合，共 80,567 条词条。建议下载 [综合版](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/raw/v2.0/导入包/PersonalDictionary.zip)，也可按需选择[精简版和分类包](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/tree/v2.0/导入包)。无需重复导入。请先备份个人词典，导入时保留压缩包格式。已通过程序校验，未做手机导入测试。'
+          fi
+          if [ "$(gh release view v2.0 --json isDraft -q .isDraft)" = true ]; then gh release edit v2.0 --draft=false --latest; fi
+          for f in 导入包/PersonalDictionary.zip 导入包/精简版.zip 导入包/可选空格.zip 导入包/分类/*.zip 预览/离线查询.html 预览/独占码速查.tsv 预览/简码.tsv; do
+           gh release upload v2.0 "$f" --clobber || { sleep 3; gh release upload v2.0 "$f" --clobber; }
+          done
+          gh release view v2.0 --json assets -q '.assets|length' | grep -x 24
