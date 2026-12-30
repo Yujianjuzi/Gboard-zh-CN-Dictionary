@@ -4,17 +4,18 @@ module.exports=({groups,Glossary,add,py})=>{
   existing.add(c)
   for(const k of keys)used.add(k)
  }
- function register(c,name,category){
-  if(existing.has(c))throw Error('重复音标 '+c)
+ function register(c,name,category,compact){
+  if(existing.has(c)&&category!=='bihuayuanyin')throw Error('重复音标 '+c)
   const p=py(name),full=p.join('')
-  const short=[-1,...p.keys()].map(i=>p.map((s,j)=>j===i?s:s[0]).join(''))
-   .find(k=>k.length<=10&&!used.has(k))
+  const variants=[-1,...p.keys()].map(i=>p.map((s,j)=>j===i?s:s[0]).join(''))
+  const short=[...variants,compact].find(k=>k&&k.length<=10&&!used.has(k))
   if(!short||used.has(full))throw Error('音标码冲突 '+name)
   used.add(full)
   used.add(short)
   existing.add(c)
   add(g,c,'guojiyinbiao','gjyb','yinbiao','yb',category,full,short)
-  Glossary.set(c,new Set([name]))
+  if(!Glossary.has(c))Glossary.set(c,new Set)
+  Glossary.get(c).add(name)
  }
  const vowels={
   '闭前':'iy','闭央':'ɨʉ','闭后':'ɯu','次闭次前':'ɪʏ','次闭次后':'-ʊ',
@@ -23,6 +24,11 @@ module.exports=({groups,Glossary,add,py})=>{
  }
  function vowel(c,stem){
   register(c+'ː',stem+'长元音','changyuanyin')
+  const nasal=(c+'\u0303').normalize('NFC')
+  const prefix=py(stem).map(s=>s[0]).join('')
+  register(nasal,stem+'鼻化元音','bihuayuanyin',prefix+'bh')
+  register(nasal+'ː',stem+'鼻化长元音','bihuachangyuanyin',prefix+'bhc')
+  register(c+'ˑ',stem+'半长元音','banchangyuanyin',prefix+'bc')
   const name=stem+'元音',key=py(name).join('')
   if(existing.has(c)&&!used.has(key)){
    add(g,c,key)

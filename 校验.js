@@ -58,6 +58,11 @@ let outputs=new Set
   for(const [k,c] of Object.entries({dzsanwu:'˧˥',diaozhiwuyi:'˥˩',liandufu:'‿',songqifu:'ʰ',yinweixiexian:'//',shupailiudianshengluehao:'︙︙',shupailiudianshenglvehao:'︙︙'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
   const longVowels=new Set([...'iyɨʉɯuɪʏʊeøɘɵɤoəɛœɜɞʌɔæɐaɶɑɒ'].map(c=>c+'ː'))
   assert.deepStrictEqual(local.get('changyuanyin'),longVowels)
+  const nasalVowels=new Set([...longVowels].map(c=>(c[0]+'\u0303').normalize('NFC')))
+  assert.deepStrictEqual(local.get('bihuayuanyin'),nasalVowels)
+  assert.deepStrictEqual(local.get('bihuachangyuanyin'),new Set([...nasalVowels].map(c=>c+'ː')))
+  assert.deepStrictEqual(local.get('banchangyuanyin'),new Set([...longVowels].map(c=>c[0]+'ˑ')))
+  for(const c of nasalVowels)if(c!==c.normalize('NFD'))assert(![...local.values()].some(v=>v.has(c.normalize('NFD'))))
   const upper=new Set('t͡s t͡sʰ t͡ʂ t͡ʂʰ t͡ɕ t͡ɕʰ t͡ʃ d͡ʒ d͡z d͡ʑ d͡ʐ'.split(' '))
   const lower=new Set([...upper].map(c=>c.replace('͡','͜')))
   for(const key of ['saicayin','secayin']){
@@ -206,7 +211,8 @@ const light=content.replace(/\n$/,'').split('\n').filter((line,i)=>{
  if(i<2)return true
  let [k,c]=line.split('\t')
  let core=cats.get(c).some(g=>['构字描述','康熙部首'].includes(g))
- return core||cats.get(c).includes('数学符号')||(!filtered.has(c)&&!cats.get(c).some(g=>['计算机制图','花体字母','拉丁扩展字母','炼金术符号'].includes(g)))
+ const nasal=all.has('bihuayuanyin\t'+c)
+ return core||nasal||cats.get(c).includes('数学符号')||(!filtered.has(c)&&!cats.get(c).some(g=>['计算机制图','花体字母','拉丁扩展字母','炼金术符号'].includes(g)))
 })
 fs.writeFileSync('预览/精简版.zip',zip.zipSync({'dictionary.txt':zip.strToU8(light.join('\n')+'\n')},{mtime:new Date(2026,0,1)}))
 const trial={kangxi:214,jg:5,bw:9,shenglvehao:null,pozhehao:null,shuminghao:null,zhongguoguoqi:null,xiangyouzoulu:null,huoshangzhixin:null,msansheng:null,daxiegama:null,pingfangmi:null}
