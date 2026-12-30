@@ -1,0 +1,53 @@
+name: 发布 2.1 并核对附件
+on:
+  push:
+    branches: [release/v2.1]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 48e8ca88a197897d9f462213cb69daca81e5e770
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cp '导入包/PersonalDictionary.zip' 'PersonalDictionary.zip'
+          cp '导入包/精简版.zip' 'Lite.zip'
+          cp '导入包/可选空格.zip' 'Spaces.zip'
+          cp '导入包/分类/标点与成对符号.zip' 'Punctuation.zip'
+          cp '导入包/分类/表情、星座与旗帜.zip' 'Emoji.zip'
+          cp '导入包/分类/补充部首与笔画.zip' 'Radicals.zip'
+          cp '导入包/分类/卦象.zip' 'Hexagrams.zip'
+          cp '导入包/分类/货币与单位.zip' 'Units.zip'
+          cp '导入包/分类/几何与制表.zip' 'Geometry.zip'
+          cp '导入包/分类/计算机制图.zip' 'Computing.zip'
+          cp '导入包/分类/技术与专业符号.zip' 'Technical.zip'
+          cp '导入包/分类/箭头.zip' 'Arrows.zip'
+          cp '导入包/分类/康熙部首与构字.zip' 'Kangxi-IDS.zip'
+          cp '导入包/分类/拼音与拉丁字母.zip' 'Pinyin-Latin.zip'
+          cp '导入包/分类/其他全角半角符号.zip' 'Width.zip'
+          cp '导入包/分类/棋牌与音乐.zip' 'Games-Music.zip'
+          cp '导入包/分类/上下标与花体字母.zip' 'Styled-Letters.zip'
+          cp '导入包/分类/数学与分数.zip' 'Math.zip'
+          cp '导入包/分类/数字与日期.zip' 'Numbers.zip'
+          cp '导入包/分类/图标与装饰.zip' 'Icons.zip'
+          cp '导入包/分类/希腊字母与音标.zip' 'Greek-IPA.zip'
+          cp '预览/离线查询.html' 'Lookup.html'
+          cp '预览/独占码速查.tsv' 'Unique.tsv'
+          cp '预览/简码.tsv' 'Short.tsv'
+          cp '预览/词库差异.tsv' 'Changes.tsv'
+          if ! gh release view v2.1 >/dev/null 2>&1; then
+            gh release create v2.1 --draft --target 48e8ca88a197897d9f462213cb69daca81e5e770 --title '2.1 中文符号词库' --notes '综合版收录 10,013 种输出、83,878 条词条，新增 161 个图标。精简版收录 7,273 种输出、61,227 条词条。新增日常说法、旗帜和方向检索，离线查询支持带声调的拼音。
+
+          建议下载 [综合版](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/download/v2.1/PersonalDictionary.zip) 或 [精简版](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/download/v2.1/Lite.zip)，也可按需选择分类包。请先备份个人词典，保留压缩包格式导入。已通过程序校验，未做手机导入测试。'
+          fi
+          gh release upload v2.1 'PersonalDictionary.zip#PersonalDictionary.zip' 'Lite.zip#精简版.zip' 'Spaces.zip#可选空格.zip' 'Punctuation.zip#标点与成对符号.zip' 'Emoji.zip#表情、星座与旗帜.zip' 'Radicals.zip#补充部首与笔画.zip' 'Hexagrams.zip#卦象.zip' 'Units.zip#货币与单位.zip' 'Geometry.zip#几何与制表.zip' 'Computing.zip#计算机制图.zip' 'Technical.zip#技术与专业符号.zip' 'Arrows.zip#箭头.zip' 'Kangxi-IDS.zip#康熙部首与构字.zip' 'Pinyin-Latin.zip#拼音与拉丁字母.zip' 'Width.zip#其他全角半角符号.zip' 'Games-Music.zip#棋牌与音乐.zip' 'Styled-Letters.zip#上下标与花体字母.zip' 'Math.zip#数学与分数.zip' 'Numbers.zip#数字与日期.zip' 'Icons.zip#图标与装饰.zip' 'Greek-IPA.zip#希腊字母与音标.zip' 'Lookup.html#离线查询.html' 'Unique.tsv#独占码速查.tsv' 'Short.tsv#简码.tsv' 'Changes.tsv#词库差异.tsv' --clobber
+          gh release view v2.1 --json assets -q '.assets[] | [.digest,.name] | @tsv' | sed 's/^sha256://;s/\t/  /' > sums
+          test "$(wc -l < sums)" = 25
+          sha256sum -c sums
+          gh release edit v2.1 --draft=false --latest
