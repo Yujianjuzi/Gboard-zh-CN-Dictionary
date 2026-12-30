@@ -48,6 +48,11 @@ let outputs=new Set
  }
  const file=f.split('/').pop()
  if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
+  assert.deepStrictEqual(local.get('putonghuadiaozhi'),new Set(['˥˥','˧˥','˨˩˦','˥˩']))
+  assert.deepStrictEqual(local.get('diaozhifuhao'),new Set('˥˦˧˨˩'))
+  for(const [k,c] of Object.entries({dhyi:'1、',qkershi:'（20）',zhuzhongyinfuhao:'ˈ',lianxieqingchiyinsaicayin:'t͡s'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  for(const [k,format] of [['dunhaobianhao',i=>i+'、'],['quanjiaokuohaobianhao',i=>'（'+i+'）']])
+   assert.deepStrictEqual(local.get(k),new Set(Array.from({length:20},(_,i)=>format(i+1))),k)
   const proper=local.get('zuijianzhenfenshu')
   assert.deepStrictEqual(local.get('lvlizi'),new Set(['Al³⁺','Cl⁻']))
   for(const [k,c] of Object.entries({lvyanglizi:'Al³⁺',lvyinlizi:'Cl⁻',eryanghuatan:'CO₂',shuifenzi:'H₂O',chengyishidefusancifang:'×10⁻³',qujiaoji:'∩',qubingji:'∪',cunzaiqieweiyi:'∃!'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)

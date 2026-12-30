@@ -4,8 +4,8 @@
 0100	017F	Latin Extended-A	128	128	已覆盖全部已分配码位
 0180	024F	Latin Extended-B	208	208	已覆盖全部已分配码位
 0250	02AF	IPA Extensions	96	96	已覆盖全部已分配码位
-02B0	02FF	Spacing Modifier Letters	80	8	部分收录
-0300	036F	Combining Diacritical Marks	112	3	部分收录
+02B0	02FF	Spacing Modifier Letters	80	17	部分收录
+0300	036F	Combining Diacritical Marks	112	6	部分收录
 0370	03FF	Greek and Coptic	135	60	部分收录
 0400	04FF	Cyrillic	256	0	暂缓，其他文字系统
 0500	052F	Cyrillic Supplement	48	0	暂缓，其他文字系统
