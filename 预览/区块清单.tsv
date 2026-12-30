@@ -326,14 +326,14 @@ FFF0	FFFF	Specials	5	0	不单独输入
 1F0A0	1F0FF	Playing Cards	82	82	已覆盖全部已分配码位
 1F100	1F1FF	Enclosed Alphanumeric Supplement	201	201	已覆盖全部已分配码位
 1F200	1F2FF	Enclosed Ideographic Supplement	64	64	已覆盖全部已分配码位
-1F300	1F5FF	Miscellaneous Symbols and Pictographs	768	616	部分收录
+1F300	1F5FF	Miscellaneous Symbols and Pictographs	768	752	部分收录
 1F600	1F64F	Emoticons	80	80	已覆盖全部已分配码位
 1F650	1F67F	Ornamental Dingbats	48	48	已覆盖全部已分配码位
-1F680	1F6FF	Transport and Map Symbols	120	105	部分收录
+1F680	1F6FF	Transport and Map Symbols	120	116	部分收录
 1F700	1F77F	Alchemical Symbols	128	128	已覆盖全部已分配码位
 1F780	1F7FF	Geometric Shapes Extended	120	120	已覆盖全部已分配码位
 1F800	1F8FF	Supplemental Arrows-C	171	171	已覆盖全部已分配码位
-1F900	1F9FF	Supplemental Symbols and Pictographs	256	240	部分收录
+1F900	1F9FF	Supplemental Symbols and Pictographs	256	254	部分收录
 1FA00	1FA6F	Chess Symbols	102	102	已覆盖全部已分配码位
 1FA70	1FAFF	Symbols and Pictographs Extended-A	128	127	部分收录
 1FB00	1FBFF	Symbols for Legacy Computing	250	250	已覆盖全部已分配码位

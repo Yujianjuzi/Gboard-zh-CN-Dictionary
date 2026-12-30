@@ -11,6 +11,8 @@ const corrections={
  '小属于':'小属于号','小包含元素':'小反向属于号','补码':'补集','双重嵌套小于':'嵌套小于号','双重嵌套大于':'嵌套大于号'
 }
 module.exports=(c,s)=>{
+ if(/^方形根(方形根){1,3}$/.test(s))return '一二三四'[s.length/3-1]+'层根号'
+ if(c==='⩐'&&s.includes('碰撞乘积'))return '带衬线闭并与粉碎积'
  if(/^[⏒-⏖]$/u.test(c))return corrections[s]||s
  if(c==='↩'&&s==='右转弯箭头')return '向左弯箭头'
  if(c==='↪'&&s==='左转弯箭头')return '向右弯箭头'

@@ -212,6 +212,8 @@ for(const [i,category,n,short] of [
 for(const [g,k] of [['上标','shangbiaozifu'],['下标','xiabiaozifu'],['带圈字母','daiquanladingzimu']]){
  for(const c of groups.get(g).keys())add(g,c,k)
 }
+require('./口语')({groups,Glossary,add,py})
+require('./补充图标')({groups,Glossary,add,py,data})
 const out='预览/',save=(f,s)=>fs.writeFileSync(out+f,s)
 fs.mkdirSync(out,{recursive:true})
 let codes=new Set,rows=new Set,src=[],check=[]
