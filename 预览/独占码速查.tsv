@@ -781,7 +781,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⨦	jhxjblx	jiahaoxiajiabolangxian
 ⨧	dxbedjh	daixiabiaoerdejiahao
 ⨨	jhdsxsjx	jiahaodaishixinsanjiaoxing
-⨩	jhddhsf	jianhaodaidouhaoshangfang
+⨩	jhsjdh	jhddhsf jianhaoshangjiadouhao jianhaodaidouhaoshangfang
 ⨪	jianhxjd	jianhaoxiajiadian
 ⨫	jhdxjd	jianhaodaixiajiangdian
 ⨬	jhdssd	jianhaodaishangshengdian
@@ -810,10 +810,10 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⩃	jjdshx	jiaojidaishanghengxian
 ⩄	jjdljy	jiaojidailuojiyu
 ⩅	bjdljh	bingjidailuojihuo
-⩆	bjsfjj	bingjishangfangjiaoji
-⩇	jjsfbj	jiaojishangfangbingji
-⩈	bjsfgsfjj	bingjishangfanggangshangfangjiaoji
-⩉	jjsfgsfbj	jiaojishangfanggangshangfangbingji
+⩆	sbxj	bjsfjj sbjxjj shangbingxiajiao shangbingjixiajiaoji bingjishangfangjiaoji
+⩇	sjxb	jjsfbj sjjxbj shangjiaoxiabing shangjiaojixiabingji jiaojishangfangbingji
+⩈	sbxjzjhx	bjsfgsfjj shangbingxiajiaozhongjianhengxian bingjishangfanggangshangfangjiaoji
+⩉	sjxbzjhx	jjsfgsfbj shangjiaoxiabingzhongjianhengxian jiaojishangfanggangshangfangbingji
 ⩊	bjphxldbj	bingjipanghexiangliandaibingji
 ⩋	jjphxldjj	jiaojipanghexiangliandaijiaoji
 ⩌	bhbjdcx	bihebingjidaichenxian
@@ -853,14 +853,14 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⩮	dhdxh	denghaodaixinghao
 ⩯	jsdydyyfzy	jinsidengyudaiyiyangfuzhongyin
 ⩰	jshxdh	jinsihaoxiadenghao
-⩱	dhsfjh	denghaoshangfangjiahao
-⩲	jhsfdh	jiahaoshangfangdenghao
-⩳	dhsfblx	denghaoshangfangbolangxian
+⩱	dhsfjh	sdhxjh shangdenghaoxiajiahao denghaoshangfangjiahao
+⩲	jhsfdh	sjhxdh shangjiahaoxiadenghao jiahaoshangfangdenghao
+⩳	dhsfblx	sdhxblx shangdenghaoxiabolangxian denghaoshangfangbolangxian
 ⩴	smhdy	shuangmaohaodengyu
 ⩵	shuangdh	shuangdenghao
 ⩶	sandh	sandenghao
-⩷	sddh	dhdedsfhedxf sidiandenghao denghaodaierdianshangfangheerdianxiafang
-⩸	djdsdsf	dengjiadaisidianshangfang
+⩷	sddh	dhsxgld dhdedsfhedxf sidiandenghao denghaoshangxiageliangdian denghaodaierdianshangfangheerdianxiafang
+⩸	djdsdsf	djhsjsd dengjiahaoshangjiasidian dengjiadaisidianshangfang
 ⩹	nqxy	neiquanxiaoyu
 ⩺	nqdy	neiquandayu
 ⩻	swhxy	shangwenhaoxiaoyu
@@ -995,7 +995,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⫾	kxsg	kongxinshugang
 ⫿	dykxsg	duoyuankongxinshugang
 ⟀	swj	sanweijiao
-⟁	skxsj	kxsjxnhxkxsjx shuangkongxinsanjiao kongxinsanjiaoxingneihanxiaokongxinsanjiaoxing
+⟁	sjtsj	skxsj sjxtsjx kxsjxnhxkxsjx sanjiaotaosanjiao shuangkongxinsanjiao sanjiaoxingtaosanjiaoxing kongxinsanjiaoxingneihanxiaokongxinsanjiaoxing
 ⟂	sxczh	shuxuechuizhihao
 ⟃	kkzj	kaikouziji
 ⟄	kkcj	kaikouchaoji
@@ -1090,9 +1090,9 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⦷	dqpx	daiquanpingxing
 ⦸	dqfxxx	daiquanfanxiangxiexian
 ⦹	dqcz	daiquanchuizhi
-⦺	sbsfy	yfgyhghdbfgysg shangbanshufenyuan yuanfengeyouhengganghedingbanfengeyoushugang
+⦺	qnddz	sbsfy yfgyhghdbfgysg quanneidaodingzi shangbanshufenyuan yuanfengeyouhengganghedingbanfengeyoushugang
 ⦻	qcha	quancha
-⦼	qnxzc	dqnszxzcffh quanneixuanzhuanchu daiquannishizhenxuanzhuanchufafuhao
+⦼	qnxzc	qnxzch dqnszxzcffh quanneixuanzhuanchu quanneixuanzhuanchuhao daiquannishizhenxuanzhuanchufafuhao
 ⦾	dqkxxmfh	daiquankongxinxiangmufuhao
 ⦿	dqxmfh	daiquanxiangmufuhao
 ⧀	qxy	quanxiaoyu
@@ -2187,14 +2187,14 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 🣖	cccyjt	chuanchachangyoujiantou
 🣗	sxxcyjt	shuangxiexianchangyoujiantou
 🣘	xchzycjt	xiachuihuanzuoyouchangjiantou
-⦨	sycj	shangyoucejiao cljdkkbjwnjtxshy celiangjiaodaikaikoubijieweineijiantouxiangshangheyou
-⦩	szcj	shangzuocejiao cljdkkbjwnjtxshz celiangjiaodaikaikoubijieweineijiantouxiangshanghezuo
-⦪	xycj	xiayoucejiao cljdkkbjwnjtxxhy celiangjiaodaikaikoubijieweineijiantouxiangxiaheyou
-⦫	xzcj	xiazuocejiao cljdkkbjwnjtxxhz celiangjiaodaikaikoubijieweineijiantouxiangxiahezuo
-⦬	yscj	youshangcejiao cljdkkbjwnjtxyhs celiangjiaodaikaikoubijieweineijiantouxiangyouheshang
-⦭	zscj	zuoshangcejiao cljdkkbjwnjtxzhs celiangjiaodaikaikoubijieweineijiantouxiangzuoheshang
-⦮	yxcj	youxiacejiao cljdkkbjwnjtxyhx celiangjiaodaikaikoubijieweineijiantouxiangyouhexia
-⦯	zxcj	zuoxiacejiao cljdkkbjwnjtxzhx celiangjiaodaikaikoubijieweineijiantouxiangzuohexia
+⦨	sycj	cljjtxspy shangyoucejiao cljdkkbjwnjtxshy celiangjiaojiantouxiangshangpianyou celiangjiaodaikaikoubijieweineijiantouxiangshangheyou
+⦩	szcj	cljjtxspz shangzuocejiao cljdkkbjwnjtxshz celiangjiaojiantouxiangshangpianzuo celiangjiaodaikaikoubijieweineijiantouxiangshanghezuo
+⦪	xycj	cljjtxxpy xiayoucejiao cljdkkbjwnjtxxhy celiangjiaojiantouxiangxiapianyou celiangjiaodaikaikoubijieweineijiantouxiangxiaheyou
+⦫	xzcj	cljjtxxpz xiazuocejiao cljdkkbjwnjtxxhz celiangjiaojiantouxiangxiapianzuo celiangjiaodaikaikoubijieweineijiantouxiangxiahezuo
+⦬	yscj	cljjtxyps youshangcejiao cljdkkbjwnjtxyhs celiangjiaojiantouxiangyoupianshang celiangjiaodaikaikoubijieweineijiantouxiangyouheshang
+⦭	zscj	cljjtxzps zuoshangcejiao cljdkkbjwnjtxzhs celiangjiaojiantouxiangzuopianshang celiangjiaodaikaikoubijieweineijiantouxiangzuoheshang
+⦮	yxcj	cljjtxypx youxiacejiao cljdkkbjwnjtxyhx celiangjiaojiantouxiangyoupianxia celiangjiaodaikaikoubijieweineijiantouxiangyouhexia
+⦯	zxcj	cljjtxzpx zuoxiacejiao cljdkkbjwnjtxzhx celiangjiaojiantouxiangzuopianxia celiangjiaodaikaikoubijieweineijiantouxiangzuohexia
 ⦳	kjhdyjtsf	kongjihedaiyoujiantoushangfang
 ⦴	kjhdzjtsf	kongjihedaizuojiantoushangfang
 ⦽	cyuansjt	chuanyuanshangjiantou
@@ -7446,6 +7446,167 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 🆩	wusun	
 🆫	cgq	chaogaoqing
 🆬	spdb	shipindianbo
+🌢	hssd	heiseshuidi
+🌣	kxty	kongxintaiyang
+🤀	sdqnkdsz	sidianquanneikuanduanshizi
+🤁	ldqnkdsz	liangdianquanneikuanduanshizi
+🤂	qnkdsz	quanneikuanduanshizi
+🤃	zbysd	zuobanyuansidian
+🤄	zuobysd	zuobanyuansandian
+🤅	zbyld	zuobanyuanliangdian
+🤆	zbyyd	zuobanyuanyidian
+🤇	zbytb	zuobanyuantubiao
+🤈	xxgx	xiangxiagouxing
+🤉	xxqkg	xiangxiaquekougou
+🤊	ddxxg	daidianxiangxiagou
+🤋	ddxxqkg	daidianxiangxiaquekougou
+🤻	xdwx	xiandaiwuxiang
+🥆	bqtb	buqiangtubiao
+🎔	zjax	zuojianaixin
+🎕	hstb	huashutubiao
+🏱	bsjq	baisanjiaoqi
+🏲	hsjq	heisanjiaoqi
+🏶	hshs	heisehuashi
+🗢	zctb	zuichuntubiao
+🎘	djkjp	daijiekoujianpan
+🎜	sxlyf	shangxinglianyinfu
+🎝	xxlyf	xiaxinglianyinfu
+📾	bxyx	bianxieyinxiang
+🕨	yxysq	youxiangyangshengqi
+🕩	yxdblb	youxiangdanbolaba
+🕪	yxsblb	youxiangsanbolaba
+🕫	kyttb	kuoyintongtubiao
+🕬	dsbkyt	daishengbokuoyintong
+🕭	xltb	lingdangxiang xianglingtubiao
+👒	zynm	zheyangnvmao
+👚	nssy	nvshishangyi
+👞	nspx	nanshipixie
+👡	nslx	nvshiliangxie
+👢	nscx	nvshichangxue
+🔾	yxyby	youxiayingbaiyuan
+🔿	ysyby	youshangyingbaiyuan
+🕀	dqytsz	daiquanyuantoushizi
+🕁	xhytsz	xiahuyuantoushizi
+🕂	ytsz	yuantoushizi
+🕃	zqksdby	zuoquekousandianbanyuan
+🕄	yqksdby	youquekousandianbanyuan
+🕅	zjbz	zhangjiebiaozhi
+🕆	kxldsz	kongxinladingshizi
+🕇	cldsz	culadingshizi
+🕈	ketsz	kaierteshizi
+🕏	shebei	yaoxsb yaoxueshebei yaofangbiaozhi
+🕱	hskljcg	heisekuloujiaochagu
+🕲	jzdb	jinzhidaoban
+🕻	zctt	zuotingtong zuocetingtong
+🕼	ttdz	tingtongdaizhi
+🕽	yctt	youtingtong youcetingtong
+🕾	bsajdh	baiseanjiandianhua
+🕿	hsajdh	heiseanjiandianhua
+🖀	tzjtqdh	tiaozhijietiaoqidianhua
+🖁	fgsj	fangaishouji fangaidianhua
+🖂	xfbm	xinfengbeimian
+🖃	typxf	tieyoupiaoxinfeng
+🖄	sdxf	kuaijianxinfeng shandianxinfeng
+🖅	fxxf	feixingxinfeng
+🖆	ypxfjb	youpiaoxinfengjiabi
+🖈	hstd	heisetuding
+🖉	zxqb	zuoxiaqianbi
+🖎	zsxz	zuoshouxiezi zuoshouxiezitubiao
+🕮	sbtb	shubentubiao
+🖏	dzqrss	daozhuanquerenshoushi
+🖑	fxzs	fanxiangzhangshou
+🖒	fxmzxs	fanxiangmuzhixiangshang
+🖓	fxmzxx	fanxiangmuzhixiangxia
+🖔	fxslss	fanxiangshenglishoushi
+🖗	kxzsxz	kongxinzuoshouxiazhi
+🖘	kxcszz	kongxinceshouzuozhi
+🖙	kxcsyz	kongxinceshouyouzhi
+🖚	sxcszz	shixinceshouzuozhi
+🖛	sxcsyz	shixinceshouyouzhi
+🖜	sxsbzz	shixinshoubeizuozhi
+🖝	sxsbyz	shixinshoubeiyouzhi
+🖞	kxcssz	kongxinceshoushangzhi
+🖟	kxcsxz	kongxinceshouxiazhi
+🖠	sxcssz	shixinceshoushangzhi
+🖡	sxcsxz	shixinceshouxiazhi
+🖢	sxsbsz	shixinshoubeishangzhi
+🖣	sxsbxz	shixinshoubeixiazhi
+🖦	jpsb	jianshu jianpanshubiao jianshutaozhuang
+🖧	stdnlw	juyuwang diannaolianwang santaidiannaolianwang
+🖩	xzjsq	xiaojisuanqi koudaijisuanqi xiuzhenjisuanqi
+🖪	hsykrp	heiseyingkeruanpan
+🖫	bsykrp	baiseyingkeruanpan
+🖬	rkrp	ruankeruanpan
+🖭	hscd	heshicidai
+🖮	yxjp	youxianjianpan
+🖯	djsb	danjianshubiao
+🖰	sjsb	shuangjianshubiao
+🖳	lsdn	laoshidiannao
+🖴	yptb	jixieyingpan yingpantubiao diannaoyingpan
+🖵	pmtb	xianshiping pingmutubiao diannaopingmu
+🖶	dyjtb	dayinjitubiao
+🖷	czjtb	chuanzhenjitubiao
+🖸	gptb	guangpantubiao
+🖹	wzwd	wenziwendang
+🖺	twwd	tuwenwendang
+🖻	tpwd	tupianwendang
+🖽	pthk	pintiehuakuang zhaopianpintie
+🖾	dchk	dachahuakuang tupianshixiao tupianjiazaishibai
+🖿	hswjj	heisewenjianjia
+🗀	wjjtb	wenjianjiatubiao guanbidewenjianjia
+🗁	dkwjjtb	zhankaiwenjianjia dakaiwenjianjiatubiao
+🗅	kbbt	kongbaibiantiao
+🗆	kbbqy	kongbaibianqianye
+🗇	kbbqb	kongbaibianqianben
+🗈	bttb	biantiaotubiao
+🗉	bqytb	bianqianyetubiao
+🗊	bqbtb	bianqianbentubiao
+🗋	kbwd	kongwendang kongbaiwendang xinjianwendang
+🗌	kbdy	kongbaidanye
+🗍	kongbdy	kongbaiduoye duozhangkongbaiye
+🗎	wdtb	wendangtubiao
+🗏	dytb	danyetubiao
+🗐	duoytb	duoyetubiao
+🗟	qzym	quanziyemian
+🗠	guptb	gushitubiao gupiaotubiao gupiaozoushi
+🗔	zmck	zhuomianchuangkou
+🗕	zuixh	zuixiaohua suodaorenwulan suoxiaochuangkou zuixiaohuachuangkou
+🗖	zuidh	zuidahua fangdachuangkou zuidahuachuangkou
+🗗	ckcd	cengdiechuangkou chongdiechuangkou chuangkouchongdie
+🗘	sszsbyjtou	shunshizhenshuangbanyuanjiantou
+🗙	qxch	quxiaochahao chuangkouguanbi guanbichuangkou
+🗚	zdzh	fangdaziti zihaojiada zitibianda zengdazihao
+🗛	jxzh	suoxiaoziti zitibianxiao jianxiaozihao zihaojianxiao
+🗤	sfssx	shangfangsanshexian
+🗥	xfssx	xiafangsanshexian
+🗦	zcssx	zuocesanshexian
+🗧	ycssx	youcesanshexian
+🗩	ydhk	youduihuakuang youduihuaqipao
+🗪	sdhk	shuangqipao liaotianqipao shuangduihuakuang
+🗫	sandhk	sangeqipao sanduihuakuang
+🗬	zskqp	zuosikaoqipao zuoxiangfaqipao
+🗭	yskqp	yousikaoqipao youxiangfaqipao
+🗮	zfnqp	zuofennuqipao
+🗰	qxqp	qingxuqipao
+🗱	sdqxqp	shandianqingxuqipao
+🗲	qxsd	qingxushandian
+🗴	sxch	shouxiechahao
+🗵	fksxc	fangkuangshouxiecha
+🗶	csxch	cushouxiechahao
+🗷	fkcsxc	fangkuangcushouxiecha
+🗸	qxdg	qingxiduigou
+🗹	fkcdg	fangkuangcuduigou
+🛆	yjsjx	yuanjiaosanjiaoxing
+🛇	jztxtb	jinzhibiaoji jinzhitongxingtubiao
+🛈	dqxxbz	yuanquanxinxi xinxitishitubiao daiquanxinxibiaozhi
+🛓	fttb	fotatubiao
+🛔	baottb	baotatubiao
+🛦	csjj	chaoshangjunji
+🛧	csfj	chaoshangfeiji
+🛨	csxfj	chaoshangxiaofeiji
+🛪	ysfj	youshangfeiji
+🛱	ymxfc	yingmianxiaofangche zhengmianxiaofangche
+🛲	cyjc	neiranjiche chaiyoujiche
 ℀	zhanghu	
 ℁	zhihan	
 ℄	zxx	zhongxinxian

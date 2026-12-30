@@ -48,6 +48,12 @@ let outputs=new Set
  }
  const file=f.split('/').pop()
  if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
+  for(const [k,c] of Object.entries({zuixiaohua:'🗕',zuidahua:'🗖',guanbichuangkou:'🗙',fangdaziti:'🗚',suoxiaoziti:'🗛',jianshu:'🖦',shangbingxiajiao:'⩆',shangjiaoxiabing:'⩇'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
+  assert.deepStrictEqual(local.get('celiangjiaojiantou'),new Set('⦨⦩⦪⦫⦬⦭⦮⦯'))
+  for(const line of read('资料/补充图标.txt').filter(Boolean)){
+   const [name,...items]=line.split(/\s+/)
+   for(const item of items)assert(outputs.has([...item][0]),file+name+item)
+  }
   for(const [k,c] of Object.entries({lajitong:'🗑️',weixuanzhong:'☐',fangkuangdagou:'☑',xianggangquqi:'🇭🇰',aomenquqi:'🇲🇴',wangyouzou:'🚶‍➡️',wangzuozou:'🚶',sichonggenhao:'𜻟',baoqian:'🙏'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
   for(const k of ['qizi','qizhibiaoqing'])assert.deepStrictEqual(local.get(k),local.get('qizhi'),k)
   for(const k of ['xiangzuorenwubiaoqing','xiangyourenwubiaoqing'])assert.equal(local.get(k).size,6,k)
