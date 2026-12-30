@@ -254,11 +254,11 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ÷	chufa	chuyi
 ŋ	reby	ruanebiyin xiaoxieeng yinbiaoeng
 ɑ	khbycyy	kaihoubuyuanchunyuanyin
-ɔ	xxkko	xiaoxiekaikouo yinbiaokaikouo
+ɔ	xxkko	xiaoxiekaikouo yinbiaokaikouo bankaihouyuanchunyuanyin
 ə	zyyy	zhongyang zhongyangyuanyin
 ʃ	qyhcy	xiaoxieesh yinbiaoesh qingyinhoucayin
 ʊ	cbchycyy	cibicihouyuanchunyuanyin
-ʌ	xxxzv	xiaoxiexuanzhuanv yinbiaoxuanzhuanv
+ʌ	xxxzv	xiaoxiexuanzhuanv yinbiaoxuanzhuanv bankaihoubuyuanchunyuanyin
 ʒ	zyhcy	xiaoxieezh yinbiaoezh zhuoyinhoucayin
 ʰ	songqifu	shangbiaoh songqifuhao
 ʲ	ehuafu	ehuafuhao shangbiaoj
@@ -4220,15 +4220,15 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 𝍶	zzjsw	zhengzijishuwu
 𝍷	hxjsy	huaxianjishuyi
 𝍸	hxjsw	huaxianjishuwu
-ɐ	xxxza	xiaoxiexuanzhuana yinbiaoxuanzhuana
+ɐ	xxxza	cikaiyangyuanyin xiaoxiexuanzhuana yinbiaoxuanzhuana
 ɒ	khycyy	kaihouyuanchunyuanyin
 ɓ	xxdgb	xiaoxiedaigoub yinbiaodaigoub
 ɕ	qyecy	qingyinecayin xiaoxiedaijuanc yinbiaodaijuanc
 ɖ	zjssy	xiaoxiedaiweid yinbiaodaiweid zhuojuansheseyin
 ɗ	xxdgd	xiaoxiedaigoud yinbiaodaigoud
-ɘ	xxfxe	xiaoxiefanxiange yinbiaofanxiange
+ɘ	xxfxe	xiaoxiefanxiange yinbiaofanxiange banbiyangbuyuanchunyuanyin
 ɚ	jszyyy	juanshezhongyangyuanyin
-ɛ	xxkke	xiaoxiekaikoue yinbiaokaikoue
+ɛ	xxkke	xiaoxiekaikoue yinbiaokaikoue bankaiqianbuyuanchunyuanyin
 ɜ	bkybycyy	bankaiyangbuyuanchunyuanyin
 ɝ	jsbkyyy	juanshebankaiyangyuanyin
 ɞ	bkyycyy	bankaiyangyuanchunyuanyin
@@ -4241,14 +4241,14 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ɥ	ycyejy	xiaoxiexuanzhuanh yinbiaoxuanzhuanh yuanchunyingejinyin
 ɦ	xxdgh	xiaoxiedaigouh yinbiaodaigouh
 ɧ	tsfycy	tongshifayincayin
-ɨ	xxdhi	xiaoxiedaihuai yinbiaodaihuai
+ɨ	xxdhi	xiaoxiedaihuai yinbiaodaihuai biyangbuyuanchunyuanyin
 ɩ	ytyb	yuetayinbiao
 ɪ	cbcqbycyy	cibiciqianbuyuanchunyuanyin
 ɫ	xxdzblxl	xiaoxiedaizhongbolangxianl yinbiaodaizhongbolangxianl
 ɬ	qcybcy	qingchiyinbiancayin
 ɭ	xxdjsgl	xiaoxiedaijuanshegoul yinbiaodaijuanshegoul
 ɮ	zcybcy	zhuochiyinbiancayin
-ɯ	xxxzm	xiaoxiexuanzhuanm yinbiaoxuanzhuanm
+ɯ	xxxzm	xiaoxiexuanzhuanm yinbiaoxuanzhuanm bihoubuyuanchunyuanyin
 ɰ	rejy	ruanejinyin
 ɱ	xxdgm	xiaoxiedaigoum yinbiaodaigoum
 ɲ	yeby	yingebiyin
@@ -4296,12 +4296,12 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ʠ	xxdgq	xiaoxiedaigouq yinbiaodaigouq
 ʡ	hysy	huiyanseyin
 ʢ	zhycy	zhuohuiyancayin
-ʣ	zcyscy	zhuochiyinsaicayin
-ʤ	zyhscy	zhuoyinhousaicayin
-ʥ	zyescy	zhuoyinesaicayin
-ʦ	qcyscy	qingchiyinsaicayin
-ʧ	qyhscy	qingyinhousaicayin
-ʨ	qyescy	qingyinesaicayin
+ʣ	zcyscy	zhuochiyinsecayin zhuochiyinsaicayin
+ʤ	zyhscy	zhuoyinhousecayin zhuoyinhousaicayin
+ʥ	zyescy	zhuoyinesecayin zhuoyinesaicayin
+ʦ	qcyscy	qingchiyinsecayin qingchiyinsaicayin
+ʧ	qyhscy	qingyinhousecayin qingyinhousaicayin
+ʨ	qyescy	qingyinesecayin qingyinesaicayin
 ʩ	bycy	biyancayin
 ʪ	qbcylz	qingbiancayinlianzi
 ʫ	zbcylz	zhuobiancayinlianzi
@@ -4364,6 +4364,49 @@ l̩	cyjby	chengyinjiebianyin
 ˤ	yanhuafu	yanhuafuhao
 ˞	jshfh	juanshehuafuhao
 ˀ	hsysb	houseyinshangbiao
+iː	bqbyccyy	biqianbuyuanchunchangyuanyin
+yː	bqyccyy	biqianyuanchunchangyuanyin
+ɨː	bybyccyy	biyangbuyuanchunchangyuanyin
+ʉː	byyccyy	biyangyuanchunchangyuanyin
+ɯː	bhbyccyy	bihoubuyuanchunchangyuanyin
+uː	bhyccyy	bihouyuanchunchangyuanyin
+ɪː	cbcqbyccyy	cibiciqianbuyuanchunchangyuanyin
+ʏː	cbcqyccyy	cibiciqianyuanchunchangyuanyin
+ʊː	cbchyccyy	cibicihouyuanchunchangyuanyin
+eː	bbqbyccyy	banbiqianbuyuanchunchangyuanyin
+øː	bbqyccyy	banbiqianyuanchunchangyuanyin
+ø	xxxgo	xiaoxiedaihuao xiaoxiexiegangou banbiqianyuanchunyuanyin
+ɘː	bbybyccyy	banbiyangbuyuanchunchangyuanyin
+ɵː	bbyyccyy	banbiyangyuanchunchangyuanyin
+ɤː	bbhbyccyy	banbihoubuyuanchunchangyuanyin
+oː	bbhyccyy	banbihouyuanchunchangyuanyin
+ɛː	bkqbyccyy	bankaiqianbuyuanchunchangyuanyin
+œː	bkqyccyy	bankaiqianyuanchunchangyuanyin
+œ	xxlzoe	xiaoxielianzioe bankaiqianyuanchunyuanyin
+ɜː	bkybyccyy	bankaiyangbuyuanchunchangyuanyin
+ɞː	bkyyccyy	bankaiyangyuanchunchangyuanyin
+ʌː	bkhbyccyy	bankaihoubuyuanchunchangyuanyin
+ɔː	bkhyccyy	bankaihouyuanchunchangyuanyin
+æː	ckqbyccyy	cikaiqianbuyuanchunchangyuanyin
+aː	kqbyccyy	kaiqianbuyuanchunchangyuanyin
+ɶː	kqyccyy	kaiqianyuanchunchangyuanyin
+ɑː	khbyccyy	kaihoubuyuanchunchangyuanyin
+ɒː	khyccyy	kaihouyuanchunchangyuanyin
+əː	zycyy	zhongyangchangyuanyin
+ɐː	ckycyy	cikaiyangchangyuanyin
+d͡ʑ	lxzyescy	lianxiezhuoyinesecayin lianxiezhuoyinesaicayin
+d͡ʐ	lxzjsscy	lianxiezhuojuanshesecayin lianxiezhuojuanshesaicayin
+t͜s	xlqcyscy	xialianqingchiyinsecayin xialianqingchiyinsaicayin
+t͜sʰ	xlsqcyscy	xialiansongqichiyinsecayin xialiansongqichiyinsaicayin
+t͜ʂ	xlqjsscy	xialianqingjuanshesecayin xialianqingjuanshesaicayin
+t͜ʂʰ	xlsqjsscy	xialiansongqijuanshesecayin xialiansongqijuanshesaicayin
+t͜ɕ	xlqyescy	xialianqingyinesecayin xialianqingyinesaicayin
+t͜ɕʰ	xlsqyescy	xialiansongqiyinesecayin xialiansongqiyinesaicayin
+t͜ʃ	xlqyhscy	xialianqingyinhousecayin xialianqingyinhousaicayin
+d͜ʒ	xlzyhscy	xialianzhuoyinhousecayin xialianzhuoyinhousaicayin
+d͜z	xlzcyscy	xialianzhuochiyinsecayin xialianzhuochiyinsaicayin
+d͜ʑ	xlzyescy	xialianzhuoyinesecayin xialianzhuoyinesaicayin
+d͜ʐ	xlzjsscy	xialianzhuojuanshesecayin xialianzhuojuanshesaicayin
 À	dxzya	daxieaqusheng daxieasisheng daxiezhongyina
 Á	dxjya	daxieaersheng daxiejianyina daxieayangping daxiedaijianyinfua
 Â	dxyyia	daxieyangyia
@@ -4416,7 +4459,6 @@ l̩	cyjby	chengyinjiebianyin
 ô	xxyyio	xiaoxieyangyio
 õ	xxblo	xiaoxiebolango
 ö	xxfyo	xiaoxiefenyino
-ø	xxxgo	xiaoxiedaihuao xiaoxiexiegangou
 ù	xxzyu	sishengu uqusheng usisheng xiaoxieuqusheng xiaoxieusisheng xiaoxiezhongyinu
 ú	ues	ershengu uersheng uyangping xiaoxiejianyinu xiaoxieuersheng xiaoxieuyangping xiaoxiedaijianyinfuu
 û	xxyyiu	xiaoxieyangyiu
@@ -4506,7 +4548,6 @@ l̩	cyjby	chengyinjiebianyin
 Ő	dxsjyo	daxieshuangjianyino
 ő	xxsjyo	xiaoxieshuangjianyino
 Œ	dxlzoe	daxielianzioe
-œ	xxlzoe	xiaoxielianzioe
 Ŕ	dxjyr	daxiejianyinr daxiedaijianyinfur
 ŕ	xxjyr	xiaoxiejianyinr xiaoxiedaijianyinfur
 Ŗ	dxryr	daxieruanyinr

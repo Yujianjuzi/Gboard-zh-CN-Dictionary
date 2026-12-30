@@ -56,6 +56,16 @@ let outputs=new Set
   const levels=['˩','˨','˧','˦','˥']
   assert.deepStrictEqual(local.get('erweidiaozhi'),new Set(levels.flatMap(a=>levels.map(b=>a+b))))
   for(const [k,c] of Object.entries({dzsanwu:'˧˥',diaozhiwuyi:'˥˩',liandufu:'‿',songqifu:'ʰ',yinweixiexian:'//',shupailiudianshengluehao:'︙︙',shupailiudianshenglvehao:'︙︙'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  const longVowels=new Set([...'iyɨʉɯuɪʏʊeøɘɵɤoəɛœɜɞʌɔæɐaɶɑɒ'].map(c=>c+'ː'))
+  assert.deepStrictEqual(local.get('changyuanyin'),longVowels)
+  const upper=new Set('t͡s t͡sʰ t͡ʂ t͡ʂʰ t͡ɕ t͡ɕʰ t͡ʃ d͡ʒ d͡z d͡ʑ d͡ʐ'.split(' '))
+  const lower=new Set([...upper].map(c=>c.replace('͡','͜')))
+  for(const key of ['saicayin','secayin']){
+   assert.deepStrictEqual(local.get('shanglian'+key),upper)
+   assert.deepStrictEqual(local.get('xialian'+key),lower)
+   assert.deepStrictEqual(local.get(key),new Set([...upper,...lower,...'ʣʤʥʦʧʨ']))
+   assert.deepStrictEqual(local.get('qingchiyin'+key),new Set(['ʦ']))
+  }
   const proper=local.get('zuijianzhenfenshu')
   assert.deepStrictEqual(local.get('lvlizi'),new Set(['Al³⁺','Cl⁻']))
   for(const [k,c] of Object.entries({lvyanglizi:'Al³⁺',lvyinlizi:'Cl⁻',eryanghuatan:'CO₂',shuifenzi:'H₂O',chengyishidefusancifang:'×10⁻³',qujiaoji:'∩',qubingji:'∪',cunzaiqieweiyi:'∃!'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
