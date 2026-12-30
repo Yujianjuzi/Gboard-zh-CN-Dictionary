@@ -53,6 +53,9 @@ let outputs=new Set
   for(const [k,c] of Object.entries({dhyi:'1、',qkershi:'（20）',zhuzhongyinfuhao:'ˈ',lianxieqingchiyinsaicayin:'t͡s'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
   for(const [k,format] of [['dunhaobianhao',i=>i+'、'],['quanjiaokuohaobianhao',i=>'（'+i+'）']])
    assert.deepStrictEqual(local.get(k),new Set(Array.from({length:20},(_,i)=>format(i+1))),k)
+  const levels=['˩','˨','˧','˦','˥']
+  assert.deepStrictEqual(local.get('erweidiaozhi'),new Set(levels.flatMap(a=>levels.map(b=>a+b))))
+  for(const [k,c] of Object.entries({dzsanwu:'˧˥',diaozhiwuyi:'˥˩',liandufu:'‿',songqifu:'ʰ',yinweixiexian:'//',shupailiudianshengluehao:'︙︙',shupailiudianshenglvehao:'︙︙'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
   const proper=local.get('zuijianzhenfenshu')
   assert.deepStrictEqual(local.get('lvlizi'),new Set(['Al³⁺','Cl⁻']))
   for(const [k,c] of Object.entries({lvyanglizi:'Al³⁺',lvyinlizi:'Cl⁻',eryanghuatan:'CO₂',shuifenzi:'H₂O',chengyishidefusancifang:'×10⁻³',qujiaoji:'∩',qubingji:'∪',cunzaiqieweiyi:'∃!'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)

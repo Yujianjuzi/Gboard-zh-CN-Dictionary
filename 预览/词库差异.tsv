@@ -22,8 +22,10 @@
 新增	baip	hPa	U+0068 U+0050 U+0061	0	1
 新增	baipa	hPa	U+0068 U+0050 U+0061	0	1
 新增	baipazuhe	hPa	U+0068 U+0050 U+0061	0	1
+新增	banchangyin	ˑ	U+02D1	0	1
 新增	banchangyinfuhao	ˑ	U+02D1	0	1
 新增	baohanciyuansu	∋	U+220B	0	1
+新增	bchangy	ˑ	U+02D1	0	1
 新增	bcyfh	ˑ	U+02D1	0	1
 新增	bczzyd	∄	U+2204	0	1
 新增	bdecf	b²	U+0062 U+00B2	0	1
@@ -35,7 +37,11 @@
 新增	bdesancifang	b³	U+0062 U+00B3	0	1
 新增	bdfym	b⁻¹	U+0062 U+207B U+00B9	0	1
 新增	bdncm	bⁿ	U+0062 U+207F	0	1
+新增	bianycz	ˡ	U+02E1	0	1
+新增	bianyinchuzu	ˡ	U+02E1	0	1
 新增	bingjiyunsuan	∪	U+222A	0	1
+新增	biqcz	ⁿ	U+207F	0	1
+新增	biqiangchuzu	ⁿ	U+207F	0	1
 新增	bitemeimiao	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	1
 新增	bitemeimiaozuhe	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	1
 新增	bjys	∪	U+222A	0	1
@@ -49,6 +55,46 @@
 新增	buhanciyuansu	∌	U+220C	0	1
 新增	bushijihedeyuansu	∉	U+2209	0	1
 新增	bushuyujihe	∉	U+2209	0	1
+新增	cdbd	//	U+002F U+002F	97	111
+新增	cdbd	〝〟	U+301D U+301F	97	111
+新增	cdbd	„“	U+201E U+201C	97	111
+新增	cdbd	‚‘	U+201A U+2018	97	111
+新增	cdbd	»«	U+00BB U+00AB	97	111
+新增	cdbd	›‹	U+203A U+2039	97	111
+新增	cdbd	『……』	U+300E U+2026 U+2026 U+300F	97	111
+新增	cdbd	‘……’	U+2018 U+2026 U+2026 U+2019	97	111
+新增	cdbd	〔……〕	U+3014 U+2026 U+2026 U+3015	97	111
+新增	cdbd	“？”	U+201C U+FF1F U+201D	97	111
+新增	cdbd	“！”	U+201C U+FF01 U+201D	97	111
+新增	cdbd	“。”	U+201C U+3002 U+201D	97	111
+新增	cdbd	（？）	U+FF08 U+FF1F U+FF09	97	111
+新增	cdbd	（！）	U+FF08 U+FF01 U+FF09	97	111
+新增	cdfh	//	U+002F U+002F	97	111
+新增	cdfh	〝〟	U+301D U+301F	97	111
+新增	cdfh	„“	U+201E U+201C	97	111
+新增	cdfh	‚‘	U+201A U+2018	97	111
+新增	cdfh	»«	U+00BB U+00AB	97	111
+新增	cdfh	›‹	U+203A U+2039	97	111
+新增	cdfh	『……』	U+300E U+2026 U+2026 U+300F	97	111
+新增	cdfh	‘……’	U+2018 U+2026 U+2026 U+2019	97	111
+新增	cdfh	〔……〕	U+3014 U+2026 U+2026 U+3015	97	111
+新增	cdfh	“？”	U+201C U+FF1F U+201D	97	111
+新增	cdfh	“！”	U+201C U+FF01 U+201D	97	111
+新增	cdfh	“。”	U+201C U+3002 U+201D	97	111
+新增	cdfh	（？）	U+FF08 U+FF1F U+FF09	97	111
+新增	cdfh	（！）	U+FF08 U+FF01 U+FF09	97	111
+新增	cfbd	︙︙	U+FE19 U+FE19	30	36
+新增	cfbd	⋯⋯	U+22EF U+22EF	30	36
+新增	cfbd	——？	U+2014 U+2014 U+FF1F	30	36
+新增	cfbd	——？！	U+2014 U+2014 U+FF1F U+FF01	30	36
+新增	cfbd	……！？	U+2026 U+2026 U+FF01 U+FF1F	30	36
+新增	cfbd	————	U+2014 U+2014 U+2014 U+2014	30	36
+新增	cffh	︙︙	U+FE19 U+FE19	31	37
+新增	cffh	⋯⋯	U+22EF U+22EF	31	37
+新增	cffh	——？	U+2014 U+2014 U+FF1F	31	37
+新增	cffh	——？！	U+2014 U+2014 U+FF1F U+FF01	31	37
+新增	cffh	……！？	U+2026 U+2026 U+FF01 U+FF1F	31	37
+新增	cffh	————	U+2014 U+2014 U+2014 U+2014	31	37
 新增	changjianjianlei	NaOH	U+004E U+0061 U+004F U+0048	0	4
 新增	changjianjianlei	KOH	U+004B U+004F U+0048	0	4
 新增	changjianjianlei	Ca(OH)₂	U+0043 U+0061 U+0028 U+004F U+0048 U+0029 U+2082	0	4
@@ -70,6 +116,48 @@
 新增	changjianyanlei	MgSO₄	U+004D U+0067 U+0053 U+004F U+2084	0	9
 新增	changyinfuhao	ː	U+02D0	0	1
 新增	chaojihuoxiangdeng	⊇	U+2287	0	1
+新增	chengdui	//	U+002F U+002F	97	111
+新增	chengdui	〝〟	U+301D U+301F	97	111
+新增	chengdui	„“	U+201E U+201C	97	111
+新增	chengdui	‚‘	U+201A U+2018	97	111
+新增	chengdui	»«	U+00BB U+00AB	97	111
+新增	chengdui	›‹	U+203A U+2039	97	111
+新增	chengdui	『……』	U+300E U+2026 U+2026 U+300F	97	111
+新增	chengdui	‘……’	U+2018 U+2026 U+2026 U+2019	97	111
+新增	chengdui	〔……〕	U+3014 U+2026 U+2026 U+3015	97	111
+新增	chengdui	“？”	U+201C U+FF1F U+201D	97	111
+新增	chengdui	“！”	U+201C U+FF01 U+201D	97	111
+新增	chengdui	“。”	U+201C U+3002 U+201D	97	111
+新增	chengdui	（？）	U+FF08 U+FF1F U+FF09	97	111
+新增	chengdui	（！）	U+FF08 U+FF01 U+FF09	97	111
+新增	chengduibiaodian	//	U+002F U+002F	97	111
+新增	chengduibiaodian	〝〟	U+301D U+301F	97	111
+新增	chengduibiaodian	„“	U+201E U+201C	97	111
+新增	chengduibiaodian	‚‘	U+201A U+2018	97	111
+新增	chengduibiaodian	»«	U+00BB U+00AB	97	111
+新增	chengduibiaodian	›‹	U+203A U+2039	97	111
+新增	chengduibiaodian	『……』	U+300E U+2026 U+2026 U+300F	97	111
+新增	chengduibiaodian	‘……’	U+2018 U+2026 U+2026 U+2019	97	111
+新增	chengduibiaodian	〔……〕	U+3014 U+2026 U+2026 U+3015	97	111
+新增	chengduibiaodian	“？”	U+201C U+FF1F U+201D	97	111
+新增	chengduibiaodian	“！”	U+201C U+FF01 U+201D	97	111
+新增	chengduibiaodian	“。”	U+201C U+3002 U+201D	97	111
+新增	chengduibiaodian	（？）	U+FF08 U+FF1F U+FF09	97	111
+新增	chengduibiaodian	（！）	U+FF08 U+FF01 U+FF09	97	111
+新增	chengduifuhao	//	U+002F U+002F	97	111
+新增	chengduifuhao	〝〟	U+301D U+301F	97	111
+新增	chengduifuhao	„“	U+201E U+201C	97	111
+新增	chengduifuhao	‚‘	U+201A U+2018	97	111
+新增	chengduifuhao	»«	U+00BB U+00AB	97	111
+新增	chengduifuhao	›‹	U+203A U+2039	97	111
+新增	chengduifuhao	『……』	U+300E U+2026 U+2026 U+300F	97	111
+新增	chengduifuhao	‘……’	U+2018 U+2026 U+2026 U+2019	97	111
+新增	chengduifuhao	〔……〕	U+3014 U+2026 U+2026 U+3015	97	111
+新增	chengduifuhao	“？”	U+201C U+FF1F U+201D	97	111
+新增	chengduifuhao	“！”	U+201C U+FF01 U+201D	97	111
+新增	chengduifuhao	“。”	U+201C U+3002 U+201D	97	111
+新增	chengduifuhao	（？）	U+FF08 U+FF1F U+FF09	97	111
+新增	chengduifuhao	（！）	U+FF08 U+FF01 U+FF09	97	111
 新增	chengshidebacifang	×10⁸	U+00D7 U+0031 U+0030 U+2078	0	1
 新增	chengshideercifang	×10²	U+00D7 U+0031 U+0030 U+00B2	0	1
 新增	chengshidefubacifang	×10⁻⁸	U+00D7 U+0031 U+0030 U+207B U+2078	0	1
@@ -150,14 +238,36 @@
 新增	chengyishidesicifang	×10⁴	U+00D7 U+0031 U+0030 U+2074	0	1
 新增	chengyishidewucifang	×10⁵	U+00D7 U+0031 U+0030 U+2075	0	1
 新增	chengyishideyicifang	×10¹	U+00D7 U+0031 U+0030 U+00B9	0	1
+新增	chongfu	︙︙	U+FE19 U+FE19	31	37
+新增	chongfu	⋯⋯	U+22EF U+22EF	31	37
+新增	chongfu	——？	U+2014 U+2014 U+FF1F	31	37
+新增	chongfu	——？！	U+2014 U+2014 U+FF1F U+FF01	31	37
+新增	chongfu	……！？	U+2026 U+2026 U+FF01 U+FF1F	31	37
+新增	chongfu	————	U+2014 U+2014 U+2014 U+2014	31	37
+新增	chongfubiaodian	︙︙	U+FE19 U+FE19	30	36
+新增	chongfubiaodian	⋯⋯	U+22EF U+22EF	30	36
+新增	chongfubiaodian	——？	U+2014 U+2014 U+FF1F	30	36
+新增	chongfubiaodian	——？！	U+2014 U+2014 U+FF1F U+FF01	30	36
+新增	chongfubiaodian	……！？	U+2026 U+2026 U+FF01 U+FF1F	30	36
+新增	chongfubiaodian	————	U+2014 U+2014 U+2014 U+2014	30	36
+新增	chongfufuhao	︙︙	U+FE19 U+FE19	30	36
+新增	chongfufuhao	⋯⋯	U+22EF U+22EF	30	36
+新增	chongfufuhao	——？	U+2014 U+2014 U+FF1F	30	36
+新增	chongfufuhao	——？！	U+2014 U+2014 U+FF1F U+FF01	30	36
+新增	chongfufuhao	……！？	U+2026 U+2026 U+FF01 U+FF1F	30	36
+新增	chongfufuhao	————	U+2014 U+2014 U+2014 U+2014	30	36
 新增	chongyaotiaojianfuhao	⇔	U+21D4	0	1
 新增	chouy	O₃	U+004F U+2083	0	1
 新增	chouyang	O₃	U+004F U+2083	0	1
 新增	chouyanghuaxueshi	O₃	U+004F U+2083	0	1
 新增	chuizhibiaoji	⊥	U+22A5	0	1
+新增	chunhuafu	ʷ	U+02B7	0	1
+新增	chunhuafuhao	ʷ	U+02B7	0	1
 新增	chunjian	Na₂CO₃	U+004E U+0061 U+2082 U+0043 U+004F U+2083	0	1
 新增	chunjianhuaxueshi	Na₂CO₃	U+004E U+0061 U+2082 U+0043 U+004F U+2083	0	1
+新增	cizhongyin	ˌ	U+02CC	0	1
 新增	cizhongyinfuhao	ˌ	U+02CC	0	1
+新增	cizhy	ˌ	U+02CC	0	1
 新增	cjhxd	⊇	U+2287	0	1
 新增	csdbcf	×10⁸	U+00D7 U+0031 U+0030 U+2078	0	1
 新增	csdecf	×10²	U+00D7 U+0031 U+0030 U+00B2	0	1
@@ -293,6 +403,8 @@
 新增	danwei	°F	U+00B0 U+0046	100	175
 新增	danweifenshu	¹⁄₁₁	U+00B9 U+2044 U+2081 U+2081	9	11
 新增	danweifenshu	¹⁄₁₂	U+00B9 U+2044 U+2081 U+2082	9	11
+新增	danyinhaoshengluehao	‘……’	U+2018 U+2026 U+2026 U+2019	0	1
+新增	danyinhaoshenglvehao	‘……’	U+2018 U+2026 U+2026 U+2019	0	1
 新增	danzhilei	H₂	U+0048 U+2082	0	8
 新增	danzhilei	O₂	U+004F U+2082	0	8
 新增	danzhilei	O₃	U+004F U+2083	0	8
@@ -319,6 +431,8 @@
 新增	danzifufenshu	¼	U+00BC	0	18
 新增	danzifufenshu	½	U+00BD	0	18
 新增	danzifufenshu	¾	U+00BE	0	18
+新增	dgdyh	‚‘	U+201A U+2018	0	1
+新增	dgsyh	„“	U+201E U+201C	0	1
 新增	dhba	8、	U+0038 U+3001	0	1
 新增	dher	2、	U+0032 U+3001	0	1
 新增	dhershi	20、	U+0032 U+0030 U+3001	0	1
@@ -355,18 +469,46 @@
 新增	dianxuezuhe	pF	U+0070 U+0046	0	14
 新增	diaoze	˨	U+02E8	0	1
 新增	diaozhier	˨	U+02E8	0	1
+新增	diaozhierer	˨˨	U+02E8 U+02E8	0	1
+新增	diaozhiersan	˨˧	U+02E8 U+02E7	0	1
+新增	diaozhiersi	˨˦	U+02E8 U+02E6	0	1
+新增	diaozhierwu	˨˥	U+02E8 U+02E5	0	1
+新增	diaozhieryi	˨˩	U+02E8 U+02E9	0	1
 新增	diaozhifuhao	˥	U+02E5	0	5
 新增	diaozhifuhao	˦	U+02E6	0	5
 新增	diaozhifuhao	˧	U+02E7	0	5
 新增	diaozhifuhao	˨	U+02E8	0	5
 新增	diaozhifuhao	˩	U+02E9	0	5
 新增	diaozhisan	˧	U+02E7	0	1
+新增	diaozhisaner	˧˨	U+02E7 U+02E8	0	1
+新增	diaozhisansan	˧˧	U+02E7 U+02E7	0	1
+新增	diaozhisansi	˧˦	U+02E7 U+02E6	0	1
+新增	diaozhisanwu	˧˥	U+02E7 U+02E5	0	1
+新增	diaozhisanyi	˧˩	U+02E7 U+02E9	0	1
 新增	diaozhisi	˦	U+02E6	0	1
+新增	diaozhisier	˦˨	U+02E6 U+02E8	0	1
+新增	diaozhisisan	˦˧	U+02E6 U+02E7	0	1
+新增	diaozhisisi	˦˦	U+02E6 U+02E6	0	1
+新增	diaozhisiwu	˦˥	U+02E6 U+02E5	0	1
+新增	diaozhisiyi	˦˩	U+02E6 U+02E9	0	1
 新增	diaozhiwu	˥	U+02E5	0	1
+新增	diaozhiwuer	˥˨	U+02E5 U+02E8	0	1
+新增	diaozhiwusan	˥˧	U+02E5 U+02E7	0	1
+新增	diaozhiwusi	˥˦	U+02E5 U+02E6	0	1
+新增	diaozhiwuwu	˥˥	U+02E5 U+02E5	0	1
+新增	diaozhiwuyi	˥˩	U+02E5 U+02E9	0	1
 新增	diaozhiyi	˩	U+02E9	0	1
+新增	diaozhiyier	˩˨	U+02E9 U+02E8	0	1
+新增	diaozhiyisan	˩˧	U+02E9 U+02E7	0	1
+新增	diaozhiyisi	˩˦	U+02E9 U+02E6	0	1
+新增	diaozhiyiwu	˩˥	U+02E9 U+02E5	0	1
+新增	diaozhiyiyi	˩˩	U+02E9 U+02E9	0	1
 新增	diaozs	˦	U+02E6	0	1
 新增	diaozw	˥	U+02E5	0	1
 新增	diaozy	˩	U+02E9	0	1
+新增	digaodanyinhao	‚‘	U+201A U+2018	0	1
+新增	digaoshuangyinhao	„“	U+201E U+201C	0	1
+新增	diweishuangpieyinhao	〝〟	U+301D U+301F	0	1
 新增	dmtqf	¬	U+00AC	0	1
 新增	duimingtiqufan	¬	U+00AC	0	1
 新增	duiyurenyi	∀	U+2200	0	1
@@ -410,8 +552,62 @@
 新增	dunhaobianhaosi	4、	U+0034 U+3001	0	1
 新增	dunhaobianhaowu	5、	U+0035 U+3001	0	1
 新增	dunhaobianhaoyi	1、	U+0031 U+3001	0	1
+新增	dwspyh	〝〟	U+301D U+301F	0	1
+新增	dyhslh	‘……’	U+2018 U+2026 U+2026 U+2019	0	1
 新增	dyry	∀	U+2200	0	1
+新增	dzerer	˨˨	U+02E8 U+02E8	0	1
+新增	dzersan	˨˧	U+02E8 U+02E7	0	1
+新增	dzersi	˨˦	U+02E8 U+02E6	0	1
+新增	dzerwu	˨˥	U+02E8 U+02E5	0	1
+新增	dzeryi	˨˩	U+02E8 U+02E9	0	1
 新增	dzhis	˧	U+02E7	0	1
+新增	dzsaner	˧˨	U+02E7 U+02E8	0	1
+新增	dzsansan	˧˧	U+02E7 U+02E7	0	1
+新增	dzsansi	˧˦	U+02E7 U+02E6	0	1
+新增	dzsanwu	˧˥	U+02E7 U+02E5	0	1
+新增	dzsanyi	˧˩	U+02E7 U+02E9	0	1
+新增	dzsier	˦˨	U+02E6 U+02E8	0	1
+新增	dzsisan	˦˧	U+02E6 U+02E7	0	1
+新增	dzsisi	˦˦	U+02E6 U+02E6	0	1
+新增	dzsiwu	˦˥	U+02E6 U+02E5	0	1
+新增	dzsiyi	˦˩	U+02E6 U+02E9	0	1
+新增	dzwuer	˥˨	U+02E5 U+02E8	0	1
+新增	dzwusan	˥˧	U+02E5 U+02E7	0	1
+新增	dzwusi	˥˦	U+02E5 U+02E6	0	1
+新增	dzwuwu	˥˥	U+02E5 U+02E5	0	1
+新增	dzwuyi	˥˩	U+02E5 U+02E9	0	1
+新增	dzyier	˩˨	U+02E9 U+02E8	0	1
+新增	dzyisan	˩˧	U+02E9 U+02E7	0	1
+新增	dzyisi	˩˦	U+02E9 U+02E6	0	1
+新增	dzyiwu	˩˥	U+02E9 U+02E5	0	1
+新增	dzyiyi	˩˩	U+02E9 U+02E9	0	1
+新增	ehuafu	ʲ	U+02B2	0	1
+新增	ehuafuhao	ʲ	U+02B2	0	1
+新增	erweidiaozhi	˥˥	U+02E5 U+02E5	0	25
+新增	erweidiaozhi	˧˥	U+02E7 U+02E5	0	25
+新增	erweidiaozhi	˥˩	U+02E5 U+02E9	0	25
+新增	erweidiaozhi	˩˩	U+02E9 U+02E9	0	25
+新增	erweidiaozhi	˩˨	U+02E9 U+02E8	0	25
+新增	erweidiaozhi	˩˧	U+02E9 U+02E7	0	25
+新增	erweidiaozhi	˩˦	U+02E9 U+02E6	0	25
+新增	erweidiaozhi	˩˥	U+02E9 U+02E5	0	25
+新增	erweidiaozhi	˨˩	U+02E8 U+02E9	0	25
+新增	erweidiaozhi	˨˨	U+02E8 U+02E8	0	25
+新增	erweidiaozhi	˨˧	U+02E8 U+02E7	0	25
+新增	erweidiaozhi	˨˦	U+02E8 U+02E6	0	25
+新增	erweidiaozhi	˨˥	U+02E8 U+02E5	0	25
+新增	erweidiaozhi	˧˩	U+02E7 U+02E9	0	25
+新增	erweidiaozhi	˧˨	U+02E7 U+02E8	0	25
+新增	erweidiaozhi	˧˧	U+02E7 U+02E7	0	25
+新增	erweidiaozhi	˧˦	U+02E7 U+02E6	0	25
+新增	erweidiaozhi	˦˩	U+02E6 U+02E9	0	25
+新增	erweidiaozhi	˦˨	U+02E6 U+02E8	0	25
+新增	erweidiaozhi	˦˧	U+02E6 U+02E7	0	25
+新增	erweidiaozhi	˦˦	U+02E6 U+02E6	0	25
+新增	erweidiaozhi	˦˥	U+02E6 U+02E5	0	25
+新增	erweidiaozhi	˥˨	U+02E5 U+02E8	0	25
+新增	erweidiaozhi	˥˧	U+02E5 U+02E7	0	25
+新增	erweidiaozhi	˥˦	U+02E5 U+02E6	0	25
 新增	eryanghuadan	NO₂	U+004E U+004F U+2082	0	1
 新增	eryanghuadanhuaxueshi	NO₂	U+004E U+004F U+2082	0	1
 新增	eryanghuagui	SiO₂	U+0053 U+0069 U+004F U+2082	0	1
@@ -424,6 +620,8 @@
 新增	eyhg	SiO₂	U+0053 U+0069 U+004F U+2082	0	1
 新增	eyhl	SO₂	U+0053 U+004F U+2082	0	1
 新增	eyht	CO₂	U+0043 U+004F U+2082	0	1
+新增	fanxiangdanjianyinhao	›‹	U+203A U+2039	0	1
+新增	fanxiangshuangjianyinhao	»«	U+00BB U+00AB	0	1
 新增	fenmuba	⅛	U+215B	0	4
 新增	fenmuba	⅜	U+215C	0	4
 新增	fenmuba	⅝	U+215D	0	4
@@ -523,69 +721,123 @@
 新增	fs	⁵⁄₁₂	U+2075 U+2044 U+2081 U+2082	26	53
 新增	fs	⁷⁄₁₂	U+2077 U+2044 U+2081 U+2082	26	53
 新增	fs	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	26	53
+新增	fxdjyh	›‹	U+203A U+2039	0	1
+新增	fxsjyh	»«	U+00BB U+00AB	0	1
 新增	gailizi	Ca²⁺	U+0043 U+0061 U+00B2 U+207A	0	1
 新增	gailizihuaxueshi	Ca²⁺	U+0043 U+0061 U+00B2 U+207A	0	1
-新增	gjyb	ˈ	U+02C8	100	129
-新增	gjyb	ˌ	U+02CC	100	129
-新增	gjyb	ː	U+02D0	100	129
-新增	gjyb	ˑ	U+02D1	100	129
-新增	gjyb	˥	U+02E5	100	129
-新增	gjyb	˦	U+02E6	100	129
-新增	gjyb	˧	U+02E7	100	129
-新增	gjyb	˨	U+02E8	100	129
-新增	gjyb	˩	U+02E9	100	129
-新增	gjyb	˥˥	U+02E5 U+02E5	100	129
-新增	gjyb	˧˥	U+02E7 U+02E5	100	129
-新增	gjyb	˨˩˦	U+02E8 U+02E9 U+02E6	100	129
-新增	gjyb	˥˩	U+02E5 U+02E9	100	129
-新增	gjyb	t͡s	U+0074 U+0361 U+0073	100	129
-新增	gjyb	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	100	129
-新增	gjyb	t͡ʂ	U+0074 U+0361 U+0282	100	129
-新增	gjyb	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	100	129
-新增	gjyb	t͡ɕ	U+0074 U+0361 U+0255	100	129
-新增	gjyb	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	100	129
-新增	gjyb	t͡ʃ	U+0074 U+0361 U+0283	100	129
-新增	gjyb	d͡ʒ	U+0064 U+0361 U+0292	100	129
-新增	gjyb	d͡z	U+0064 U+0361 U+007A	100	129
-新增	gjyb	pʰ	U+0070 U+02B0	100	129
-新增	gjyb	tʰ	U+0074 U+02B0	100	129
-新增	gjyb	kʰ	U+006B U+02B0	100	129
-新增	gjyb	n̩	U+006E U+0329	100	129
-新增	gjyb	m̩	U+006D U+0329	100	129
-新增	gjyb	l̩	U+006C U+0329	100	129
-新增	gjyb	ŋ̍	U+014B U+030D	100	129
+新增	gjyb	ˈ	U+02C8	100	155
+新增	gjyb	ˌ	U+02CC	100	155
+新增	gjyb	ː	U+02D0	100	155
+新增	gjyb	ˑ	U+02D1	100	155
+新增	gjyb	˥	U+02E5	100	155
+新增	gjyb	˦	U+02E6	100	155
+新增	gjyb	˧	U+02E7	100	155
+新增	gjyb	˨	U+02E8	100	155
+新增	gjyb	˩	U+02E9	100	155
+新增	gjyb	˥˥	U+02E5 U+02E5	100	155
+新增	gjyb	˧˥	U+02E7 U+02E5	100	155
+新增	gjyb	˨˩˦	U+02E8 U+02E9 U+02E6	100	155
+新增	gjyb	˥˩	U+02E5 U+02E9	100	155
+新增	gjyb	t͡s	U+0074 U+0361 U+0073	100	155
+新增	gjyb	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	100	155
+新增	gjyb	t͡ʂ	U+0074 U+0361 U+0282	100	155
+新增	gjyb	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	100	155
+新增	gjyb	t͡ɕ	U+0074 U+0361 U+0255	100	155
+新增	gjyb	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	100	155
+新增	gjyb	t͡ʃ	U+0074 U+0361 U+0283	100	155
+新增	gjyb	d͡ʒ	U+0064 U+0361 U+0292	100	155
+新增	gjyb	d͡z	U+0064 U+0361 U+007A	100	155
+新增	gjyb	pʰ	U+0070 U+02B0	100	155
+新增	gjyb	tʰ	U+0074 U+02B0	100	155
+新增	gjyb	kʰ	U+006B U+02B0	100	155
+新增	gjyb	n̩	U+006E U+0329	100	155
+新增	gjyb	m̩	U+006D U+0329	100	155
+新增	gjyb	l̩	U+006C U+0329	100	155
+新增	gjyb	ŋ̍	U+014B U+030D	100	155
+新增	gjyb	˩˩	U+02E9 U+02E9	100	155
+新增	gjyb	˩˨	U+02E9 U+02E8	100	155
+新增	gjyb	˩˧	U+02E9 U+02E7	100	155
+新增	gjyb	˩˦	U+02E9 U+02E6	100	155
+新增	gjyb	˩˥	U+02E9 U+02E5	100	155
+新增	gjyb	˨˩	U+02E8 U+02E9	100	155
+新增	gjyb	˨˨	U+02E8 U+02E8	100	155
+新增	gjyb	˨˧	U+02E8 U+02E7	100	155
+新增	gjyb	˨˦	U+02E8 U+02E6	100	155
+新增	gjyb	˨˥	U+02E8 U+02E5	100	155
+新增	gjyb	˧˩	U+02E7 U+02E9	100	155
+新增	gjyb	˧˨	U+02E7 U+02E8	100	155
+新增	gjyb	˧˧	U+02E7 U+02E7	100	155
+新增	gjyb	˧˦	U+02E7 U+02E6	100	155
+新增	gjyb	˦˩	U+02E6 U+02E9	100	155
+新增	gjyb	˦˨	U+02E6 U+02E8	100	155
+新增	gjyb	˦˧	U+02E6 U+02E7	100	155
+新增	gjyb	˦˦	U+02E6 U+02E6	100	155
+新增	gjyb	˦˥	U+02E6 U+02E5	100	155
+新增	gjyb	˥˨	U+02E5 U+02E8	100	155
+新增	gjyb	˥˧	U+02E5 U+02E7	100	155
+新增	gjyb	˥˦	U+02E5 U+02E6	100	155
+新增	gjyb	ˠ	U+02E0	100	155
+新增	gjyb	ˤ	U+02E4	100	155
+新增	gjyb	˞	U+02DE	100	155
+新增	gjyb	ˀ	U+02C0	100	155
 新增	glzi	Ca²⁺	U+0043 U+0061 U+00B2 U+207A	0	1
 新增	gonglimeixiaoshi	km/h	U+006B U+006D U+002F U+0068	0	1
 新增	gonglimeixiaoshizuhe	km/h	U+006B U+006D U+002F U+0068	0	1
-新增	guojiyinbiao	ˈ	U+02C8	100	129
-新增	guojiyinbiao	ˌ	U+02CC	100	129
-新增	guojiyinbiao	ː	U+02D0	100	129
-新增	guojiyinbiao	ˑ	U+02D1	100	129
-新增	guojiyinbiao	˥	U+02E5	100	129
-新增	guojiyinbiao	˦	U+02E6	100	129
-新增	guojiyinbiao	˧	U+02E7	100	129
-新增	guojiyinbiao	˨	U+02E8	100	129
-新增	guojiyinbiao	˩	U+02E9	100	129
-新增	guojiyinbiao	˥˥	U+02E5 U+02E5	100	129
-新增	guojiyinbiao	˧˥	U+02E7 U+02E5	100	129
-新增	guojiyinbiao	˨˩˦	U+02E8 U+02E9 U+02E6	100	129
-新增	guojiyinbiao	˥˩	U+02E5 U+02E9	100	129
-新增	guojiyinbiao	t͡s	U+0074 U+0361 U+0073	100	129
-新增	guojiyinbiao	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	100	129
-新增	guojiyinbiao	t͡ʂ	U+0074 U+0361 U+0282	100	129
-新增	guojiyinbiao	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	100	129
-新增	guojiyinbiao	t͡ɕ	U+0074 U+0361 U+0255	100	129
-新增	guojiyinbiao	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	100	129
-新增	guojiyinbiao	t͡ʃ	U+0074 U+0361 U+0283	100	129
-新增	guojiyinbiao	d͡ʒ	U+0064 U+0361 U+0292	100	129
-新增	guojiyinbiao	d͡z	U+0064 U+0361 U+007A	100	129
-新增	guojiyinbiao	pʰ	U+0070 U+02B0	100	129
-新增	guojiyinbiao	tʰ	U+0074 U+02B0	100	129
-新增	guojiyinbiao	kʰ	U+006B U+02B0	100	129
-新增	guojiyinbiao	n̩	U+006E U+0329	100	129
-新增	guojiyinbiao	m̩	U+006D U+0329	100	129
-新增	guojiyinbiao	l̩	U+006C U+0329	100	129
-新增	guojiyinbiao	ŋ̍	U+014B U+030D	100	129
+新增	guojiyinbiao	ˈ	U+02C8	100	155
+新增	guojiyinbiao	ˌ	U+02CC	100	155
+新增	guojiyinbiao	ː	U+02D0	100	155
+新增	guojiyinbiao	ˑ	U+02D1	100	155
+新增	guojiyinbiao	˥	U+02E5	100	155
+新增	guojiyinbiao	˦	U+02E6	100	155
+新增	guojiyinbiao	˧	U+02E7	100	155
+新增	guojiyinbiao	˨	U+02E8	100	155
+新增	guojiyinbiao	˩	U+02E9	100	155
+新增	guojiyinbiao	˥˥	U+02E5 U+02E5	100	155
+新增	guojiyinbiao	˧˥	U+02E7 U+02E5	100	155
+新增	guojiyinbiao	˨˩˦	U+02E8 U+02E9 U+02E6	100	155
+新增	guojiyinbiao	˥˩	U+02E5 U+02E9	100	155
+新增	guojiyinbiao	t͡s	U+0074 U+0361 U+0073	100	155
+新增	guojiyinbiao	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	100	155
+新增	guojiyinbiao	t͡ʂ	U+0074 U+0361 U+0282	100	155
+新增	guojiyinbiao	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	100	155
+新增	guojiyinbiao	t͡ɕ	U+0074 U+0361 U+0255	100	155
+新增	guojiyinbiao	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	100	155
+新增	guojiyinbiao	t͡ʃ	U+0074 U+0361 U+0283	100	155
+新增	guojiyinbiao	d͡ʒ	U+0064 U+0361 U+0292	100	155
+新增	guojiyinbiao	d͡z	U+0064 U+0361 U+007A	100	155
+新增	guojiyinbiao	pʰ	U+0070 U+02B0	100	155
+新增	guojiyinbiao	tʰ	U+0074 U+02B0	100	155
+新增	guojiyinbiao	kʰ	U+006B U+02B0	100	155
+新增	guojiyinbiao	n̩	U+006E U+0329	100	155
+新增	guojiyinbiao	m̩	U+006D U+0329	100	155
+新增	guojiyinbiao	l̩	U+006C U+0329	100	155
+新增	guojiyinbiao	ŋ̍	U+014B U+030D	100	155
+新增	guojiyinbiao	˩˩	U+02E9 U+02E9	100	155
+新增	guojiyinbiao	˩˨	U+02E9 U+02E8	100	155
+新增	guojiyinbiao	˩˧	U+02E9 U+02E7	100	155
+新增	guojiyinbiao	˩˦	U+02E9 U+02E6	100	155
+新增	guojiyinbiao	˩˥	U+02E9 U+02E5	100	155
+新增	guojiyinbiao	˨˩	U+02E8 U+02E9	100	155
+新增	guojiyinbiao	˨˨	U+02E8 U+02E8	100	155
+新增	guojiyinbiao	˨˧	U+02E8 U+02E7	100	155
+新增	guojiyinbiao	˨˦	U+02E8 U+02E6	100	155
+新增	guojiyinbiao	˨˥	U+02E8 U+02E5	100	155
+新增	guojiyinbiao	˧˩	U+02E7 U+02E9	100	155
+新增	guojiyinbiao	˧˨	U+02E7 U+02E8	100	155
+新增	guojiyinbiao	˧˧	U+02E7 U+02E7	100	155
+新增	guojiyinbiao	˧˦	U+02E7 U+02E6	100	155
+新增	guojiyinbiao	˦˩	U+02E6 U+02E9	100	155
+新增	guojiyinbiao	˦˨	U+02E6 U+02E8	100	155
+新增	guojiyinbiao	˦˧	U+02E6 U+02E7	100	155
+新增	guojiyinbiao	˦˦	U+02E6 U+02E6	100	155
+新增	guojiyinbiao	˦˥	U+02E6 U+02E5	100	155
+新增	guojiyinbiao	˥˨	U+02E5 U+02E8	100	155
+新增	guojiyinbiao	˥˧	U+02E5 U+02E7	100	155
+新增	guojiyinbiao	˥˦	U+02E5 U+02E6	100	155
+新增	guojiyinbiao	ˠ	U+02E0	100	155
+新增	guojiyinbiao	ˤ	U+02E4	100	155
+新增	guojiyinbiao	˞	U+02DE	100	155
+新增	guojiyinbiao	ˀ	U+02C0	100	155
 新增	haiq	He	U+0048 U+0065	0	1
 新增	haiqi	He	U+0048 U+0065	0	1
 新增	haiqihuaxueshi	He	U+0048 U+0065	0	1
@@ -616,8 +868,10 @@
 新增	hkmhs	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	1
 新增	hkms	mg/L	U+006D U+0067 U+002F U+004C	0	1
 新增	hmms	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	houseyinshangbiao	ˀ	U+02C0	0	1
 新增	hsdzh	°F	U+00B0 U+0046	0	1
 新增	hsmfz	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	hsysb	ˀ	U+02C0	0	1
 新增	huashiduzuhe	°F	U+00B0 U+0046	0	1
 新增	huaxueshi	H₂	U+0048 U+2082	0	64
 新增	huaxueshi	O₂	U+004F U+2082	0	64
@@ -949,7 +1203,12 @@
 新增	jldw	°C	U+00B0 U+0043	100	175
 新增	jldw	°F	U+00B0 U+0046	100	175
 新增	jlzi	K⁺	U+004B U+207A	0	1
+新增	jshfh	˞	U+02DE	0	1
+新增	juanshehuafuhao	˞	U+02DE	0	1
+新增	juzhongliudianshengluehao	⋯⋯	U+22EF U+22EF	0	1
+新增	juzhongliudianshenglvehao	⋯⋯	U+22EF U+22EF	0	1
 新增	jzjmm	GB/s	U+0047 U+0042 U+002F U+0073	0	1
+新增	jzldslh	⋯⋯	U+22EF U+22EF	0	1
 新增	kemeihaosheng	g/mL	U+0067 U+002F U+006D U+004C	0	1
 新增	kemeihaoshengzuhe	g/mL	U+0067 U+002F U+006D U+004C	0	1
 新增	kemeilifanglimi	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	0	1
@@ -996,6 +1255,8 @@
 新增	kexuejishufa	×10¹⁸	U+00D7 U+0031 U+0030 U+00B9 U+2078	0	36
 新增	kexuejishufa	×10⁻¹⁸	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2078	0	36
 新增	keyituichu	⇒	U+21D2	0	1
+新增	khgth	（！）	U+FF08 U+FF01 U+FF09	0	1
+新增	khwenh	（？）	U+FF08 U+FF1F U+FF09	0	1
 新增	kjhfh	∅	U+2205	0	1
 新增	kjjh	∅	U+2205	0	1
 新增	kmhs	g/mL	U+0067 U+002F U+006D U+004C	0	1
@@ -1003,6 +1264,8 @@
 新增	kmpfm	g/m²	U+0067 U+002F U+006D U+00B2	0	1
 新增	kongjihefuhao	∅	U+2205	0	1
 新增	kongjijihao	∅	U+2205	0	1
+新增	kuohaogantanhao	（！）	U+FF08 U+FF01 U+FF09	0	1
+新增	kuohaowenhao	（？）	U+FF08 U+FF1F U+FF09	0	1
 新增	kytc	⇒	U+21D2	0	1
 新增	lffm	dm³	U+0064 U+006D U+00B3	0	1
 新增	lfhmzh	mm³	U+006D U+006D U+00B3	0	1
@@ -1011,6 +1274,8 @@
 新增	lfmmxs	m³/h	U+006D U+00B3 U+002F U+0068	0	1
 新增	lfmzh	m³	U+006D U+00B3	0	1
 新增	lfqmzh	km³	U+006B U+006D U+00B3	0	1
+新增	liandufu	‿	U+203F	0	1
+新增	liandufuhao	‿	U+203F	0	1
 新增	liangxianchuizhi	⊥	U+22A5	0	1
 新增	liangxianpingxing	∥	U+2225	0	1
 新增	lianxieqingchiyinsaicayin	t͡s	U+0074 U+0361 U+0073	0	1
@@ -1048,6 +1313,8 @@
 新增	linsuangenlizi	PO₄³⁻	U+0050 U+004F U+2084 U+00B3 U+207B	0	1
 新增	linsuangenlizihuaxueshi	PO₄³⁻	U+0050 U+004F U+2084 U+00B3 U+207B	0	1
 新增	linsuanhuaxueshi	H₃PO₄	U+0048 U+2083 U+0050 U+004F U+2084	0	1
+新增	liujiaokuohaoshengluehao	〔……〕	U+3014 U+2026 U+2026 U+3015	0	1
+新增	liujiaokuohaoshenglvehao	〔……〕	U+3014 U+2026 U+2026 U+3015	0	1
 新增	liuliangzuhe	L/min	U+004C U+002F U+006D U+0069 U+006E	0	5
 新增	liuliangzuhe	L/s	U+004C U+002F U+0073	0	5
 新增	liuliangzuhe	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	5
@@ -1095,6 +1362,7 @@
 新增	ljffh	¬	U+00AC	0	1
 新增	ljhfh	∨	U+2228	0	1
 新增	ljhz	∨	U+2228	0	1
+新增	ljkhslh	〔……〕	U+3014 U+2026 U+2026 U+3015	0	1
 新增	ljyfh	∧	U+2227	0	1
 新增	lmmm	cm/s	U+0063 U+006D U+002F U+0073	0	1
 新增	lqhxs	Cl₂	U+0043 U+006C U+2082	0	1
@@ -1223,6 +1491,20 @@
 新增	pamiaozuhe	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
 新增	pasikamiao	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
 新增	pasikamiaozuhe	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	peiduifuhao	//	U+002F U+002F	97	111
+新增	peiduifuhao	〝〟	U+301D U+301F	97	111
+新增	peiduifuhao	„“	U+201E U+201C	97	111
+新增	peiduifuhao	‚‘	U+201A U+2018	97	111
+新增	peiduifuhao	»«	U+00BB U+00AB	97	111
+新增	peiduifuhao	›‹	U+203A U+2039	97	111
+新增	peiduifuhao	『……』	U+300E U+2026 U+2026 U+300F	97	111
+新增	peiduifuhao	‘……’	U+2018 U+2026 U+2026 U+2019	97	111
+新增	peiduifuhao	〔……〕	U+3014 U+2026 U+2026 U+3015	97	111
+新增	peiduifuhao	“？”	U+201C U+FF1F U+201D	97	111
+新增	peiduifuhao	“！”	U+201C U+FF01 U+201D	97	111
+新增	peiduifuhao	“。”	U+201C U+3002 U+201D	97	111
+新增	peiduifuhao	（？）	U+FF08 U+FF1F U+FF09	97	111
+新增	peiduifuhao	（！）	U+FF08 U+FF01 U+FF09	97	111
 新增	pffm	dm²	U+0064 U+006D U+00B2	0	1
 新增	pfhmzh	mm²	U+006D U+006D U+00B2	0	1
 新增	pflmzh	cm²	U+0063 U+006D U+00B2	0	1
@@ -1243,6 +1525,8 @@
 新增	pinlvzuhe	MHz	U+004D U+0048 U+007A	0	4
 新增	pinlvzuhe	GHz	U+0047 U+0048 U+007A	0	4
 新增	pmzh	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	pozhehaowenhao	——？	U+2014 U+2014 U+FF1F	0	1
+新增	pozhehaowentanhao	——？！	U+2014 U+2014 U+FF1F U+FF01	0	1
 新增	putaotang	C₆H₁₂O₆	U+0043 U+2086 U+0048 U+2081 U+2082 U+004F U+2086	0	1
 新增	putaotanghuaxueshi	C₆H₁₂O₆	U+0043 U+2086 U+0048 U+2081 U+2082 U+004F U+2086	0	1
 新增	putonghuadiaozhi	˥˥	U+02E5 U+02E5	0	4
@@ -1251,6 +1535,8 @@
 新增	putonghuadiaozhi	˥˩	U+02E5 U+02E9	0	4
 新增	putt	C₆H₁₂O₆	U+0043 U+2086 U+0048 U+2081 U+2082 U+004F U+2086	0	1
 新增	pxbj	∥	U+2225	0	1
+新增	pzhwh	——？	U+2014 U+2014 U+FF1F	0	1
+新增	pzhwth	——？！	U+2014 U+2014 U+FF1F U+FF01	0	1
 新增	qbj	∪	U+222A	0	1
 新增	qbtmm	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	0	1
 新增	qcj	∖	U+2216	0	1
@@ -1391,7 +1677,9 @@
 新增	qyhj	KOH	U+004B U+004F U+0048	0	1
 新增	qyhm	Mg(OH)₂	U+004D U+0067 U+0028 U+004F U+0048 U+0029 U+2082	0	1
 新增	qyhn	NaOH	U+004E U+0061 U+004F U+0048	0	1
+新增	rehfh	ˠ	U+02E0	0	1
 新增	renyiyige	∀	U+2200	0	1
+新增	ruanehuafuhao	ˠ	U+02E0	0	1
 新增	ryyg	∀	U+2200	0	1
 新增	saicayin	t͡s	U+0074 U+0361 U+0073	0	9
 新增	saicayin	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	0	9
@@ -1453,6 +1741,8 @@
 新增	sfzi	H₂O	U+0048 U+2082 U+004F	0	1
 新增	shangsdz	˨˩˦	U+02E8 U+02E9 U+02E6	0	1
 新增	shangshengdiaozhi	˨˩˦	U+02E8 U+02E9 U+02E6	0	1
+新增	shengluehaotanwenhao	……！？	U+2026 U+2026 U+FF01 U+FF1F	0	1
+新增	shenglvehaotanwenhao	……！？	U+2026 U+2026 U+FF01 U+FF1F	0	1
 新增	shengmeifenzhong	L/min	U+004C U+002F U+006D U+0069 U+006E	0	1
 新增	shengmeifenzhongzuhe	L/min	U+004C U+002F U+006D U+0069 U+006E	0	1
 新增	shengmeimiao	L/s	U+004C U+002F U+0073	0	1
@@ -1602,6 +1892,8 @@
 新增	shiyifzsi	⁴⁄₁₁	U+2074 U+2044 U+2081 U+2081	0	1
 新增	shiyifzwu	⁵⁄₁₁	U+2075 U+2044 U+2081 U+2081	0	1
 新增	shiyifzyi	¹⁄₁₁	U+00B9 U+2044 U+2081 U+2081	0	1
+新增	shuangzhijiaoyinhaoshengluehao	『……』	U+300E U+2026 U+2026 U+300F	0	1
+新增	shuangzhijiaoyinhaoshenglvehao	『……』	U+300E U+2026 U+2026 U+300F	0	1
 新增	shuidehuaxueshi	H₂O	U+0048 U+2082 U+004F	0	1
 新增	shuifenzi	H₂O	U+0048 U+2082 U+004F	0	1
 新增	shuifenzihuaxueshi	H₂O	U+0048 U+2082 U+004F	0	1
@@ -1611,6 +1903,8 @@
 新增	shujusulv	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	0	6
 新增	shujusulv	MB/s	U+004D U+0042 U+002F U+0073	0	6
 新增	shujusulv	GB/s	U+0047 U+0042 U+002F U+0073	0	6
+新增	shupailiudianshengluehao	︙︙	U+FE19 U+FE19	0	1
+新增	shupailiudianshenglvehao	︙︙	U+FE19 U+FE19	0	1
 新增	shuxue	x²	U+0078 U+00B2	743	843
 新增	shuxue	x³	U+0078 U+00B3	743	843
 新增	shuxue	xⁿ	U+0078 U+207F	743	843
@@ -1752,17 +2046,23 @@
 新增	shuzibianhao	（19）	U+FF08 U+0031 U+0039 U+FF09	185	225
 新增	shuzibianhao	20、	U+0032 U+0030 U+3001	185	225
 新增	shuzibianhao	（20）	U+FF08 U+0032 U+0030 U+FF09	185	225
+新增	silianpozhehao	————	U+2014 U+2014 U+2014 U+2014	0	1
 新增	siyanghuasantie	Fe₃O₄	U+0046 U+0065 U+2083 U+004F U+2084	0	1
 新增	siyanghuasantiehuaxueshi	Fe₃O₄	U+0046 U+0065 U+2083 U+004F U+2084	0	1
 新增	sjhdys	∈	U+2208	0	1
+新增	slhtwh	……！？	U+2026 U+2026 U+FF01 U+FF1F	0	1
+新增	slpzh	————	U+2014 U+2014 U+2014 U+2014	0	1
 新增	smeim	L/s	U+004C U+002F U+0073	0	1
 新增	smfz	L/min	U+004C U+002F U+006D U+0069 U+006E	0	1
 新增	songqichiyinseyin	tʰ	U+0074 U+02B0	0	1
+新增	songqifu	ʰ	U+02B0	0	1
+新增	songqifuhao	ʰ	U+02B0	0	1
 新增	songqiruaneseyin	kʰ	U+006B U+02B0	0	1
 新增	songqiseyin	pʰ	U+0070 U+02B0	0	3
 新增	songqiseyin	tʰ	U+0074 U+02B0	0	3
 新增	songqiseyin	kʰ	U+006B U+02B0	0	3
 新增	songqishuangchunseyin	pʰ	U+0070 U+02B0	0	1
+新增	spldslh	︙︙	U+FE19 U+FE19	0	1
 新增	sqcysy	tʰ	U+0074 U+02B0	0	1
 新增	sqresy	kʰ	U+006B U+02B0	0	1
 新增	sqscsy	pʰ	U+0070 U+02B0	0	1
@@ -1917,6 +2217,7 @@
 新增	szbh	（19）	U+FF08 U+0031 U+0039 U+FF09	185	225
 新增	szbh	20、	U+0032 U+0030 U+3001	185	225
 新增	szbh	（20）	U+FF08 U+0032 U+0030 U+FF09	185	225
+新增	szjyhslh	『……』	U+300E U+2026 U+2026 U+300F	0	1
 新增	tans	H₂CO₃	U+0048 U+2082 U+0043 U+004F U+2083	0	1
 新增	tansg	CaCO₃	U+0043 U+0061 U+0043 U+004F U+2083	0	1
 新增	tansuan	H₂CO₃	U+0048 U+2082 U+0043 U+004F U+2083	0	1
@@ -2050,40 +2351,69 @@
 新增	yangq	O₂	U+004F U+2082	0	1
 新增	yangqi	O₂	U+004F U+2082	0	1
 新增	yangqihuaxueshi	O₂	U+004F U+2082	0	1
+新增	yanhuafu	ˤ	U+02E4	0	1
+新增	yanhuafuhao	ˤ	U+02E4	0	1
 新增	yansuanhuaxueshi	HCl	U+0048 U+0043 U+006C	0	1
 新增	yaqi	Ar	U+0041 U+0072	0	1
 新增	yaqihuaxueshi	Ar	U+0041 U+0072	0	1
 新增	yatielizi	Fe²⁺	U+0046 U+0065 U+00B2 U+207A	0	1
 新增	yatielizihuaxueshi	Fe²⁺	U+0046 U+0065 U+00B2 U+207A	0	1
-新增	yb	ˈ	U+02C8	110	139
-新增	yb	ˌ	U+02CC	110	139
-新增	yb	ː	U+02D0	110	139
-新增	yb	ˑ	U+02D1	110	139
-新增	yb	˥	U+02E5	110	139
-新增	yb	˦	U+02E6	110	139
-新增	yb	˧	U+02E7	110	139
-新增	yb	˨	U+02E8	110	139
-新增	yb	˩	U+02E9	110	139
-新增	yb	˥˥	U+02E5 U+02E5	110	139
-新增	yb	˧˥	U+02E7 U+02E5	110	139
-新增	yb	˨˩˦	U+02E8 U+02E9 U+02E6	110	139
-新增	yb	˥˩	U+02E5 U+02E9	110	139
-新增	yb	t͡s	U+0074 U+0361 U+0073	110	139
-新增	yb	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	110	139
-新增	yb	t͡ʂ	U+0074 U+0361 U+0282	110	139
-新增	yb	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	110	139
-新增	yb	t͡ɕ	U+0074 U+0361 U+0255	110	139
-新增	yb	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	110	139
-新增	yb	t͡ʃ	U+0074 U+0361 U+0283	110	139
-新增	yb	d͡ʒ	U+0064 U+0361 U+0292	110	139
-新增	yb	d͡z	U+0064 U+0361 U+007A	110	139
-新增	yb	pʰ	U+0070 U+02B0	110	139
-新增	yb	tʰ	U+0074 U+02B0	110	139
-新增	yb	kʰ	U+006B U+02B0	110	139
-新增	yb	n̩	U+006E U+0329	110	139
-新增	yb	m̩	U+006D U+0329	110	139
-新增	yb	l̩	U+006C U+0329	110	139
-新增	yb	ŋ̍	U+014B U+030D	110	139
+新增	yb	ˈ	U+02C8	110	165
+新增	yb	ˌ	U+02CC	110	165
+新增	yb	ː	U+02D0	110	165
+新增	yb	ˑ	U+02D1	110	165
+新增	yb	˥	U+02E5	110	165
+新增	yb	˦	U+02E6	110	165
+新增	yb	˧	U+02E7	110	165
+新增	yb	˨	U+02E8	110	165
+新增	yb	˩	U+02E9	110	165
+新增	yb	˥˥	U+02E5 U+02E5	110	165
+新增	yb	˧˥	U+02E7 U+02E5	110	165
+新增	yb	˨˩˦	U+02E8 U+02E9 U+02E6	110	165
+新增	yb	˥˩	U+02E5 U+02E9	110	165
+新增	yb	t͡s	U+0074 U+0361 U+0073	110	165
+新增	yb	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	110	165
+新增	yb	t͡ʂ	U+0074 U+0361 U+0282	110	165
+新增	yb	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	110	165
+新增	yb	t͡ɕ	U+0074 U+0361 U+0255	110	165
+新增	yb	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	110	165
+新增	yb	t͡ʃ	U+0074 U+0361 U+0283	110	165
+新增	yb	d͡ʒ	U+0064 U+0361 U+0292	110	165
+新增	yb	d͡z	U+0064 U+0361 U+007A	110	165
+新增	yb	pʰ	U+0070 U+02B0	110	165
+新增	yb	tʰ	U+0074 U+02B0	110	165
+新增	yb	kʰ	U+006B U+02B0	110	165
+新增	yb	n̩	U+006E U+0329	110	165
+新增	yb	m̩	U+006D U+0329	110	165
+新增	yb	l̩	U+006C U+0329	110	165
+新增	yb	ŋ̍	U+014B U+030D	110	165
+新增	yb	˩˩	U+02E9 U+02E9	110	165
+新增	yb	˩˨	U+02E9 U+02E8	110	165
+新增	yb	˩˧	U+02E9 U+02E7	110	165
+新增	yb	˩˦	U+02E9 U+02E6	110	165
+新增	yb	˩˥	U+02E9 U+02E5	110	165
+新增	yb	˨˩	U+02E8 U+02E9	110	165
+新增	yb	˨˨	U+02E8 U+02E8	110	165
+新增	yb	˨˧	U+02E8 U+02E7	110	165
+新增	yb	˨˦	U+02E8 U+02E6	110	165
+新增	yb	˨˥	U+02E8 U+02E5	110	165
+新增	yb	˧˩	U+02E7 U+02E9	110	165
+新增	yb	˧˨	U+02E7 U+02E8	110	165
+新增	yb	˧˧	U+02E7 U+02E7	110	165
+新增	yb	˧˦	U+02E7 U+02E6	110	165
+新增	yb	˦˩	U+02E6 U+02E9	110	165
+新增	yb	˦˨	U+02E6 U+02E8	110	165
+新增	yb	˦˧	U+02E6 U+02E7	110	165
+新增	yb	˦˦	U+02E6 U+02E6	110	165
+新增	yb	˦˥	U+02E6 U+02E5	110	165
+新增	yb	˥˨	U+02E5 U+02E8	110	165
+新增	yb	˥˧	U+02E5 U+02E7	110	165
+新增	yb	˥˦	U+02E5 U+02E6	110	165
+新增	yb	ˠ	U+02E0	110	165
+新增	yb	ˤ	U+02E4	110	165
+新增	yb	˞	U+02DE	110	165
+新增	yb	ˀ	U+02C0	110	165
+新增	ycbj	ː	U+02D0	0	1
 新增	ycfh	∴	U+2234	0	1
 新增	ydecf	y²	U+0079 U+00B2	0	1
 新增	ydeercifang	y²	U+0079 U+00B2	0	1
@@ -2098,46 +2428,89 @@
 新增	ygbhyfh	⊊	U+228A	0	1
 新增	yhfh	⇒	U+21D2	0	1
 新增	yhgai	CaO	U+0043 U+0061 U+004F	0	1
+新增	yhgth	“！”	U+201C U+FF01 U+201D	0	1
+新增	yhjuh	“。”	U+201C U+3002 U+201D	0	1
 新增	yhlv	Al₂O₃	U+0041 U+006C U+2082 U+004F U+2083	0	1
 新增	yhmei	MgO	U+004D U+0067 U+004F	0	1
 新增	yhtie	Fe₂O₃	U+0046 U+0065 U+2082 U+004F U+2083	0	1
 新增	yhuat	CuO	U+0043 U+0075 U+004F	0	1
+新增	yhwenh	“？”	U+201C U+FF1F U+201D	0	1
 新增	yichun	C₂H₅OH	U+0043 U+2082 U+0048 U+2085 U+004F U+0048	0	1
 新增	yichunhuaxueshi	C₂H₅OH	U+0043 U+2082 U+0048 U+2085 U+004F U+0048	0	1
-新增	yinbiao	ˈ	U+02C8	100	129
-新增	yinbiao	ˌ	U+02CC	100	129
-新增	yinbiao	ː	U+02D0	100	129
-新增	yinbiao	ˑ	U+02D1	100	129
-新增	yinbiao	˥	U+02E5	100	129
-新增	yinbiao	˦	U+02E6	100	129
-新增	yinbiao	˧	U+02E7	100	129
-新增	yinbiao	˨	U+02E8	100	129
-新增	yinbiao	˩	U+02E9	100	129
-新增	yinbiao	˥˥	U+02E5 U+02E5	100	129
-新增	yinbiao	˧˥	U+02E7 U+02E5	100	129
-新增	yinbiao	˨˩˦	U+02E8 U+02E9 U+02E6	100	129
-新增	yinbiao	˥˩	U+02E5 U+02E9	100	129
-新增	yinbiao	t͡s	U+0074 U+0361 U+0073	100	129
-新增	yinbiao	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	100	129
-新增	yinbiao	t͡ʂ	U+0074 U+0361 U+0282	100	129
-新增	yinbiao	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	100	129
-新增	yinbiao	t͡ɕ	U+0074 U+0361 U+0255	100	129
-新增	yinbiao	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	100	129
-新增	yinbiao	t͡ʃ	U+0074 U+0361 U+0283	100	129
-新增	yinbiao	d͡ʒ	U+0064 U+0361 U+0292	100	129
-新增	yinbiao	d͡z	U+0064 U+0361 U+007A	100	129
-新增	yinbiao	pʰ	U+0070 U+02B0	100	129
-新增	yinbiao	tʰ	U+0074 U+02B0	100	129
-新增	yinbiao	kʰ	U+006B U+02B0	100	129
-新增	yinbiao	n̩	U+006E U+0329	100	129
-新增	yinbiao	m̩	U+006D U+0329	100	129
-新增	yinbiao	l̩	U+006C U+0329	100	129
-新增	yinbiao	ŋ̍	U+014B U+030D	100	129
-新增	yinbiaobiaoji	ˈ	U+02C8	0	4
-新增	yinbiaobiaoji	ˌ	U+02CC	0	4
-新增	yinbiaobiaoji	ː	U+02D0	0	4
-新增	yinbiaobiaoji	ˑ	U+02D1	0	4
+新增	yinbiao	ˈ	U+02C8	100	155
+新增	yinbiao	ˌ	U+02CC	100	155
+新增	yinbiao	ː	U+02D0	100	155
+新增	yinbiao	ˑ	U+02D1	100	155
+新增	yinbiao	˥	U+02E5	100	155
+新增	yinbiao	˦	U+02E6	100	155
+新增	yinbiao	˧	U+02E7	100	155
+新增	yinbiao	˨	U+02E8	100	155
+新增	yinbiao	˩	U+02E9	100	155
+新增	yinbiao	˥˥	U+02E5 U+02E5	100	155
+新增	yinbiao	˧˥	U+02E7 U+02E5	100	155
+新增	yinbiao	˨˩˦	U+02E8 U+02E9 U+02E6	100	155
+新增	yinbiao	˥˩	U+02E5 U+02E9	100	155
+新增	yinbiao	t͡s	U+0074 U+0361 U+0073	100	155
+新增	yinbiao	t͡sʰ	U+0074 U+0361 U+0073 U+02B0	100	155
+新增	yinbiao	t͡ʂ	U+0074 U+0361 U+0282	100	155
+新增	yinbiao	t͡ʂʰ	U+0074 U+0361 U+0282 U+02B0	100	155
+新增	yinbiao	t͡ɕ	U+0074 U+0361 U+0255	100	155
+新增	yinbiao	t͡ɕʰ	U+0074 U+0361 U+0255 U+02B0	100	155
+新增	yinbiao	t͡ʃ	U+0074 U+0361 U+0283	100	155
+新增	yinbiao	d͡ʒ	U+0064 U+0361 U+0292	100	155
+新增	yinbiao	d͡z	U+0064 U+0361 U+007A	100	155
+新增	yinbiao	pʰ	U+0070 U+02B0	100	155
+新增	yinbiao	tʰ	U+0074 U+02B0	100	155
+新增	yinbiao	kʰ	U+006B U+02B0	100	155
+新增	yinbiao	n̩	U+006E U+0329	100	155
+新增	yinbiao	m̩	U+006D U+0329	100	155
+新增	yinbiao	l̩	U+006C U+0329	100	155
+新增	yinbiao	ŋ̍	U+014B U+030D	100	155
+新增	yinbiao	˩˩	U+02E9 U+02E9	100	155
+新增	yinbiao	˩˨	U+02E9 U+02E8	100	155
+新增	yinbiao	˩˧	U+02E9 U+02E7	100	155
+新增	yinbiao	˩˦	U+02E9 U+02E6	100	155
+新增	yinbiao	˩˥	U+02E9 U+02E5	100	155
+新增	yinbiao	˨˩	U+02E8 U+02E9	100	155
+新增	yinbiao	˨˨	U+02E8 U+02E8	100	155
+新增	yinbiao	˨˧	U+02E8 U+02E7	100	155
+新增	yinbiao	˨˦	U+02E8 U+02E6	100	155
+新增	yinbiao	˨˥	U+02E8 U+02E5	100	155
+新增	yinbiao	˧˩	U+02E7 U+02E9	100	155
+新增	yinbiao	˧˨	U+02E7 U+02E8	100	155
+新增	yinbiao	˧˧	U+02E7 U+02E7	100	155
+新增	yinbiao	˧˦	U+02E7 U+02E6	100	155
+新增	yinbiao	˦˩	U+02E6 U+02E9	100	155
+新增	yinbiao	˦˨	U+02E6 U+02E8	100	155
+新增	yinbiao	˦˧	U+02E6 U+02E7	100	155
+新增	yinbiao	˦˦	U+02E6 U+02E6	100	155
+新增	yinbiao	˦˥	U+02E6 U+02E5	100	155
+新增	yinbiao	˥˨	U+02E5 U+02E8	100	155
+新增	yinbiao	˥˧	U+02E5 U+02E7	100	155
+新增	yinbiao	˥˦	U+02E5 U+02E6	100	155
+新增	yinbiao	ˠ	U+02E0	100	155
+新增	yinbiao	ˤ	U+02E4	100	155
+新增	yinbiao	˞	U+02DE	100	155
+新增	yinbiao	ˀ	U+02C0	100	155
+新增	yinbiaobiaoji	‿	U+203F	0	14
+新增	yinbiaobiaoji	ⁿ	U+207F	0	14
+新增	yinbiaobiaoji	ʰ	U+02B0	0	14
+新增	yinbiaobiaoji	ʲ	U+02B2	0	14
+新增	yinbiaobiaoji	ʷ	U+02B7	0	14
+新增	yinbiaobiaoji	ˡ	U+02E1	0	14
+新增	yinbiaobiaoji	ˈ	U+02C8	0	14
+新增	yinbiaobiaoji	ˌ	U+02CC	0	14
+新增	yinbiaobiaoji	ː	U+02D0	0	14
+新增	yinbiaobiaoji	ˑ	U+02D1	0	14
+新增	yinbiaobiaoji	ˠ	U+02E0	0	14
+新增	yinbiaobiaoji	ˤ	U+02E4	0	14
+新增	yinbiaobiaoji	˞	U+02DE	0	14
+新增	yinbiaobiaoji	ˀ	U+02C0	0	14
+新增	yinchangbiaoji	ː	U+02D0	0	1
 新增	yincifuhao	∴	U+2234	0	1
+新增	yinhaogantanhao	“！”	U+201C U+FF01 U+201D	0	1
+新增	yinhaojuhao	“。”	U+201C U+3002 U+201D	0	1
+新增	yinhaowenhao	“？”	U+201C U+FF1F U+201D	0	1
 新增	yinlizi	Cl⁻	U+0043 U+006C U+207B	0	7
 新增	yinlizi	OH⁻	U+004F U+0048 U+207B	0	7
 新增	yinlizi	NO₃⁻	U+004E U+004F U+2083 U+207B	0	7
@@ -2155,6 +2528,7 @@
 新增	yinpingdiaozhi	˥˥	U+02E5 U+02E5	0	1
 新增	yinweijihao	∵	U+2235	0	1
 新增	yinweisangedian	∵	U+2235	0	1
+新增	yinweixiexian	//	U+002F U+002F	0	1
 新增	yisuan	CH₃COOH	U+0043 U+0048 U+2083 U+0043 U+004F U+004F U+0048	0	1
 新增	yisuanhuaxueshi	CH₃COOH	U+0043 U+0048 U+2083 U+0043 U+004F U+004F U+0048	0	1
 新增	yiwanhuaxueshi	C₂H₆	U+0043 U+2082 U+0048 U+2086	0	1
@@ -2182,9 +2556,12 @@
 新增	ytlz	Fe²⁺	U+0046 U+0065 U+00B2 U+207A	0	1
 新增	yuansushuyujihe	∈	U+2208	0	1
 新增	yunhanfuhao	⇒	U+21D2	0	1
+新增	yuyinfangkuohao	[]	U+005B U+005D	0	1
 新增	ywhxs	C₂H₆	U+0043 U+2082 U+0048 U+2086	0	1
 新增	ywsgd	∵	U+2235	0	1
+新增	ywxx	//	U+002F U+002F	0	1
 新增	yxhxs	C₂H₄	U+0043 U+2082 U+0048 U+2084	0	1
+新增	yyfkuoh	[]	U+005B U+005D	0	1
 新增	yyhd	NO	U+004E U+004F	0	1
 新增	yyht	CO	U+0043 U+004F	0	1
 新增	zbtmm	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	1
@@ -2212,12 +2589,15 @@
 新增	zhaowazuhe	MW	U+004D U+0057	0	1
 新增	zhaozijiemeimiao	MB/s	U+004D U+0042 U+002F U+0073	0	1
 新增	zhaozijiemeimiaozuhe	MB/s	U+004D U+0042 U+002F U+0073	0	1
+新增	zhengzifajiankuohao	⟨⟩	U+27E8 U+27E9	0	1
 新增	zhet	C₁₂H₂₂O₁₁	U+0043 U+2081 U+2082 U+0048 U+2082 U+2082 U+004F U+2081 U+2081	0	1
 新增	zhetang	C₁₂H₂₂O₁₁	U+0043 U+2081 U+2082 U+0048 U+2082 U+2082 U+004F U+2081 U+2081	0	1
 新增	zhetanghuaxueshi	C₁₂H₂₂O₁₁	U+0043 U+2081 U+2082 U+0048 U+2082 U+2082 U+004F U+2081 U+2081	0	1
 新增	zhijiaobiaoji	∟	U+221F	0	1
 新增	zhijiaojihao	∟	U+221F	0	1
+新增	zhuzhongyin	ˈ	U+02C8	0	1
 新增	zhuzhongyinfuhao	ˈ	U+02C8	0	1
+新增	zhuzhy	ˈ	U+02C8	0	1
 新增	zhzh	MHz	U+004D U+0048 U+007A	0	1
 新增	zijihuoxiangdeng	⊆	U+2286	0	1
 新增	zimumici	x²	U+0078 U+00B2	0	28
@@ -2405,5 +2785,6 @@
 新增	zuijianzhenfenshu	⁷⁄₁₂	U+2077 U+2044 U+2081 U+2082	0	45
 新增	zuijianzhenfenshu	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	0	45
 新增	zwzh	MW	U+004D U+0057	0	1
+新增	zzfjkh	⟨⟩	U+27E8 U+27E9	0	1
 新增	zzjmm	MB/s	U+004D U+0042 U+002F U+0073	0	1
 新增	zzyfh	ˈ	U+02C8	0	1

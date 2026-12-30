@@ -260,12 +260,12 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ʊ	cbchycyy	cibicihouyuanchunyuanyin
 ʌ	xxxzv	xiaoxiexuanzhuanv yinbiaoxuanzhuanv
 ʒ	zyhcy	xiaoxieezh yinbiaoezh zhuoyinhoucayin
-ʰ	shangbiaoh	
-ʲ	shangbiaoj	
+ʰ	songqifu	shangbiaoh songqifuhao
+ʲ	ehuafu	ehuafuhao shangbiaoj
 ʳ	shangbiaor	
-ʷ	shangbiaow	
+ʷ	chunhuafu	shangbiaow chunhuafuhao
 ʸ	shangbiaoy	
-ˡ	shangbiaol	
+ˡ	bianycz	shangbiaol bianyinchuzu
 ˢ	shangbiaos	
 ˣ	shangbiaox	
 Δ	dxdet	daxiedeerta xiladaxiedeerta
@@ -321,7 +321,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ‡	sjianh	shuangjiao shuangjianhao
 ……	lue	ldslh ydslh zwslh yiduishengluehao yiduishenglvehao shuangshengluehao shuangshenglvehao liudianshengluehao liudianshenglvehao zhongwenshengluehao zhongwenshenglvehao
 ⁱ	shangbiaoi	
-ⁿ	shangbiaon	
+ⁿ	biqcz	shangbiaon biqiangchuzu
 ₐ	xiabiaoa	
 ₑ	xiabiaoe	
 ₒ	xiabiaoo	
@@ -1359,7 +1359,7 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 〔〕	gjkh	ljkh guijiakuohao liujiaokuohao yiduishixinliujiaokuohao chengduishixinliujiaokuohao
 〖〗	bkh	kxkh kxfkh kxftkh baikuohao kongxinkuohao kongxinfangkuohao kongxinfangtoukuohao yiduibaifangtoukuohao chengduibaifangtoukuohao
 ［］	qjfkh	qjzkh quanjiaofangkuohao quanjiaozhongkuohao yiduiquanjiaozhongkuohao chengduiquanjiaozhongkuohao
-[]	bjfkh	bjzkh banjiaofangkuohao banjiaozhongkuohao yiduiyingwenfangkuohao yiduibanjiaozhongkuohao chengduiyingwenfangkuohao chengduibanjiaozhongkuohao
+[]	bjfkh	bjzkh yyfkuoh yuyinfangkuohao banjiaofangkuohao banjiaozhongkuohao yiduiyingwenfangkuohao yiduibanjiaozhongkuohao chengduiyingwenfangkuohao chengduibanjiaozhongkuohao
 {}	bjdkh	bjhkh banjiaodakuohao banjiaohuakuohao yiduibanjiaohuakuohao chengduibanjiaohuakuohao
 ｛｝	qjdkh	qjhkh quanjiaodakuohao quanjiaohuakuohao yiduiquanjiaohuakuohao chengduiquanjiaohuakuohao
 “”	zwyh	ydsyh zwsyh zhongwenyinhao yiduishuangyinhao zhongwenshuangyinhao yiduizhongwenshuangyinhao chengduizhongwenshuangyinhao
@@ -1368,7 +1368,7 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 〚〛	bfkh	baifangkuohao
 «»	fwyh	sjyh fashiyinhao fawenyinhao shuangjianyinhao yiduishuangjianyinhao chengduishuangjianyinhao
 ‹›	djyh	danjianyinhao yiduidanjianyinhao chengduidanjianyinhao
-⟨⟩	sxjkh	jiaokuohao shuxuejiankuohao yiduishuxuejiankuohao chengduishuxuejiankuohao
+⟨⟩	sxjkh	zzfjkh jiaokuohao shuxuejiankuohao zhengzifajiankuohao yiduishuxuejiankuohao chengduishuxuejiankuohao
 ⟦⟧	sfkh	shuangfangkuohao
 ⌈⌉	sqz	xsqz shangquzheng xiangshangquzheng
 ⌊⌋	xxqz	xiaquzheng xiangxiaquzheng
@@ -1446,6 +1446,20 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 《〈〉》	scsmh	shuangcengshuminghao
 “‘’”	scyh	shuangcengyinhao
 「『』」	sczjyh	shuangcengzhijiaoyinhao
+//	ywxx	yinweixiexian
+〝〟	dwspyh	diweishuangpieyinhao
+„“	dgsyh	digaoshuangyinhao
+‚‘	dgdyh	digaodanyinhao
+»«	fxsjyh	fanxiangshuangjianyinhao
+›‹	fxdjyh	fanxiangdanjianyinhao
+『……』	szjyhslh	shuangzhijiaoyinhaoshengluehao shuangzhijiaoyinhaoshenglvehao
+‘……’	dyhslh	danyinhaoshengluehao danyinhaoshenglvehao
+〔……〕	ljkhslh	liujiaokuohaoshengluehao liujiaokuohaoshenglvehao
+“？”	yhwenh	yinhaowenhao
+“！”	yhgth	yinhaogantanhao
+“。”	yhjuh	yinhaojuhao
+（？）	khwenh	kuohaowenhao
+（！）	khgth	kuohaogantanhao
 (	zbjkh	zywkh zbjxkh zuobanjiaokuohao zuoyingwenkuohao zuobanjiaoxiaokuohao zuobanjiaoyuankuohao zuoyingwenxiaokuohao
 )	ybjkh	yywkh ybjxkh youbanjiaokuohao youyingwenkuohao youbanjiaoxiaokuohao youbanjiaoyuankuohao youyingwenxiaokuohao
 〖	zbkh	zkxfkh zkxftkh zzktjzfkh zuobaikuohao zuobaifangtoukuohao zuokongxinfangkuohao zuokongxinfangtoukuohao zuozhongkongtoujingzhuangfangkuohao
@@ -1499,7 +1513,7 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 ‼	sgthwzfh	shuangtanhao danzifushuanggantanhao shuanggantanhaowenzifuhao
 ‽	ywjth	yiwenjingtanhao
 ‾	shuax	shanghuaxian
-‿	xialx	xialianxian
+‿	xialx	liandufu liandufuhao xialianxian
 ⁀	zflx	zifulianxian
 ⁁	crd	charudian
 ⁂	xhh	xingqun xinghuahao
@@ -1729,6 +1743,12 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 ···	szd	sanzhongdian
 --	sbjlzf	shuangbanjiaolianzifu
 ---	slzfu	sanlianzifu
+︙︙	spldslh	shupailiudianshengluehao shupailiudianshenglvehao
+⋯⋯	jzldslh	juzhongliudianshengluehao juzhongliudianshenglvehao
+——？	pzhwh	pozhehaowenhao
+——？！	pzhwth	pozhehaowentanhao
+……！？	slhtwh	shengluehaotanwenhao shenglvehaotanwenhao
+————	slpzh	silianpozhehao
 ↕	xsxjt	sxjtwzfh shangxiajiantou xiangshangxiajiantou putongshangxiajiantou danxianshangxiajiantou shangxiajiantouwenzifuhao
 ↖	zsf	zsjt zsjtwzfh zuoshangfang zuoshangjiantou xiexiangzuoshang zuoshangfangjiantou xiangzuoshangjiantou putongzuoshangjiantou danxianzuoshangjiantou zuoshangjiantouwenzifuhao
 ↗	ysf	xxys ysjt ysjtwzfh zengzhang youshangfang youshangjiantou xiexiangyoushang youshangfangjiantou xiangyoushangjiantou putongyoushangjiantou danxianyoushangjiantou youshangjiantouwenzifuhao
@@ -4289,19 +4309,19 @@ _	bjxhx	dixian gangdi xiahua xiahengxian banjiaoxiahuaxian
 ʭ	schipjy	shuangchipaijiyin
 ʮ	ycsjqyy	yuanchunshejianqianyuanyin
 ʯ	ycsjhyy	yuanchunshejianhouyuanyin
-ˈ	zzyfh	zhuzhongyinfuhao
-ˌ	czyfh	cizhongyinfuhao
-ː	cyfh	changyinfuhao
-ˑ	bcyfh	banchangyinfuhao
+ˈ	zzyfh	zhuzhy zhuzhongyin zhuzhongyinfuhao
+ˌ	cizhy	czyfh cizhongyin cizhongyinfuhao
+ː	cyfh	ycbj changyinfuhao yinchangbiaoji
+ˑ	bcyfh	bchangy banchangyin banchangyinfuhao
 ˥	diaozw	diaozhiwu
 ˦	diaozs	diaozhisi
 ˧	dzhis	diaozhisan
 ˨	diaoze	diaozhier
 ˩	diaozy	diaozhiyi
-˥˥	ypdz	yinpingdiaozhi
-˧˥	yangpdz	yangpingdiaozhi
+˥˥	ypdz	dzwuwu diaozhiwuwu yinpingdiaozhi
+˧˥	dzsanwu	yangpdz diaozhisanwu yangpingdiaozhi
 ˨˩˦	shangsdz	shangshengdiaozhi
-˥˩	qsdz	qushengdiaozhi
+˥˩	qsdz	dzwuyi diaozhiwuyi qushengdiaozhi
 t͡s	lxqcyscy	lianxieqingchiyinsecayin lianxieqingchiyinsaicayin
 t͡sʰ	lxsqcyscy	lianxiesongqichiyinsecayin lianxiesongqichiyinsaicayin
 t͡ʂ	lxqjsscy	lianxieqingjuanshesecayin lianxieqingjuanshesaicayin
@@ -4318,6 +4338,32 @@ n̩	cyjcyby	chengyinjiechiyinbiyin
 m̩	cyjscby	chengyinjieshuangchunbiyin
 l̩	cyjby	chengyinjiebianyin
 ŋ̍	cyjreby	chengyinjieruanebiyin
+˩˩	dzyiyi	diaozhiyiyi
+˩˨	dzyier	diaozhiyier
+˩˧	dzyisan	diaozhiyisan
+˩˦	dzyisi	diaozhiyisi
+˩˥	dzyiwu	diaozhiyiwu
+˨˩	dzeryi	diaozhieryi
+˨˨	dzerer	diaozhierer
+˨˧	dzersan	diaozhiersan
+˨˦	dzersi	diaozhiersi
+˨˥	dzerwu	diaozhierwu
+˧˩	dzsanyi	diaozhisanyi
+˧˨	dzsaner	diaozhisaner
+˧˧	dzsansan	diaozhisansan
+˧˦	dzsansi	diaozhisansi
+˦˩	dzsiyi	diaozhisiyi
+˦˨	dzsier	diaozhisier
+˦˧	dzsisan	diaozhisisan
+˦˦	dzsisi	diaozhisisi
+˦˥	dzsiwu	diaozhisiwu
+˥˨	dzwuer	diaozhiwuer
+˥˧	dzwusan	diaozhiwusan
+˥˦	dzwusi	diaozhiwusi
+ˠ	rehfh	ruanehuafuhao
+ˤ	yanhuafu	yanhuafuhao
+˞	jshfh	juanshehuafuhao
+ˀ	hsysb	houseyinshangbiao
 À	dxzya	daxieaqusheng daxieasisheng daxiezhongyina
 Á	dxjya	daxieaersheng daxiejianyina daxieayangping daxiedaijianyinfua
 Â	dxyyia	daxieyangyia
