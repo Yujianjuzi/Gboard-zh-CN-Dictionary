@@ -8,9 +8,9 @@
 
 </div>
 
-当前分支的综合版按统一码 18.0.0 整理，收录 **10,040 种字符及组合、84,123 条词条**。精简版收录 7,300 种输出、61,472 条词条。每种输出都有一个不超过 10 个字母的独占码，实际候选还会受到手机词库影响。压缩包已通过程序校验，尚未做真机导入测试。
+当前分支的综合版按统一码 18.0.0 整理，收录 **10,169 种字符及组合、85,054 条词条**。精简版收录 7,429 种输出、62,403 条词条。每种输出都有一个不超过 10 个字母的独占码，实际候选还会受到手机词库影响。压缩包已通过程序校验，尚未做真机导入测试。
 
-与 2.1 版相比，新增 27 个组合分数。分母从 2 到 12 的 45 个正最简真分数均可输入。离线查询页可直接搜索 `2/7`，键盘上输入 `qifenzhier` 或 `qifzer` 得到 ²⁄₇。组合分数的显示效果取决于字体。[逐项查看变化](预览/词库差异.tsv)。
+与 2.1 版相比，新增 27 个组合分数、75 个单位组合和 54 个幂次。分母从 2 到 12 的 45 个正最简真分数均可输入。离线查询页可直接搜索 `2/7`，键盘上输入 `qifenzhier` 或 `qifzer` 得到 ²⁄₇。组合分数的显示效果取决于字体。[逐项查看变化](预览/词库差异.tsv)。
 
 [最新正式版](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/latest) · [正式版综合包](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/latest/download/PersonalDictionary.zip)
 
@@ -28,6 +28,9 @@
 | `qizi`、`xianggangquqi` | 全部旗帜、香港区旗 |
 | `chuangkoutubiao`、`zuixiaohua`、`zuidahua` | 窗口图标、最小化 🗕、最大化 🗖 |
 | `jianshu`、`jpsb` | 键盘鼠标 🖦 |
+| `pingfangmi`、`pingfangmizuhe` | 单字符 ㎡、组合写法 m² |
+| `zuhedanwei`、`qianwashi` | 全部组合单位、千瓦时 kWh |
+| `xpingfang`、`shidefusancifang` | x²、10⁻³ |
 
 请使用能分辨康熙部首和普通汉字的字体。
 

@@ -49,6 +49,8 @@ let outputs=new Set
  const file=f.split('/').pop()
  if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
   const proper=local.get('zuijianzhenfenshu')
+  for(const [k,c] of Object.entries({pingfangmi:'㎡',pingfangmizuhe:'m²',gonglimeixiaoshi:'km/h',qianwashi:'kWh',haokemeisheng:'mg/L',weikemeisheng:'μg/L',haoanshi:'mAh',sheshiduzuhe:'°C',xpingfang:'x²',xdencifang:'xⁿ',shidefusancifang:'10⁻³',shidefushiercifang:'10⁻¹²'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
+  for(const [k,n] of Object.entries({zuhedanwei:75,zimumici:28,shidemi:26}))assert.equal(local.get(k).size,n,k)
   assert.equal(proper.size,45)
   const values=new Set([...proper].map(c=>c.normalize('NFKC')))
   assert.equal(values.size,45)

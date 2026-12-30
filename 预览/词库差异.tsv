@@ -1,4 +1,116 @@
 变化	输入码	字符	码位	原候选数	新候选数
+新增	adecf	a²	U+0061 U+00B2	0	1
+新增	adeercifang	a²	U+0061 U+00B2	0	1
+新增	adefuyicifang	a⁻¹	U+0061 U+207B U+00B9	0	1
+新增	adefuyimi	a⁻¹	U+0061 U+207B U+00B9	0	1
+新增	adencifang	aⁿ	U+0061 U+207F	0	1
+新增	adencimi	aⁿ	U+0061 U+207F	0	1
+新增	adesancifang	a³	U+0061 U+00B3	0	1
+新增	adfym	a⁻¹	U+0061 U+207B U+00B9	0	1
+新增	adncm	aⁿ	U+0061 U+207F	0	1
+新增	alif	a³	U+0061 U+00B3	0	1
+新增	alifang	a³	U+0061 U+00B3	0	1
+新增	anpeixiaoshi	Ah	U+0041 U+0068	0	1
+新增	anpeixiaoshizuhe	Ah	U+0041 U+0068	0	1
+新增	anshi	Ah	U+0041 U+0068	0	1
+新增	anshizuhe	Ah	U+0041 U+0068	0	1
+新增	apingfang	a²	U+0061 U+00B2	0	1
+新增	ashi	Ah	U+0041 U+0068	0	1
+新增	baip	hPa	U+0068 U+0050 U+0061	0	1
+新增	baipa	hPa	U+0068 U+0050 U+0061	0	1
+新增	baipazuhe	hPa	U+0068 U+0050 U+0061	0	1
+新增	bdecf	b²	U+0062 U+00B2	0	1
+新增	bdeercifang	b²	U+0062 U+00B2	0	1
+新增	bdefuyicifang	b⁻¹	U+0062 U+207B U+00B9	0	1
+新增	bdefuyimi	b⁻¹	U+0062 U+207B U+00B9	0	1
+新增	bdencifang	bⁿ	U+0062 U+207F	0	1
+新增	bdencimi	bⁿ	U+0062 U+207F	0	1
+新增	bdesancifang	b³	U+0062 U+00B3	0	1
+新增	bdfym	b⁻¹	U+0062 U+207B U+00B9	0	1
+新增	bdncm	bⁿ	U+0062 U+207F	0	1
+新增	bitemeimiao	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	bitemeimiaozuhe	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	blif	b³	U+0062 U+00B3	0	1
+新增	blifang	b³	U+0062 U+00B3	0	1
+新增	bpingfang	b²	U+0062 U+00B2	0	1
+新增	btmm	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	daka	kcal	U+006B U+0063 U+0061 U+006C	0	1
+新增	dakazuhe	kcal	U+006B U+0063 U+0061 U+006C	0	1
+新增	danwei	mm²	U+006D U+006D U+00B2	100	175
+新增	danwei	cm²	U+0063 U+006D U+00B2	100	175
+新增	danwei	dm²	U+0064 U+006D U+00B2	100	175
+新增	danwei	m²	U+006D U+00B2	100	175
+新增	danwei	km²	U+006B U+006D U+00B2	100	175
+新增	danwei	mm³	U+006D U+006D U+00B3	100	175
+新增	danwei	cm³	U+0063 U+006D U+00B3	100	175
+新增	danwei	dm³	U+0064 U+006D U+00B3	100	175
+新增	danwei	m³	U+006D U+00B3	100	175
+新增	danwei	km³	U+006B U+006D U+00B3	100	175
+新增	danwei	km/h	U+006B U+006D U+002F U+0068	100	175
+新增	danwei	m/s	U+006D U+002F U+0073	100	175
+新增	danwei	m/min	U+006D U+002F U+006D U+0069 U+006E	100	175
+新增	danwei	cm/s	U+0063 U+006D U+002F U+0073	100	175
+新增	danwei	km/s	U+006B U+006D U+002F U+0073	100	175
+新增	danwei	m/s²	U+006D U+002F U+0073 U+00B2	100	175
+新增	danwei	L/min	U+004C U+002F U+006D U+0069 U+006E	100	175
+新增	danwei	L/s	U+004C U+002F U+0073	100	175
+新增	danwei	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	100	175
+新增	danwei	m³/h	U+006D U+00B3 U+002F U+0068	100	175
+新增	danwei	m³/s	U+006D U+00B3 U+002F U+0073	100	175
+新增	danwei	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	100	175
+新增	danwei	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	100	175
+新增	danwei	g/mL	U+0067 U+002F U+006D U+004C	100	175
+新增	danwei	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	100	175
+新增	danwei	g/m²	U+0067 U+002F U+006D U+00B2	100	175
+新增	danwei	mg/L	U+006D U+0067 U+002F U+004C	100	175
+新增	danwei	g/L	U+0067 U+002F U+004C	100	175
+新增	danwei	μg/L	U+03BC U+0067 U+002F U+004C	100	175
+新增	danwei	mg/mL	U+006D U+0067 U+002F U+006D U+004C	100	175
+新增	danwei	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	100	175
+新增	danwei	mol/L	U+006D U+006F U+006C U+002F U+004C	100	175
+新增	danwei	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	100	175
+新增	danwei	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	100	175
+新增	danwei	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	100	175
+新增	danwei	kWh	U+006B U+0057 U+0068	100	175
+新增	danwei	W·h	U+0057 U+00B7 U+0068	100	175
+新增	danwei	kJ	U+006B U+004A	100	175
+新增	danwei	MJ	U+004D U+004A	100	175
+新增	danwei	kcal	U+006B U+0063 U+0061 U+006C	100	175
+新增	danwei	J/kg	U+004A U+002F U+006B U+0067	100	175
+新增	danwei	N·m	U+004E U+00B7 U+006D	100	175
+新增	danwei	N·s	U+004E U+00B7 U+0073	100	175
+新增	danwei	N/m	U+004E U+002F U+006D	100	175
+新增	danwei	N/m²	U+004E U+002F U+006D U+00B2	100	175
+新增	danwei	Pa·s	U+0050 U+0061 U+00B7 U+0073	100	175
+新增	danwei	kPa	U+006B U+0050 U+0061	100	175
+新增	danwei	MPa	U+004D U+0050 U+0061	100	175
+新增	danwei	hPa	U+0068 U+0050 U+0061	100	175
+新增	danwei	mAh	U+006D U+0041 U+0068	100	175
+新增	danwei	Ah	U+0041 U+0068	100	175
+新增	danwei	mA	U+006D U+0041	100	175
+新增	danwei	μA	U+03BC U+0041	100	175
+新增	danwei	mV	U+006D U+0056	100	175
+新增	danwei	kV	U+006B U+0056	100	175
+新增	danwei	mW	U+006D U+0057	100	175
+新增	danwei	kW	U+006B U+0057	100	175
+新增	danwei	MW	U+004D U+0057	100	175
+新增	danwei	kΩ	U+006B U+03A9	100	175
+新增	danwei	MΩ	U+004D U+03A9	100	175
+新增	danwei	μF	U+03BC U+0046	100	175
+新增	danwei	nF	U+006E U+0046	100	175
+新增	danwei	pF	U+0070 U+0046	100	175
+新增	danwei	Hz	U+0048 U+007A	100	175
+新增	danwei	kHz	U+006B U+0048 U+007A	100	175
+新增	danwei	MHz	U+004D U+0048 U+007A	100	175
+新增	danwei	GHz	U+0047 U+0048 U+007A	100	175
+新增	danwei	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	danwei	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	danwei	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	danwei	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	danwei	MB/s	U+004D U+0042 U+002F U+0073	100	175
+新增	danwei	GB/s	U+0047 U+0042 U+002F U+0073	100	175
+新增	danwei	°C	U+00B0 U+0043	100	175
+新增	danwei	°F	U+00B0 U+0046	100	175
 新增	danweifenshu	¹⁄₁₁	U+00B9 U+2044 U+2081 U+2081	9	11
 新增	danweifenshu	¹⁄₁₂	U+00B9 U+2044 U+2081 U+2082	9	11
 新增	danzifufenshu	⅐	U+2150	0	18
@@ -19,6 +131,20 @@
 新增	danzifufenshu	¼	U+00BC	0	18
 新增	danzifufenshu	½	U+00BD	0	18
 新增	danzifufenshu	¾	U+00BE	0	18
+新增	dianxuezuhe	mAh	U+006D U+0041 U+0068	0	14
+新增	dianxuezuhe	Ah	U+0041 U+0068	0	14
+新增	dianxuezuhe	mA	U+006D U+0041	0	14
+新增	dianxuezuhe	μA	U+03BC U+0041	0	14
+新增	dianxuezuhe	mV	U+006D U+0056	0	14
+新增	dianxuezuhe	kV	U+006B U+0056	0	14
+新增	dianxuezuhe	mW	U+006D U+0057	0	14
+新增	dianxuezuhe	kW	U+006B U+0057	0	14
+新增	dianxuezuhe	MW	U+004D U+0057	0	14
+新增	dianxuezuhe	kΩ	U+006B U+03A9	0	14
+新增	dianxuezuhe	MΩ	U+004D U+03A9	0	14
+新增	dianxuezuhe	μF	U+03BC U+0046	0	14
+新增	dianxuezuhe	nF	U+006E U+0046	0	14
+新增	dianxuezuhe	pF	U+0070 U+0046	0	14
 新增	fenmuba	⅛	U+215B	0	4
 新增	fenmuba	⅜	U+215C	0	4
 新增	fenmuba	⅝	U+215D	0	4
@@ -118,6 +244,124 @@
 新增	fs	⁵⁄₁₂	U+2075 U+2044 U+2081 U+2082	26	53
 新增	fs	⁷⁄₁₂	U+2077 U+2044 U+2081 U+2082	26	53
 新增	fs	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	26	53
+新增	gonglimeixiaoshi	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	gonglimeixiaoshizuhe	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	hans	mAh	U+006D U+0041 U+0068	0	1
+新增	haoanshi	mAh	U+006D U+0041 U+0068	0	1
+新增	haoanshizuhe	mAh	U+006D U+0041 U+0068	0	1
+新增	haoanxiaoshi	mAh	U+006D U+0041 U+0068	0	1
+新增	haoanxiaoshizuhe	mAh	U+006D U+0041 U+0068	0	1
+新增	haoanzuhe	mA	U+006D U+0041	0	1
+新增	haofuzuhe	mV	U+006D U+0056	0	1
+新增	haokemeifensheng	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	0	1
+新增	haokemeifenshengzuhe	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	0	1
+新增	haokemeihaosheng	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	1
+新增	haokemeihaoshengzuhe	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	1
+新增	haokemeisheng	mg/L	U+006D U+0067 U+002F U+004C	0	1
+新增	haokemeishengzuhe	mg/L	U+006D U+0067 U+002F U+004C	0	1
+新增	haomoermeisheng	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	haomoermeishengzuhe	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	haomomeisheng	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	haomomeishengzuhe	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	haoshengmeifenzhong	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	haoshengmeifenzhongzuhe	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	haowazuhe	mW	U+006D U+0057	0	1
+新增	hazh	mA	U+006D U+0041	0	1
+新增	hezizuhe	Hz	U+0048 U+007A	0	1
+新增	hfzh	mV	U+006D U+0056	0	1
+新增	hkmfs	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	0	1
+新增	hkmhs	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	1
+新增	hkms	mg/L	U+006D U+0067 U+002F U+004C	0	1
+新增	hmms	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	hsdzh	°F	U+00B0 U+0046	0	1
+新增	hsmfz	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	huashiduzuhe	°F	U+00B0 U+0046	0	1
+新增	hwzh	mW	U+006D U+0057	0	1
+新增	hzzh	Hz	U+0048 U+007A	0	1
+新增	jbtmm	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	jemqk	J/kg	U+004A U+002F U+006B U+0067	0	1
+新增	jhzh	GHz	U+0047 U+0048 U+007A	0	1
+新增	jiaoermeiqianke	J/kg	U+004A U+002F U+006B U+0067	0	1
+新增	jiaoermeiqiankezuhe	J/kg	U+004A U+002F U+006B U+0067	0	1
+新增	jibitemeimiao	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	jibitemeimiaozuhe	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	jihezizuhe	GHz	U+0047 U+0048 U+007A	0	1
+新增	jihezuhe	GHz	U+0047 U+0048 U+007A	0	1
+新增	jiliangdanwei	mm²	U+006D U+006D U+00B2	100	175
+新增	jiliangdanwei	cm²	U+0063 U+006D U+00B2	100	175
+新增	jiliangdanwei	dm²	U+0064 U+006D U+00B2	100	175
+新增	jiliangdanwei	m²	U+006D U+00B2	100	175
+新增	jiliangdanwei	km²	U+006B U+006D U+00B2	100	175
+新增	jiliangdanwei	mm³	U+006D U+006D U+00B3	100	175
+新增	jiliangdanwei	cm³	U+0063 U+006D U+00B3	100	175
+新增	jiliangdanwei	dm³	U+0064 U+006D U+00B3	100	175
+新增	jiliangdanwei	m³	U+006D U+00B3	100	175
+新增	jiliangdanwei	km³	U+006B U+006D U+00B3	100	175
+新增	jiliangdanwei	km/h	U+006B U+006D U+002F U+0068	100	175
+新增	jiliangdanwei	m/s	U+006D U+002F U+0073	100	175
+新增	jiliangdanwei	m/min	U+006D U+002F U+006D U+0069 U+006E	100	175
+新增	jiliangdanwei	cm/s	U+0063 U+006D U+002F U+0073	100	175
+新增	jiliangdanwei	km/s	U+006B U+006D U+002F U+0073	100	175
+新增	jiliangdanwei	m/s²	U+006D U+002F U+0073 U+00B2	100	175
+新增	jiliangdanwei	L/min	U+004C U+002F U+006D U+0069 U+006E	100	175
+新增	jiliangdanwei	L/s	U+004C U+002F U+0073	100	175
+新增	jiliangdanwei	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	100	175
+新增	jiliangdanwei	m³/h	U+006D U+00B3 U+002F U+0068	100	175
+新增	jiliangdanwei	m³/s	U+006D U+00B3 U+002F U+0073	100	175
+新增	jiliangdanwei	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	100	175
+新增	jiliangdanwei	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	100	175
+新增	jiliangdanwei	g/mL	U+0067 U+002F U+006D U+004C	100	175
+新增	jiliangdanwei	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	100	175
+新增	jiliangdanwei	g/m²	U+0067 U+002F U+006D U+00B2	100	175
+新增	jiliangdanwei	mg/L	U+006D U+0067 U+002F U+004C	100	175
+新增	jiliangdanwei	g/L	U+0067 U+002F U+004C	100	175
+新增	jiliangdanwei	μg/L	U+03BC U+0067 U+002F U+004C	100	175
+新增	jiliangdanwei	mg/mL	U+006D U+0067 U+002F U+006D U+004C	100	175
+新增	jiliangdanwei	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	100	175
+新增	jiliangdanwei	mol/L	U+006D U+006F U+006C U+002F U+004C	100	175
+新增	jiliangdanwei	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	100	175
+新增	jiliangdanwei	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	100	175
+新增	jiliangdanwei	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	100	175
+新增	jiliangdanwei	kWh	U+006B U+0057 U+0068	100	175
+新增	jiliangdanwei	W·h	U+0057 U+00B7 U+0068	100	175
+新增	jiliangdanwei	kJ	U+006B U+004A	100	175
+新增	jiliangdanwei	MJ	U+004D U+004A	100	175
+新增	jiliangdanwei	kcal	U+006B U+0063 U+0061 U+006C	100	175
+新增	jiliangdanwei	J/kg	U+004A U+002F U+006B U+0067	100	175
+新增	jiliangdanwei	N·m	U+004E U+00B7 U+006D	100	175
+新增	jiliangdanwei	N·s	U+004E U+00B7 U+0073	100	175
+新增	jiliangdanwei	N/m	U+004E U+002F U+006D	100	175
+新增	jiliangdanwei	N/m²	U+004E U+002F U+006D U+00B2	100	175
+新增	jiliangdanwei	Pa·s	U+0050 U+0061 U+00B7 U+0073	100	175
+新增	jiliangdanwei	kPa	U+006B U+0050 U+0061	100	175
+新增	jiliangdanwei	MPa	U+004D U+0050 U+0061	100	175
+新增	jiliangdanwei	hPa	U+0068 U+0050 U+0061	100	175
+新增	jiliangdanwei	mAh	U+006D U+0041 U+0068	100	175
+新增	jiliangdanwei	Ah	U+0041 U+0068	100	175
+新增	jiliangdanwei	mA	U+006D U+0041	100	175
+新增	jiliangdanwei	μA	U+03BC U+0041	100	175
+新增	jiliangdanwei	mV	U+006D U+0056	100	175
+新增	jiliangdanwei	kV	U+006B U+0056	100	175
+新增	jiliangdanwei	mW	U+006D U+0057	100	175
+新增	jiliangdanwei	kW	U+006B U+0057	100	175
+新增	jiliangdanwei	MW	U+004D U+0057	100	175
+新增	jiliangdanwei	kΩ	U+006B U+03A9	100	175
+新增	jiliangdanwei	MΩ	U+004D U+03A9	100	175
+新增	jiliangdanwei	μF	U+03BC U+0046	100	175
+新增	jiliangdanwei	nF	U+006E U+0046	100	175
+新增	jiliangdanwei	pF	U+0070 U+0046	100	175
+新增	jiliangdanwei	Hz	U+0048 U+007A	100	175
+新增	jiliangdanwei	kHz	U+006B U+0048 U+007A	100	175
+新增	jiliangdanwei	MHz	U+004D U+0048 U+007A	100	175
+新增	jiliangdanwei	GHz	U+0047 U+0048 U+007A	100	175
+新增	jiliangdanwei	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jiliangdanwei	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jiliangdanwei	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jiliangdanwei	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jiliangdanwei	MB/s	U+004D U+0042 U+002F U+0073	100	175
+新增	jiliangdanwei	GB/s	U+0047 U+0042 U+002F U+0073	100	175
+新增	jiliangdanwei	°C	U+00B0 U+0043	100	175
+新增	jiliangdanwei	°F	U+00B0 U+0046	100	175
 新增	jiufenzhiba	⁸⁄₉	U+2078 U+2044 U+2089	0	1
 新增	jiufenzhier	²⁄₉	U+00B2 U+2044 U+2089	0	1
 新增	jiufenzhiqi	⁷⁄₉	U+2077 U+2044 U+2089	0	1
@@ -128,6 +372,251 @@
 新增	jiufzqi	⁷⁄₉	U+2077 U+2044 U+2089	0	1
 新增	jiufzsi	⁴⁄₉	U+2074 U+2044 U+2089	0	1
 新增	jiufzwu	⁵⁄₉	U+2075 U+2044 U+2089	0	1
+新增	jizijiemeimiao	GB/s	U+0047 U+0042 U+002F U+0073	0	1
+新增	jizijiemeimiaozuhe	GB/s	U+0047 U+0042 U+002F U+0073	0	1
+新增	jldw	mm²	U+006D U+006D U+00B2	100	175
+新增	jldw	cm²	U+0063 U+006D U+00B2	100	175
+新增	jldw	dm²	U+0064 U+006D U+00B2	100	175
+新增	jldw	m²	U+006D U+00B2	100	175
+新增	jldw	km²	U+006B U+006D U+00B2	100	175
+新增	jldw	mm³	U+006D U+006D U+00B3	100	175
+新增	jldw	cm³	U+0063 U+006D U+00B3	100	175
+新增	jldw	dm³	U+0064 U+006D U+00B3	100	175
+新增	jldw	m³	U+006D U+00B3	100	175
+新增	jldw	km³	U+006B U+006D U+00B3	100	175
+新增	jldw	km/h	U+006B U+006D U+002F U+0068	100	175
+新增	jldw	m/s	U+006D U+002F U+0073	100	175
+新增	jldw	m/min	U+006D U+002F U+006D U+0069 U+006E	100	175
+新增	jldw	cm/s	U+0063 U+006D U+002F U+0073	100	175
+新增	jldw	km/s	U+006B U+006D U+002F U+0073	100	175
+新增	jldw	m/s²	U+006D U+002F U+0073 U+00B2	100	175
+新增	jldw	L/min	U+004C U+002F U+006D U+0069 U+006E	100	175
+新增	jldw	L/s	U+004C U+002F U+0073	100	175
+新增	jldw	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	100	175
+新增	jldw	m³/h	U+006D U+00B3 U+002F U+0068	100	175
+新增	jldw	m³/s	U+006D U+00B3 U+002F U+0073	100	175
+新增	jldw	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	100	175
+新增	jldw	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	100	175
+新增	jldw	g/mL	U+0067 U+002F U+006D U+004C	100	175
+新增	jldw	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	100	175
+新增	jldw	g/m²	U+0067 U+002F U+006D U+00B2	100	175
+新增	jldw	mg/L	U+006D U+0067 U+002F U+004C	100	175
+新增	jldw	g/L	U+0067 U+002F U+004C	100	175
+新增	jldw	μg/L	U+03BC U+0067 U+002F U+004C	100	175
+新增	jldw	mg/mL	U+006D U+0067 U+002F U+006D U+004C	100	175
+新增	jldw	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	100	175
+新增	jldw	mol/L	U+006D U+006F U+006C U+002F U+004C	100	175
+新增	jldw	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	100	175
+新增	jldw	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	100	175
+新增	jldw	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	100	175
+新增	jldw	kWh	U+006B U+0057 U+0068	100	175
+新增	jldw	W·h	U+0057 U+00B7 U+0068	100	175
+新增	jldw	kJ	U+006B U+004A	100	175
+新增	jldw	MJ	U+004D U+004A	100	175
+新增	jldw	kcal	U+006B U+0063 U+0061 U+006C	100	175
+新增	jldw	J/kg	U+004A U+002F U+006B U+0067	100	175
+新增	jldw	N·m	U+004E U+00B7 U+006D	100	175
+新增	jldw	N·s	U+004E U+00B7 U+0073	100	175
+新增	jldw	N/m	U+004E U+002F U+006D	100	175
+新增	jldw	N/m²	U+004E U+002F U+006D U+00B2	100	175
+新增	jldw	Pa·s	U+0050 U+0061 U+00B7 U+0073	100	175
+新增	jldw	kPa	U+006B U+0050 U+0061	100	175
+新增	jldw	MPa	U+004D U+0050 U+0061	100	175
+新增	jldw	hPa	U+0068 U+0050 U+0061	100	175
+新增	jldw	mAh	U+006D U+0041 U+0068	100	175
+新增	jldw	Ah	U+0041 U+0068	100	175
+新增	jldw	mA	U+006D U+0041	100	175
+新增	jldw	μA	U+03BC U+0041	100	175
+新增	jldw	mV	U+006D U+0056	100	175
+新增	jldw	kV	U+006B U+0056	100	175
+新增	jldw	mW	U+006D U+0057	100	175
+新增	jldw	kW	U+006B U+0057	100	175
+新增	jldw	MW	U+004D U+0057	100	175
+新增	jldw	kΩ	U+006B U+03A9	100	175
+新增	jldw	MΩ	U+004D U+03A9	100	175
+新增	jldw	μF	U+03BC U+0046	100	175
+新增	jldw	nF	U+006E U+0046	100	175
+新增	jldw	pF	U+0070 U+0046	100	175
+新增	jldw	Hz	U+0048 U+007A	100	175
+新增	jldw	kHz	U+006B U+0048 U+007A	100	175
+新增	jldw	MHz	U+004D U+0048 U+007A	100	175
+新增	jldw	GHz	U+0047 U+0048 U+007A	100	175
+新增	jldw	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jldw	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jldw	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jldw	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	100	175
+新增	jldw	MB/s	U+004D U+0042 U+002F U+0073	100	175
+新增	jldw	GB/s	U+0047 U+0042 U+002F U+0073	100	175
+新增	jldw	°C	U+00B0 U+0043	100	175
+新增	jldw	°F	U+00B0 U+0046	100	175
+新增	jzjmm	GB/s	U+0047 U+0042 U+002F U+0073	0	1
+新增	kemeihaosheng	g/mL	U+0067 U+002F U+006D U+004C	0	1
+新增	kemeihaoshengzuhe	g/mL	U+0067 U+002F U+006D U+004C	0	1
+新增	kemeilifanglimi	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	0	1
+新增	kemeilifanglimizuhe	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	0	1
+新增	kemeipingfangmi	g/m²	U+0067 U+002F U+006D U+00B2	0	1
+新增	kemeipingfangmizuhe	g/m²	U+0067 U+002F U+006D U+00B2	0	1
+新增	kemeisheng	g/L	U+0067 U+002F U+004C	0	1
+新增	kemeishengzuhe	g/L	U+0067 U+002F U+004C	0	1
+新增	kems	g/L	U+0067 U+002F U+004C	0	1
+新增	kmhs	g/mL	U+0067 U+002F U+006D U+004C	0	1
+新增	kmlflm	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	0	1
+新增	kmpfm	g/m²	U+0067 U+002F U+006D U+00B2	0	1
+新增	lffm	dm³	U+0064 U+006D U+00B3	0	1
+新增	lfhmzh	mm³	U+006D U+006D U+00B3	0	1
+新增	lflmzh	cm³	U+0063 U+006D U+00B3	0	1
+新增	lfmmm	m³/s	U+006D U+00B3 U+002F U+0073	0	1
+新增	lfmmxs	m³/h	U+006D U+00B3 U+002F U+0068	0	1
+新增	lfmzh	m³	U+006D U+00B3	0	1
+新增	lfqmzh	km³	U+006B U+006D U+00B3	0	1
+新增	lifangfenmi	dm³	U+0064 U+006D U+00B3	0	1
+新增	lifangfenmizuhe	dm³	U+0064 U+006D U+00B3	0	1
+新增	lifanghaomizuhe	mm³	U+006D U+006D U+00B3	0	1
+新增	lifanglimizuhe	cm³	U+0063 U+006D U+00B3	0	1
+新增	lifangmimeimiao	m³/s	U+006D U+00B3 U+002F U+0073	0	1
+新增	lifangmimeimiaozuhe	m³/s	U+006D U+00B3 U+002F U+0073	0	1
+新增	lifangmimeixiaoshi	m³/h	U+006D U+00B3 U+002F U+0068	0	1
+新增	lifangmimeixiaoshizuhe	m³/h	U+006D U+00B3 U+002F U+0068	0	1
+新增	lifangmizuhe	m³	U+006D U+00B3	0	1
+新增	lifangqianmizuhe	km³	U+006B U+006D U+00B3	0	1
+新增	limimeimiao	cm/s	U+0063 U+006D U+002F U+0073	0	1
+新增	limimeimiaozuhe	cm/s	U+0063 U+006D U+002F U+0073	0	1
+新增	liuliangzuhe	L/min	U+004C U+002F U+006D U+0069 U+006E	0	5
+新增	liuliangzuhe	L/s	U+004C U+002F U+0073	0	5
+新增	liuliangzuhe	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	5
+新增	liuliangzuhe	m³/h	U+006D U+00B3 U+002F U+0068	0	5
+新增	liuliangzuhe	m³/s	U+006D U+00B3 U+002F U+0073	0	5
+新增	lixuezuhe	N·m	U+004E U+00B7 U+006D	0	8
+新增	lixuezuhe	N·s	U+004E U+00B7 U+0073	0	8
+新增	lixuezuhe	N/m	U+004E U+002F U+006D	0	8
+新增	lixuezuhe	N/m²	U+004E U+002F U+006D U+00B2	0	8
+新增	lixuezuhe	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	8
+新增	lixuezuhe	kPa	U+006B U+0050 U+0061	0	8
+新增	lixuezuhe	MPa	U+004D U+0050 U+0061	0	8
+新增	lixuezuhe	hPa	U+0068 U+0050 U+0061	0	8
+新增	lmmm	cm/s	U+0063 U+006D U+002F U+0073	0	1
+新增	meimiaomi	m/s	U+006D U+002F U+0073	0	1
+新增	meimiaomizuhe	m/s	U+006D U+002F U+0073	0	1
+新增	meixiaoshigongli	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	meixiaoshigonglizuhe	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	mems	mol/L	U+006D U+006F U+006C U+002F U+004C	0	1
+新增	mianjizuhe	mm²	U+006D U+006D U+00B2	0	5
+新增	mianjizuhe	cm²	U+0063 U+006D U+00B2	0	5
+新增	mianjizuhe	dm²	U+0064 U+006D U+00B2	0	5
+新增	mianjizuhe	m²	U+006D U+00B2	0	5
+新增	mianjizuhe	km²	U+006B U+006D U+00B2	0	5
+新增	miduzuhe	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	0	5
+新增	miduzuhe	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	0	5
+新增	miduzuhe	g/mL	U+0067 U+002F U+006D U+004C	0	5
+新增	miduzuhe	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	0	5
+新增	miduzuhe	g/m²	U+0067 U+002F U+006D U+00B2	0	5
+新增	mimeiercifangmiaozuhe	m/s²	U+006D U+002F U+0073 U+00B2	0	1
+新增	mimeifenzhong	m/min	U+006D U+002F U+006D U+0069 U+006E	0	1
+新增	mimeifenzhongzuhe	m/min	U+006D U+002F U+006D U+0069 U+006E	0	1
+新增	mimeimiaopingfangzuhe	m/s²	U+006D U+002F U+0073 U+00B2	0	1
+新增	mimeimiaozuhe	m/s	U+006D U+002F U+0073	0	1
+新增	mimeipingfangmiaozuhe	m/s²	U+006D U+002F U+0073 U+00B2	0	1
+新增	mmfz	m/min	U+006D U+002F U+006D U+0069 U+006E	0	1
+新增	mmmi	m/s	U+006D U+002F U+0073	0	1
+新增	mmmpfzh	m/s²	U+006D U+002F U+0073 U+00B2	0	1
+新增	moermeisheng	mol/L	U+006D U+006F U+006C U+002F U+004C	0	1
+新增	moermeishengzuhe	mol/L	U+006D U+006F U+006C U+002F U+004C	0	1
+新增	nafazuhe	nF	U+006E U+0046	0	1
+新增	ndecf	n²	U+006E U+00B2	0	1
+新增	ndeercifang	n²	U+006E U+00B2	0	1
+新增	ndefuyicifang	n⁻¹	U+006E U+207B U+00B9	0	1
+新增	ndefuyimi	n⁻¹	U+006E U+207B U+00B9	0	1
+新增	ndencifang	nⁿ	U+006E U+207F	0	1
+新增	ndencimi	nⁿ	U+006E U+207F	0	1
+新增	ndesancifang	n³	U+006E U+00B3	0	1
+新增	ndfym	n⁻¹	U+006E U+207B U+00B9	0	1
+新增	ndmi	N·m	U+004E U+00B7 U+006D	0	1
+新增	ndmm	N/m	U+004E U+002F U+006D	0	1
+新增	ndmpfm	N/m²	U+004E U+002F U+006D U+00B2	0	1
+新增	ndncm	nⁿ	U+006E U+207F	0	1
+新增	nengliangzuhe	kWh	U+006B U+0057 U+0068	0	6
+新增	nengliangzuhe	W·h	U+0057 U+00B7 U+0068	0	6
+新增	nengliangzuhe	kJ	U+006B U+004A	0	6
+新增	nengliangzuhe	MJ	U+004D U+004A	0	6
+新增	nengliangzuhe	kcal	U+006B U+0063 U+0061 U+006C	0	6
+新增	nengliangzuhe	J/kg	U+004A U+002F U+006B U+0067	0	6
+新增	nfzh	nF	U+006E U+0046	0	1
+新增	niudm	N·s	U+004E U+00B7 U+0073	0	1
+新增	niudunmeimi	N/m	U+004E U+002F U+006D	0	1
+新增	niudunmeimizuhe	N/m	U+004E U+002F U+006D	0	1
+新增	niudunmeipingfangmi	N/m²	U+004E U+002F U+006D U+00B2	0	1
+新增	niudunmeipingfangmizuhe	N/m²	U+004E U+002F U+006D U+00B2	0	1
+新增	niudunmi	N·m	U+004E U+00B7 U+006D	0	1
+新增	niudunmiao	N·s	U+004E U+00B7 U+0073	0	1
+新增	niudunmiaozuhe	N·s	U+004E U+00B7 U+0073	0	1
+新增	niudunmizuhe	N·m	U+004E U+00B7 U+006D	0	1
+新增	niumi	N·m	U+004E U+00B7 U+006D	0	1
+新增	niumizuhe	N·m	U+004E U+00B7 U+006D	0	1
+新增	nlif	n³	U+006E U+00B3	0	1
+新增	nlifang	n³	U+006E U+00B3	0	1
+新增	nongduzuhe	mg/L	U+006D U+0067 U+002F U+004C	0	9
+新增	nongduzuhe	g/L	U+0067 U+002F U+004C	0	9
+新增	nongduzuhe	μg/L	U+03BC U+0067 U+002F U+004C	0	9
+新增	nongduzuhe	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	9
+新增	nongduzuhe	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	0	9
+新增	nongduzuhe	mol/L	U+006D U+006F U+006C U+002F U+004C	0	9
+新增	nongduzuhe	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	9
+新增	nongduzuhe	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	0	9
+新增	nongduzuhe	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	0	9
+新增	npingfang	n²	U+006E U+00B2	0	1
+新增	pamiao	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	pamiaozuhe	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	pasikamiao	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	pasikamiaozuhe	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	pffm	dm²	U+0064 U+006D U+00B2	0	1
+新增	pfhmzh	mm²	U+006D U+006D U+00B2	0	1
+新增	pflmzh	cm²	U+0063 U+006D U+00B2	0	1
+新增	pfmzh	m²	U+006D U+00B2	0	1
+新增	pfqmzh	km²	U+006B U+006D U+00B2	0	1
+新增	pfzh	pF	U+0070 U+0046	0	1
+新增	pifazuhe	pF	U+0070 U+0046	0	1
+新增	pingfangfenmi	dm²	U+0064 U+006D U+00B2	0	1
+新增	pingfangfenmizuhe	dm²	U+0064 U+006D U+00B2	0	1
+新增	pingfanggonglizuhe	km²	U+006B U+006D U+00B2	0	1
+新增	pingfanghaomizuhe	mm²	U+006D U+006D U+00B2	0	1
+新增	pingfanglimizuhe	cm²	U+0063 U+006D U+00B2	0	1
+新增	pingfangmizuhe	m²	U+006D U+00B2	0	1
+新增	pingfangqianmizuhe	km²	U+006B U+006D U+00B2	0	1
+新增	pinlvzuhe	Hz	U+0048 U+007A	0	4
+新增	pinlvzuhe	kHz	U+006B U+0048 U+007A	0	4
+新增	pinlvzuhe	MHz	U+004D U+0048 U+007A	0	4
+新增	pinlvzuhe	GHz	U+0047 U+0048 U+007A	0	4
+新增	pmzh	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	1
+新增	qbtmm	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	qfzh	kV	U+006B U+0056	0	1
+新增	qhzh	kHz	U+006B U+0048 U+007A	0	1
+新增	qianbitemeimiao	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	qianbitemeimiaozuhe	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	qianfuzuhe	kV	U+006B U+0056	0	1
+新增	qianhe	kHz	U+006B U+0048 U+007A	0	1
+新增	qianhezizuhe	kHz	U+006B U+0048 U+007A	0	1
+新增	qianhezuhe	kHz	U+006B U+0048 U+007A	0	1
+新增	qianjiao	kJ	U+006B U+004A	0	1
+新增	qianjiaoer	kJ	U+006B U+004A	0	1
+新增	qianjiaoerzuhe	kJ	U+006B U+004A	0	1
+新增	qianjiaozuhe	kJ	U+006B U+004A	0	1
+新增	qiankazuhe	kcal	U+006B U+0063 U+0061 U+006C	0	1
+新增	qiankemeilifangmi	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	0	1
+新增	qiankemeilifangmizuhe	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	0	1
+新增	qiankemeipingfangmi	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	0	1
+新增	qiankemeipingfangmizuhe	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	0	1
+新增	qianmimeimiao	km/s	U+006B U+006D U+002F U+0073	0	1
+新增	qianmimeimiaozuhe	km/s	U+006B U+006D U+002F U+0073	0	1
+新增	qianmimeixiaoshi	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	qianmimeixiaoshizuhe	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	qianoumuzuhe	kΩ	U+006B U+03A9	0	1
+新增	qianouzuhe	kΩ	U+006B U+03A9	0	1
+新增	qianpazuhe	kPa	U+006B U+0050 U+0061	0	1
+新增	qianwashi	kWh	U+006B U+0057 U+0068	0	1
+新增	qianwashizuhe	kWh	U+006B U+0057 U+0068	0	1
+新增	qianwaxiaoshi	kWh	U+006B U+0057 U+0068	0	1
+新增	qianwaxiaoshizuhe	kWh	U+006B U+0057 U+0068	0	1
+新增	qianwazuhe	kW	U+006B U+0057	0	1
 新增	qifenzhier	²⁄₇	U+00B2 U+2044 U+2087	0	1
 新增	qifenzhiliu	⁶⁄₇	U+2076 U+2044 U+2087	0	1
 新增	qifenzhisan	³⁄₇	U+00B3 U+2044 U+2087	0	1
@@ -138,7 +627,126 @@
 新增	qifzsan	³⁄₇	U+00B3 U+2044 U+2087	0	1
 新增	qifzsi	⁴⁄₇	U+2074 U+2044 U+2087	0	1
 新增	qifzwu	⁵⁄₇	U+2075 U+2044 U+2087	0	1
+新增	qjzh	kJ	U+006B U+004A	0	1
+新增	qkmlfm	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	0	1
+新增	qkmpfm	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	0	1
+新增	qkzh	kcal	U+006B U+0063 U+0061 U+006C	0	1
+新增	qmmm	km/s	U+006B U+006D U+002F U+0073	0	1
+新增	qmmxs	km/h	U+006B U+006D U+002F U+0068	0	1
+新增	qozh	kΩ	U+006B U+03A9	0	1
+新增	qpzh	kPa	U+006B U+0050 U+0061	0	1
+新增	qwas	kWh	U+006B U+0057 U+0068	0	1
+新增	qwzh	kW	U+006B U+0057	0	1
+新增	sdbcf	10⁸	U+0031 U+0030 U+2078	0	1
+新增	sdecf	10²	U+0031 U+0030 U+00B2	0	1
+新增	sdefscf	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	0	1
+新增	sdescf	10¹⁰	U+0031 U+0030 U+00B9 U+2070	0	1
+新增	sdfbcf	10⁻⁸	U+0031 U+0030 U+207B U+2078	0	1
+新增	sdfecf	10⁻²	U+0031 U+0030 U+207B U+00B2	0	1
+新增	sdfjcf	10⁻⁹	U+0031 U+0030 U+207B U+2079	0	1
+新增	sdflcf	10⁻⁶	U+0031 U+0030 U+207B U+2076	0	1
+新增	sdfqcf	10⁻⁷	U+0031 U+0030 U+207B U+2077	0	1
+新增	sdfsbcf	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	0	1
+新增	sdfscf	10⁻³	U+0031 U+0030 U+207B U+00B3	0	1
+新增	sdfscm	10⁻⁴	U+0031 U+0030 U+207B U+2074	0	1
+新增	sdfsecf	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	0	1
+新增	sdfswcf	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	0	1
+新增	sdfwcf	10⁻⁵	U+0031 U+0030 U+207B U+2075	0	1
+新增	sdfycf	10⁻¹	U+0031 U+0030 U+207B U+00B9	0	1
+新增	sdjcf	10⁹	U+0031 U+0030 U+2079	0	1
+新增	sdlcf	10⁶	U+0031 U+0030 U+2076	0	1
+新增	sdqcf	10⁷	U+0031 U+0030 U+2077	0	1
+新增	sdsbcf	10¹⁸	U+0031 U+0030 U+00B9 U+2078	0	1
+新增	sdscf	10³	U+0031 U+0030 U+00B3	0	1
+新增	sdscm	10⁴	U+0031 U+0030 U+2074	0	1
+新增	sdsecf	10¹²	U+0031 U+0030 U+00B9 U+00B2	0	1
+新增	sdswcf	10¹⁵	U+0031 U+0030 U+00B9 U+2075	0	1
+新增	sdwcf	10⁵	U+0031 U+0030 U+2075	0	1
+新增	sdycf	10¹	U+0031 U+0030 U+00B9	0	1
 新增	sefzshiyi	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	0	1
+新增	shengmeifenzhong	L/min	U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	shengmeifenzhongzuhe	L/min	U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	shengmeimiao	L/s	U+004C U+002F U+0073	0	1
+新增	shengmeimiaozuhe	L/s	U+004C U+002F U+0073	0	1
+新增	sheshiduzuhe	°C	U+00B0 U+0043	0	1
+新增	shidebacifang	10⁸	U+0031 U+0030 U+2078	0	1
+新增	shidebacimi	10⁸	U+0031 U+0030 U+2078	0	1
+新增	shideercifang	10²	U+0031 U+0030 U+00B2	0	1
+新增	shideercimi	10²	U+0031 U+0030 U+00B2	0	1
+新增	shidefubacifang	10⁻⁸	U+0031 U+0030 U+207B U+2078	0	1
+新增	shidefubacimi	10⁻⁸	U+0031 U+0030 U+207B U+2078	0	1
+新增	shidefuercifang	10⁻²	U+0031 U+0030 U+207B U+00B2	0	1
+新增	shidefuercimi	10⁻²	U+0031 U+0030 U+207B U+00B2	0	1
+新增	shidefujiucifang	10⁻⁹	U+0031 U+0030 U+207B U+2079	0	1
+新增	shidefujiucimi	10⁻⁹	U+0031 U+0030 U+207B U+2079	0	1
+新增	shidefuliucifang	10⁻⁶	U+0031 U+0030 U+207B U+2076	0	1
+新增	shidefuliucimi	10⁻⁶	U+0031 U+0030 U+207B U+2076	0	1
+新增	shidefuqicifang	10⁻⁷	U+0031 U+0030 U+207B U+2077	0	1
+新增	shidefuqicimi	10⁻⁷	U+0031 U+0030 U+207B U+2077	0	1
+新增	shidefusancifang	10⁻³	U+0031 U+0030 U+207B U+00B3	0	1
+新增	shidefusancimi	10⁻³	U+0031 U+0030 U+207B U+00B3	0	1
+新增	shidefushibacifang	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	0	1
+新增	shidefushibacimi	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	0	1
+新增	shidefushicifang	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	0	1
+新增	shidefushicimi	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	0	1
+新增	shidefushiercifang	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	0	1
+新增	shidefushiercimi	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	0	1
+新增	shidefushiwucifang	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	0	1
+新增	shidefushiwucimi	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	0	1
+新增	shidefusicifang	10⁻⁴	U+0031 U+0030 U+207B U+2074	0	1
+新增	shidefusicimi	10⁻⁴	U+0031 U+0030 U+207B U+2074	0	1
+新增	shidefuwucifang	10⁻⁵	U+0031 U+0030 U+207B U+2075	0	1
+新增	shidefuwucimi	10⁻⁵	U+0031 U+0030 U+207B U+2075	0	1
+新增	shidefuyicifang	10⁻¹	U+0031 U+0030 U+207B U+00B9	0	1
+新增	shidefuyicimi	10⁻¹	U+0031 U+0030 U+207B U+00B9	0	1
+新增	shidejiucifang	10⁹	U+0031 U+0030 U+2079	0	1
+新增	shidejiucimi	10⁹	U+0031 U+0030 U+2079	0	1
+新增	shideliucifang	10⁶	U+0031 U+0030 U+2076	0	1
+新增	shideliucimi	10⁶	U+0031 U+0030 U+2076	0	1
+新增	shidemi	10¹	U+0031 U+0030 U+00B9	0	26
+新增	shidemi	10⁻¹	U+0031 U+0030 U+207B U+00B9	0	26
+新增	shidemi	10²	U+0031 U+0030 U+00B2	0	26
+新增	shidemi	10⁻²	U+0031 U+0030 U+207B U+00B2	0	26
+新增	shidemi	10³	U+0031 U+0030 U+00B3	0	26
+新增	shidemi	10⁻³	U+0031 U+0030 U+207B U+00B3	0	26
+新增	shidemi	10⁴	U+0031 U+0030 U+2074	0	26
+新增	shidemi	10⁻⁴	U+0031 U+0030 U+207B U+2074	0	26
+新增	shidemi	10⁵	U+0031 U+0030 U+2075	0	26
+新增	shidemi	10⁻⁵	U+0031 U+0030 U+207B U+2075	0	26
+新增	shidemi	10⁶	U+0031 U+0030 U+2076	0	26
+新增	shidemi	10⁻⁶	U+0031 U+0030 U+207B U+2076	0	26
+新增	shidemi	10⁷	U+0031 U+0030 U+2077	0	26
+新增	shidemi	10⁻⁷	U+0031 U+0030 U+207B U+2077	0	26
+新增	shidemi	10⁸	U+0031 U+0030 U+2078	0	26
+新增	shidemi	10⁻⁸	U+0031 U+0030 U+207B U+2078	0	26
+新增	shidemi	10⁹	U+0031 U+0030 U+2079	0	26
+新增	shidemi	10⁻⁹	U+0031 U+0030 U+207B U+2079	0	26
+新增	shidemi	10¹⁰	U+0031 U+0030 U+00B9 U+2070	0	26
+新增	shidemi	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	0	26
+新增	shidemi	10¹²	U+0031 U+0030 U+00B9 U+00B2	0	26
+新增	shidemi	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	0	26
+新增	shidemi	10¹⁵	U+0031 U+0030 U+00B9 U+2075	0	26
+新增	shidemi	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	0	26
+新增	shidemi	10¹⁸	U+0031 U+0030 U+00B9 U+2078	0	26
+新增	shidemi	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	0	26
+新增	shideqicifang	10⁷	U+0031 U+0030 U+2077	0	1
+新增	shideqicimi	10⁷	U+0031 U+0030 U+2077	0	1
+新增	shidesancifang	10³	U+0031 U+0030 U+00B3	0	1
+新增	shidesancimi	10³	U+0031 U+0030 U+00B3	0	1
+新增	shideshibacifang	10¹⁸	U+0031 U+0030 U+00B9 U+2078	0	1
+新增	shideshibacimi	10¹⁸	U+0031 U+0030 U+00B9 U+2078	0	1
+新增	shideshicifang	10¹⁰	U+0031 U+0030 U+00B9 U+2070	0	1
+新增	shideshicimi	10¹⁰	U+0031 U+0030 U+00B9 U+2070	0	1
+新增	shideshiercifang	10¹²	U+0031 U+0030 U+00B9 U+00B2	0	1
+新增	shideshiercimi	10¹²	U+0031 U+0030 U+00B9 U+00B2	0	1
+新增	shideshiwucifang	10¹⁵	U+0031 U+0030 U+00B9 U+2075	0	1
+新增	shideshiwucimi	10¹⁵	U+0031 U+0030 U+00B9 U+2075	0	1
+新增	shidesicifang	10⁴	U+0031 U+0030 U+2074	0	1
+新增	shidesicimi	10⁴	U+0031 U+0030 U+2074	0	1
+新增	shidewucifang	10⁵	U+0031 U+0030 U+2075	0	1
+新增	shidewucimi	10⁵	U+0031 U+0030 U+2075	0	1
+新增	shideyicifang	10¹	U+0031 U+0030 U+00B9	0	1
+新增	shideyicimi	10¹	U+0031 U+0030 U+00B9	0	1
 新增	shierfenzhiqi	⁷⁄₁₂	U+2077 U+2044 U+2081 U+2082	0	1
 新增	shierfenzhishiyi	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	0	1
 新增	shierfenzhiwu	⁵⁄₁₂	U+2075 U+2044 U+2081 U+2082	0	1
@@ -172,6 +780,327 @@
 新增	shiyifzsi	⁴⁄₁₁	U+2074 U+2044 U+2081 U+2081	0	1
 新增	shiyifzwu	⁵⁄₁₁	U+2075 U+2044 U+2081 U+2081	0	1
 新增	shiyifzyi	¹⁄₁₁	U+00B9 U+2044 U+2081 U+2081	0	1
+新增	shujusulv	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	6
+新增	shujusulv	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	0	6
+新增	shujusulv	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	6
+新增	shujusulv	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	0	6
+新增	shujusulv	MB/s	U+004D U+0042 U+002F U+0073	0	6
+新增	shujusulv	GB/s	U+0047 U+0042 U+002F U+0073	0	6
+新增	shuxue	x²	U+0078 U+00B2	743	797
+新增	shuxue	x³	U+0078 U+00B3	743	797
+新增	shuxue	xⁿ	U+0078 U+207F	743	797
+新增	shuxue	x⁻¹	U+0078 U+207B U+00B9	743	797
+新增	shuxue	y²	U+0079 U+00B2	743	797
+新增	shuxue	y³	U+0079 U+00B3	743	797
+新增	shuxue	yⁿ	U+0079 U+207F	743	797
+新增	shuxue	y⁻¹	U+0079 U+207B U+00B9	743	797
+新增	shuxue	z²	U+007A U+00B2	743	797
+新增	shuxue	z³	U+007A U+00B3	743	797
+新增	shuxue	zⁿ	U+007A U+207F	743	797
+新增	shuxue	z⁻¹	U+007A U+207B U+00B9	743	797
+新增	shuxue	a²	U+0061 U+00B2	743	797
+新增	shuxue	a³	U+0061 U+00B3	743	797
+新增	shuxue	aⁿ	U+0061 U+207F	743	797
+新增	shuxue	a⁻¹	U+0061 U+207B U+00B9	743	797
+新增	shuxue	b²	U+0062 U+00B2	743	797
+新增	shuxue	b³	U+0062 U+00B3	743	797
+新增	shuxue	bⁿ	U+0062 U+207F	743	797
+新增	shuxue	b⁻¹	U+0062 U+207B U+00B9	743	797
+新增	shuxue	n²	U+006E U+00B2	743	797
+新增	shuxue	n³	U+006E U+00B3	743	797
+新增	shuxue	nⁿ	U+006E U+207F	743	797
+新增	shuxue	n⁻¹	U+006E U+207B U+00B9	743	797
+新增	shuxue	t²	U+0074 U+00B2	743	797
+新增	shuxue	t³	U+0074 U+00B3	743	797
+新增	shuxue	tⁿ	U+0074 U+207F	743	797
+新增	shuxue	t⁻¹	U+0074 U+207B U+00B9	743	797
+新增	shuxue	10¹	U+0031 U+0030 U+00B9	743	797
+新增	shuxue	10⁻¹	U+0031 U+0030 U+207B U+00B9	743	797
+新增	shuxue	10²	U+0031 U+0030 U+00B2	743	797
+新增	shuxue	10⁻²	U+0031 U+0030 U+207B U+00B2	743	797
+新增	shuxue	10³	U+0031 U+0030 U+00B3	743	797
+新增	shuxue	10⁻³	U+0031 U+0030 U+207B U+00B3	743	797
+新增	shuxue	10⁴	U+0031 U+0030 U+2074	743	797
+新增	shuxue	10⁻⁴	U+0031 U+0030 U+207B U+2074	743	797
+新增	shuxue	10⁵	U+0031 U+0030 U+2075	743	797
+新增	shuxue	10⁻⁵	U+0031 U+0030 U+207B U+2075	743	797
+新增	shuxue	10⁶	U+0031 U+0030 U+2076	743	797
+新增	shuxue	10⁻⁶	U+0031 U+0030 U+207B U+2076	743	797
+新增	shuxue	10⁷	U+0031 U+0030 U+2077	743	797
+新增	shuxue	10⁻⁷	U+0031 U+0030 U+207B U+2077	743	797
+新增	shuxue	10⁸	U+0031 U+0030 U+2078	743	797
+新增	shuxue	10⁻⁸	U+0031 U+0030 U+207B U+2078	743	797
+新增	shuxue	10⁹	U+0031 U+0030 U+2079	743	797
+新增	shuxue	10⁻⁹	U+0031 U+0030 U+207B U+2079	743	797
+新增	shuxue	10¹⁰	U+0031 U+0030 U+00B9 U+2070	743	797
+新增	shuxue	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	743	797
+新增	shuxue	10¹²	U+0031 U+0030 U+00B9 U+00B2	743	797
+新增	shuxue	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	743	797
+新增	shuxue	10¹⁵	U+0031 U+0030 U+00B9 U+2075	743	797
+新增	shuxue	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	743	797
+新增	shuxue	10¹⁸	U+0031 U+0030 U+00B9 U+2078	743	797
+新增	shuxue	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	743	797
+新增	smeim	L/s	U+004C U+002F U+0073	0	1
+新增	smfz	L/min	U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	ssdzh	°C	U+00B0 U+0043	0	1
+新增	suduzuhe	km/h	U+006B U+006D U+002F U+0068	0	6
+新增	suduzuhe	m/s	U+006D U+002F U+0073	0	6
+新增	suduzuhe	m/min	U+006D U+002F U+006D U+0069 U+006E	0	6
+新增	suduzuhe	cm/s	U+0063 U+006D U+002F U+0073	0	6
+新增	suduzuhe	km/s	U+006B U+006D U+002F U+0073	0	6
+新增	suduzuhe	m/s²	U+006D U+002F U+0073 U+00B2	0	6
+新增	sxfh	x²	U+0078 U+00B2	743	797
+新增	sxfh	x³	U+0078 U+00B3	743	797
+新增	sxfh	xⁿ	U+0078 U+207F	743	797
+新增	sxfh	x⁻¹	U+0078 U+207B U+00B9	743	797
+新增	sxfh	y²	U+0079 U+00B2	743	797
+新增	sxfh	y³	U+0079 U+00B3	743	797
+新增	sxfh	yⁿ	U+0079 U+207F	743	797
+新增	sxfh	y⁻¹	U+0079 U+207B U+00B9	743	797
+新增	sxfh	z²	U+007A U+00B2	743	797
+新增	sxfh	z³	U+007A U+00B3	743	797
+新增	sxfh	zⁿ	U+007A U+207F	743	797
+新增	sxfh	z⁻¹	U+007A U+207B U+00B9	743	797
+新增	sxfh	a²	U+0061 U+00B2	743	797
+新增	sxfh	a³	U+0061 U+00B3	743	797
+新增	sxfh	aⁿ	U+0061 U+207F	743	797
+新增	sxfh	a⁻¹	U+0061 U+207B U+00B9	743	797
+新增	sxfh	b²	U+0062 U+00B2	743	797
+新增	sxfh	b³	U+0062 U+00B3	743	797
+新增	sxfh	bⁿ	U+0062 U+207F	743	797
+新增	sxfh	b⁻¹	U+0062 U+207B U+00B9	743	797
+新增	sxfh	n²	U+006E U+00B2	743	797
+新增	sxfh	n³	U+006E U+00B3	743	797
+新增	sxfh	nⁿ	U+006E U+207F	743	797
+新增	sxfh	n⁻¹	U+006E U+207B U+00B9	743	797
+新增	sxfh	t²	U+0074 U+00B2	743	797
+新增	sxfh	t³	U+0074 U+00B3	743	797
+新增	sxfh	tⁿ	U+0074 U+207F	743	797
+新增	sxfh	t⁻¹	U+0074 U+207B U+00B9	743	797
+新增	sxfh	10¹	U+0031 U+0030 U+00B9	743	797
+新增	sxfh	10⁻¹	U+0031 U+0030 U+207B U+00B9	743	797
+新增	sxfh	10²	U+0031 U+0030 U+00B2	743	797
+新增	sxfh	10⁻²	U+0031 U+0030 U+207B U+00B2	743	797
+新增	sxfh	10³	U+0031 U+0030 U+00B3	743	797
+新增	sxfh	10⁻³	U+0031 U+0030 U+207B U+00B3	743	797
+新增	sxfh	10⁴	U+0031 U+0030 U+2074	743	797
+新增	sxfh	10⁻⁴	U+0031 U+0030 U+207B U+2074	743	797
+新增	sxfh	10⁵	U+0031 U+0030 U+2075	743	797
+新增	sxfh	10⁻⁵	U+0031 U+0030 U+207B U+2075	743	797
+新增	sxfh	10⁶	U+0031 U+0030 U+2076	743	797
+新增	sxfh	10⁻⁶	U+0031 U+0030 U+207B U+2076	743	797
+新增	sxfh	10⁷	U+0031 U+0030 U+2077	743	797
+新增	sxfh	10⁻⁷	U+0031 U+0030 U+207B U+2077	743	797
+新增	sxfh	10⁸	U+0031 U+0030 U+2078	743	797
+新增	sxfh	10⁻⁸	U+0031 U+0030 U+207B U+2078	743	797
+新增	sxfh	10⁹	U+0031 U+0030 U+2079	743	797
+新增	sxfh	10⁻⁹	U+0031 U+0030 U+207B U+2079	743	797
+新增	sxfh	10¹⁰	U+0031 U+0030 U+00B9 U+2070	743	797
+新增	sxfh	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	743	797
+新增	sxfh	10¹²	U+0031 U+0030 U+00B9 U+00B2	743	797
+新增	sxfh	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	743	797
+新增	sxfh	10¹⁵	U+0031 U+0030 U+00B9 U+2075	743	797
+新增	sxfh	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	743	797
+新增	sxfh	10¹⁸	U+0031 U+0030 U+00B9 U+2078	743	797
+新增	sxfh	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	743	797
+新增	tdecf	t²	U+0074 U+00B2	0	1
+新增	tdeercifang	t²	U+0074 U+00B2	0	1
+新增	tdefuyicifang	t⁻¹	U+0074 U+207B U+00B9	0	1
+新增	tdefuyimi	t⁻¹	U+0074 U+207B U+00B9	0	1
+新增	tdencifang	tⁿ	U+0074 U+207F	0	1
+新增	tdencimi	tⁿ	U+0074 U+207F	0	1
+新增	tdesancifang	t³	U+0074 U+00B3	0	1
+新增	tdfym	t⁻¹	U+0074 U+207B U+00B9	0	1
+新增	tdncm	tⁿ	U+0074 U+207F	0	1
+新增	tijizuhe	mm³	U+006D U+006D U+00B3	0	5
+新增	tijizuhe	cm³	U+0063 U+006D U+00B3	0	5
+新增	tijizuhe	dm³	U+0064 U+006D U+00B3	0	5
+新增	tijizuhe	m³	U+006D U+00B3	0	5
+新增	tijizuhe	km³	U+006B U+006D U+00B3	0	5
+新增	tlif	t³	U+0074 U+00B3	0	1
+新增	tlifang	t³	U+0074 U+00B3	0	1
+新增	tpingfang	t²	U+0074 U+00B2	0	1
+新增	washi	W·h	U+0057 U+00B7 U+0068	0	1
+新增	washizuhe	W·h	U+0057 U+00B7 U+0068	0	1
+新增	waxiaoshi	W·h	U+0057 U+00B7 U+0068	0	1
+新增	waxiaoshizuhe	W·h	U+0057 U+00B7 U+0068	0	1
+新增	wazh	μA	U+03BC U+0041	0	1
+新增	weianzuhe	μA	U+03BC U+0041	0	1
+新增	weifala	μF	U+03BC U+0046	0	1
+新增	weifalazuhe	μF	U+03BC U+0046	0	1
+新增	weifazuhe	μF	U+03BC U+0046	0	1
+新增	weikemeihaosheng	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	0	1
+新增	weikemeihaoshengzuhe	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	0	1
+新增	weikemeisheng	μg/L	U+03BC U+0067 U+002F U+004C	0	1
+新增	weikemeishengzuhe	μg/L	U+03BC U+0067 U+002F U+004C	0	1
+新增	weimoermeisheng	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	0	1
+新增	weimoermeishengzuhe	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	0	1
+新增	wenduzuhe	°C	U+00B0 U+0043	0	2
+新增	wenduzuhe	°F	U+00B0 U+0046	0	2
+新增	wfzh	μF	U+03BC U+0046	0	1
+新增	wkmhs	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	0	1
+新增	wkms	μg/L	U+03BC U+0067 U+002F U+004C	0	1
+新增	wmems	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	0	1
+新增	wshi	W·h	U+0057 U+00B7 U+0068	0	1
+新增	xdecf	x²	U+0078 U+00B2	0	1
+新增	xdeercifang	x²	U+0078 U+00B2	0	1
+新增	xdefuyicifang	x⁻¹	U+0078 U+207B U+00B9	0	1
+新增	xdefuyimi	x⁻¹	U+0078 U+207B U+00B9	0	1
+新增	xdencifang	xⁿ	U+0078 U+207F	0	1
+新增	xdencimi	xⁿ	U+0078 U+207F	0	1
+新增	xdesancifang	x³	U+0078 U+00B3	0	1
+新增	xdfym	x⁻¹	U+0078 U+207B U+00B9	0	1
+新增	xdncm	xⁿ	U+0078 U+207F	0	1
+新增	xlif	x³	U+0078 U+00B3	0	1
+新增	xlifang	x³	U+0078 U+00B3	0	1
+新增	xpingfang	x²	U+0078 U+00B2	0	1
+新增	ydecf	y²	U+0079 U+00B2	0	1
+新增	ydeercifang	y²	U+0079 U+00B2	0	1
+新增	ydefuyicifang	y⁻¹	U+0079 U+207B U+00B9	0	1
+新增	ydefuyimi	y⁻¹	U+0079 U+207B U+00B9	0	1
+新增	ydencifang	yⁿ	U+0079 U+207F	0	1
+新增	ydencimi	yⁿ	U+0079 U+207F	0	1
+新增	ydesancifang	y³	U+0079 U+00B3	0	1
+新增	ydfym	y⁻¹	U+0079 U+207B U+00B9	0	1
+新增	ydncm	yⁿ	U+0079 U+207F	0	1
+新增	ylif	y³	U+0079 U+00B3	0	1
+新增	ylifang	y³	U+0079 U+00B3	0	1
+新增	ypingfang	y²	U+0079 U+00B2	0	1
+新增	zbtmm	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	zdecf	z²	U+007A U+00B2	0	1
+新增	zdeercifang	z²	U+007A U+00B2	0	1
+新增	zdefuyicifang	z⁻¹	U+007A U+207B U+00B9	0	1
+新增	zdefuyimi	z⁻¹	U+007A U+207B U+00B9	0	1
+新增	zdencifang	zⁿ	U+007A U+207F	0	1
+新增	zdencimi	zⁿ	U+007A U+207F	0	1
+新增	zdesancifang	z³	U+007A U+00B3	0	1
+新增	zdfym	z⁻¹	U+007A U+207B U+00B9	0	1
+新增	zdncm	zⁿ	U+007A U+207F	0	1
+新增	zhaobitemeimiao	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	zhaobitemeimiaozuhe	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	1
+新增	zhaohe	MHz	U+004D U+0048 U+007A	0	1
+新增	zhaohezizuhe	MHz	U+004D U+0048 U+007A	0	1
+新增	zhaohezuhe	MHz	U+004D U+0048 U+007A	0	1
+新增	zhaojiao	MJ	U+004D U+004A	0	1
+新增	zhaojiaoer	MJ	U+004D U+004A	0	1
+新增	zhaojiaoerzuhe	MJ	U+004D U+004A	0	1
+新增	zhaojiaozuhe	MJ	U+004D U+004A	0	1
+新增	zhaooumuzuhe	MΩ	U+004D U+03A9	0	1
+新增	zhaoouzuhe	MΩ	U+004D U+03A9	0	1
+新增	zhaopazuhe	MPa	U+004D U+0050 U+0061	0	1
+新增	zhaowazuhe	MW	U+004D U+0057	0	1
+新增	zhaozijiemeimiao	MB/s	U+004D U+0042 U+002F U+0073	0	1
+新增	zhaozijiemeimiaozuhe	MB/s	U+004D U+0042 U+002F U+0073	0	1
+新增	zhzh	MHz	U+004D U+0048 U+007A	0	1
+新增	zimumici	x²	U+0078 U+00B2	0	28
+新增	zimumici	x³	U+0078 U+00B3	0	28
+新增	zimumici	xⁿ	U+0078 U+207F	0	28
+新增	zimumici	x⁻¹	U+0078 U+207B U+00B9	0	28
+新增	zimumici	y²	U+0079 U+00B2	0	28
+新增	zimumici	y³	U+0079 U+00B3	0	28
+新增	zimumici	yⁿ	U+0079 U+207F	0	28
+新增	zimumici	y⁻¹	U+0079 U+207B U+00B9	0	28
+新增	zimumici	z²	U+007A U+00B2	0	28
+新增	zimumici	z³	U+007A U+00B3	0	28
+新增	zimumici	zⁿ	U+007A U+207F	0	28
+新增	zimumici	z⁻¹	U+007A U+207B U+00B9	0	28
+新增	zimumici	a²	U+0061 U+00B2	0	28
+新增	zimumici	a³	U+0061 U+00B3	0	28
+新增	zimumici	aⁿ	U+0061 U+207F	0	28
+新增	zimumici	a⁻¹	U+0061 U+207B U+00B9	0	28
+新增	zimumici	b²	U+0062 U+00B2	0	28
+新增	zimumici	b³	U+0062 U+00B3	0	28
+新增	zimumici	bⁿ	U+0062 U+207F	0	28
+新增	zimumici	b⁻¹	U+0062 U+207B U+00B9	0	28
+新增	zimumici	n²	U+006E U+00B2	0	28
+新增	zimumici	n³	U+006E U+00B3	0	28
+新增	zimumici	nⁿ	U+006E U+207F	0	28
+新增	zimumici	n⁻¹	U+006E U+207B U+00B9	0	28
+新增	zimumici	t²	U+0074 U+00B2	0	28
+新增	zimumici	t³	U+0074 U+00B3	0	28
+新增	zimumici	tⁿ	U+0074 U+207F	0	28
+新增	zimumici	t⁻¹	U+0074 U+207B U+00B9	0	28
+新增	zjzh	MJ	U+004D U+004A	0	1
+新增	zlif	z³	U+007A U+00B3	0	1
+新增	zlifang	z³	U+007A U+00B3	0	1
+新增	zozh	MΩ	U+004D U+03A9	0	1
+新增	zpingfang	z²	U+007A U+00B2	0	1
+新增	zpzh	MPa	U+004D U+0050 U+0061	0	1
+新增	zuhedanwei	mm²	U+006D U+006D U+00B2	0	75
+新增	zuhedanwei	cm²	U+0063 U+006D U+00B2	0	75
+新增	zuhedanwei	dm²	U+0064 U+006D U+00B2	0	75
+新增	zuhedanwei	m²	U+006D U+00B2	0	75
+新增	zuhedanwei	km²	U+006B U+006D U+00B2	0	75
+新增	zuhedanwei	mm³	U+006D U+006D U+00B3	0	75
+新增	zuhedanwei	cm³	U+0063 U+006D U+00B3	0	75
+新增	zuhedanwei	dm³	U+0064 U+006D U+00B3	0	75
+新增	zuhedanwei	m³	U+006D U+00B3	0	75
+新增	zuhedanwei	km³	U+006B U+006D U+00B3	0	75
+新增	zuhedanwei	km/h	U+006B U+006D U+002F U+0068	0	75
+新增	zuhedanwei	m/s	U+006D U+002F U+0073	0	75
+新增	zuhedanwei	m/min	U+006D U+002F U+006D U+0069 U+006E	0	75
+新增	zuhedanwei	cm/s	U+0063 U+006D U+002F U+0073	0	75
+新增	zuhedanwei	km/s	U+006B U+006D U+002F U+0073	0	75
+新增	zuhedanwei	m/s²	U+006D U+002F U+0073 U+00B2	0	75
+新增	zuhedanwei	L/min	U+004C U+002F U+006D U+0069 U+006E	0	75
+新增	zuhedanwei	L/s	U+004C U+002F U+0073	0	75
+新增	zuhedanwei	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	75
+新增	zuhedanwei	m³/h	U+006D U+00B3 U+002F U+0068	0	75
+新增	zuhedanwei	m³/s	U+006D U+00B3 U+002F U+0073	0	75
+新增	zuhedanwei	kg/m³	U+006B U+0067 U+002F U+006D U+00B3	0	75
+新增	zuhedanwei	g/cm³	U+0067 U+002F U+0063 U+006D U+00B3	0	75
+新增	zuhedanwei	g/mL	U+0067 U+002F U+006D U+004C	0	75
+新增	zuhedanwei	kg/m²	U+006B U+0067 U+002F U+006D U+00B2	0	75
+新增	zuhedanwei	g/m²	U+0067 U+002F U+006D U+00B2	0	75
+新增	zuhedanwei	mg/L	U+006D U+0067 U+002F U+004C	0	75
+新增	zuhedanwei	g/L	U+0067 U+002F U+004C	0	75
+新增	zuhedanwei	μg/L	U+03BC U+0067 U+002F U+004C	0	75
+新增	zuhedanwei	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	75
+新增	zuhedanwei	μg/mL	U+03BC U+0067 U+002F U+006D U+004C	0	75
+新增	zuhedanwei	mol/L	U+006D U+006F U+006C U+002F U+004C	0	75
+新增	zuhedanwei	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	75
+新增	zuhedanwei	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	0	75
+新增	zuhedanwei	mg/dL	U+006D U+0067 U+002F U+0064 U+004C	0	75
+新增	zuhedanwei	kWh	U+006B U+0057 U+0068	0	75
+新增	zuhedanwei	W·h	U+0057 U+00B7 U+0068	0	75
+新增	zuhedanwei	kJ	U+006B U+004A	0	75
+新增	zuhedanwei	MJ	U+004D U+004A	0	75
+新增	zuhedanwei	kcal	U+006B U+0063 U+0061 U+006C	0	75
+新增	zuhedanwei	J/kg	U+004A U+002F U+006B U+0067	0	75
+新增	zuhedanwei	N·m	U+004E U+00B7 U+006D	0	75
+新增	zuhedanwei	N·s	U+004E U+00B7 U+0073	0	75
+新增	zuhedanwei	N/m	U+004E U+002F U+006D	0	75
+新增	zuhedanwei	N/m²	U+004E U+002F U+006D U+00B2	0	75
+新增	zuhedanwei	Pa·s	U+0050 U+0061 U+00B7 U+0073	0	75
+新增	zuhedanwei	kPa	U+006B U+0050 U+0061	0	75
+新增	zuhedanwei	MPa	U+004D U+0050 U+0061	0	75
+新增	zuhedanwei	hPa	U+0068 U+0050 U+0061	0	75
+新增	zuhedanwei	mAh	U+006D U+0041 U+0068	0	75
+新增	zuhedanwei	Ah	U+0041 U+0068	0	75
+新增	zuhedanwei	mA	U+006D U+0041	0	75
+新增	zuhedanwei	μA	U+03BC U+0041	0	75
+新增	zuhedanwei	mV	U+006D U+0056	0	75
+新增	zuhedanwei	kV	U+006B U+0056	0	75
+新增	zuhedanwei	mW	U+006D U+0057	0	75
+新增	zuhedanwei	kW	U+006B U+0057	0	75
+新增	zuhedanwei	MW	U+004D U+0057	0	75
+新增	zuhedanwei	kΩ	U+006B U+03A9	0	75
+新增	zuhedanwei	MΩ	U+004D U+03A9	0	75
+新增	zuhedanwei	μF	U+03BC U+0046	0	75
+新增	zuhedanwei	nF	U+006E U+0046	0	75
+新增	zuhedanwei	pF	U+0070 U+0046	0	75
+新增	zuhedanwei	Hz	U+0048 U+007A	0	75
+新增	zuhedanwei	kHz	U+006B U+0048 U+007A	0	75
+新增	zuhedanwei	MHz	U+004D U+0048 U+007A	0	75
+新增	zuhedanwei	GHz	U+0047 U+0048 U+007A	0	75
+新增	zuhedanwei	bit/s	U+0062 U+0069 U+0074 U+002F U+0073	0	75
+新增	zuhedanwei	kbit/s	U+006B U+0062 U+0069 U+0074 U+002F U+0073	0	75
+新增	zuhedanwei	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	75
+新增	zuhedanwei	Gbit/s	U+0047 U+0062 U+0069 U+0074 U+002F U+0073	0	75
+新增	zuhedanwei	MB/s	U+004D U+0042 U+002F U+0073	0	75
+新增	zuhedanwei	GB/s	U+0047 U+0042 U+002F U+0073	0	75
+新增	zuhedanwei	°C	U+00B0 U+0043	0	75
+新增	zuhedanwei	°F	U+00B0 U+0046	0	75
 新增	zuhefenshu	²⁄₇	U+00B2 U+2044 U+2087	0	27
 新增	zuhefenshu	³⁄₇	U+00B3 U+2044 U+2087	0	27
 新增	zuhefenshu	⁴⁄₇	U+2074 U+2044 U+2087	0	27
@@ -244,3 +1173,5 @@
 新增	zuijianzhenfenshu	⁵⁄₁₂	U+2075 U+2044 U+2081 U+2082	0	45
 新增	zuijianzhenfenshu	⁷⁄₁₂	U+2077 U+2044 U+2081 U+2082	0	45
 新增	zuijianzhenfenshu	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	0	45
+新增	zwzh	MW	U+004D U+0057	0	1
+新增	zzjmm	MB/s	U+004D U+0042 U+002F U+0073	0	1
