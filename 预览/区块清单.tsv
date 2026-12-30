@@ -1,5 +1,5 @@
 起点	终点	区块原名	已分配码位（含私用和代理）	输出涉及码位	状态
-0000	007F	Basic Latin	128	73	部分收录
+0000	007F	Basic Latin	128	79	部分收录
 0080	00FF	Latin-1 Supplement	128	94	部分收录
 0100	017F	Latin Extended-A	128	128	已覆盖全部已分配码位
 0180	024F	Latin Extended-B	208	208	已覆盖全部已分配码位

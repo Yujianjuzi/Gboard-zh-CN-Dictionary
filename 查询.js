@@ -51,11 +51,13 @@ function search(){
  const raw=q.value.trim(),t=raw.toLowerCase()
  const key=t.normalize('NFD').replace(/u\\u0308/g,'v').replace(/[\\u0300\\u0301\\u0304\\u030c\\s']/g,'')
  const fraction=/^[0-9]+ *[⁄/] *[0-9]+$/.test(t)?t.replace(/ /g,'').replace('/','⁄'):''
+ const ascii=raw.replace(/\\s+/g,'').replace(/^[xX*](?=10\\^)/,'×').replace(/\\^/g,'').replace(/−/g,'-')
  const exact=[],others=[]
  for(const row of rows){
   const [c,cp,n,k,gs]=row
   if(g.value&&!gs.includes(g.value))continue
-  if(t&&(c===raw||cp.toLowerCase()===t||n.split('、').includes(raw)||(fraction&&c.normalize('NFKC')===fraction)))exact.push(row)
+  const formula=gs.includes('化学式')||/[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ]/.test(c)
+  if(t&&(c===raw||cp.toLowerCase()===t||n.split('、').includes(raw)||(fraction&&c.normalize('NFKC')===fraction)||(formula&&ascii===c.normalize('NFKC').replace(/−/g,'-'))))exact.push(row)
   else if(!t||k.includes(key)||cp.toLowerCase().split(' ').includes(t)||n.includes(raw)||gs.some(s=>s.includes(raw)))others.push(row)
  }
  matches=exact.concat(others)

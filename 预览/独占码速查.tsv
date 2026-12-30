@@ -364,24 +364,24 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ↷	czuo	chongzuo sszsbyjt shunshizhenshangbanyuanjiantou
 ⇧	dang	sdaj qhdxx xskxjt shangdang huandangjian shangdangjian shangdanganjian qiehuandaxiaoxie xiangshangkongxinjiantou
 ⇪	dxj	dxsd dxsdj daxiejian suodingjian wbdgdxskxjt daxiesuoding daxiesuodingjian weibudaigangdexiangshangkongxinjiantou
-∅	kjh	kjfh kongji kongjihe kongjifuhao
-∈	yssy	shuyu shuyuhao yuansushuyu
-∉	bsyh	bsys bushuyu bushuyuhao bushiyuansu
+∅	kjh	kjfh kjjh kjhfh kongji kongjihe kongjifuhao kongjijihao kongjihefuhao
+∈	yssy	shuyu sjhdys yssyjh shuyuhao shuyujihe yuansushuyu shijihedeyuansu yuansushuyujihe
+∉	bsyh	bsys bsyjh bsjhdys bushuyu bushuyuhao bushiyuansu bushuyujihe bushijihedeyuansu
 ∑	qh	qhh qhfh qhjh qhsz qiuhe xgmqh leijia zonghe qiuhehao qiuhefuhao qiuhejihao qiuhesuanzi xigemaqiuhe
 √	kpf	pfg kaipingfang pingfanggen
 ∝	cbl	czb czbl chengbili zhengbiyu chengzhengbi chengzhengbili
 ∞	wxd	wqdh wxfh qiong wqdfh wuqiong wuxianda wuxianfuhao wuqiongdahao wuqiongdafuhao
-∠	jfuh	jiajiao jiaofuhao
-∥	pxy	pxfh pingxing pingxingyu pinghanghao pingxingfuhao
-∧	ljq	ljy hequ bingqie luojiyu luojiqie yuyunsuan
-∨	xiqu	huozhe luojihuo huoyunsuan
-∩	jjfh	jiaoji qujiao jiaojifuhao
-∪	bingji	qubing bingjifuhao
+∠	jdbj	jfuh jiajiao jihejiao jiaofuhao jiaodefuhao jiaodubiaoji
+∥	pxy	lxpx pxbj pxfh pingxing pingxingyu pinghanghao pingxingfuhao pingxingbiaoji liangxianpingxing
+∧	ljq	ljy hequ ljbq ljyfh bingqie luojiyu luojiqie yuyunsuan luojibingqie luojiyufuhao
+∨	ljhz	xiqu ljhfh huozhe luojihuo huoyunsuan luojihuozhe luojihuofuhao
+∩	jjfh	jjys jiaoji qujiao qujiaoji jiaojifuhao jiaojiyunsuan jihexiangjiao
+∪	qbj	bjys jhhb bingji qubing qubingji jihehebing bingjifuhao bingjiyunsuan
 ∫	djf	bdjf danjifen dingjifen budingjifen
 ∯	bqmjf	bhqmjf fbqmjf biqumianjifen bihequmianjifen fengbiqumianjifen
 ∰	btjf	bhtjf bitijifen bihetijifen
-∴	suoyi	
-∵	yinwei	
+∴	ycfh	suoyi sysgd yincifuhao suoyisangedian
+∵	ywsgd	yinwei yinweijihao yinweisangedian
 ∽	xsh	xsy fzblh xiangsiyu xiangsihao fanzhuanbolanghao
 ≈	jsh	ydh jsdy jinsi ydyfh yuedeng jinsihao yuedengyu yuedenghao jinsidengyu yuedengyuhao yuedengyufuhao
 ≌	qdh	quandeng quandenghao
@@ -390,11 +390,11 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ≥	dydyh	dayudengyu dayudengyuhao
 ⊂	zbhy	zzjfh zhenbaohanyu zhenzijifuhao
 ⊃	zbh	zcjfh zhenbaohan zhenchaojifuhao
-⊆	zjhdy	bhyhdy zijifuhao zijihuodengyu baohanyuhuodengyu
-⊇	bhhdy	cjhdy chaojifuhao baohanhuodengyu chaojihuodengyu
+⊆	jhbhy	zjhdy zjhxd bhyhdy zijifuhao jihebaohanyu zijihuodengyu zijihuoxiangdeng baohanyuhuodengyu
+⊇	jhbh	bhhdy cjhdy cjhxd jihebaohan chaojifuhao baohanhuodengyu chaojihuodengyu chaojihuoxiangdeng
 ⊕	mej	qjh zhihe moerjia quanjia quanjiahao daiyuanquanjiahao
 ⊙	yxin	dyqdysf yuanxin quandian daiyuanquandianyunsuanfu
-⊥	ddz	chui czfh hengjia diyuansu chuizhiyu daodingzi zhengjiao chuizhifuhao
+⊥	ddz	chui czbj czfh lxcz hengjia diyuansu chuizhiyu daodingzi zhengjiao chuizhifuhao chuizhibiaoji liangxianchuizhi
 ⌘	mlj	pgj pgmlj mingling hualianjian pingguojian zhilingjian minglingjian pingguominglingjian
 ⌥	xxj	xzj pgxxj xuanzejian xuanxiangjian pingguoxuanxiangjian
 ⌦	xqsc	xysc shanchujian wangyoushan xiangyoushanchu xiangqianshanchu
@@ -520,28 +520,28 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 −	jianfa	shuxuefuhao shuxuejianhao
 ⫋	zjxbdh	zijixiabudenghao
 ⫌	cjxbdh	chaojixiabudenghao
-∀	dry	dsy qclc renyi rengei suoyou duirenyi duisuoyou quanchengliangci
+∀	dry	dsy dyry qclc ryyg renyi qclcfh rengei suoyou duirenyi duisuoyou renyiyige duiyurenyi quanchengliangci quanchengliangcifuhao
 ∁	buji	bujifuhao
-∃	czlc	czyg czxlc cunzai zsczyg cunzaiyige cunzailiangci cunzaixingliangci zhishaocunzaiyige
-∄	bcz	bczlc meiyou bucunzai bucunzailiangci
+∃	czlc	czmg czyg czxlc cunzai czlcfh zsczyg cunzaiyige cunzaimouge cunzailiangci cunzaixingliangci zhishaocunzaiyige cunzailiangcifuhao
+∄	bcz	bczlc bczzyd meiyou bucunzai bucunzailiangci bucunzaizheyangde
 ∆	chafen	zengliangfuhao shuxuezengliang
 ∇	nbl	pxsz tdfh tdsz tidu xlwf dsjsz hmdsz nabula xlwfsz tidufuhao tidusuanzi nabulasuanzi pixingsuanzi hamidunsuanzi daosanjiaosuanzi xiangliangweifen xiangliangweifensuanzi
 ∊	xsyh	xiaoshuyuhao
-∋	fxsy	bhwcy baohanyuansu fanxiangshuyu baohanweichengyuan
-∌	bbhys	fxbsy bubaohanyuansu fanxiangbushuyu
+∋	fxsy	bhwcy jhhyys baohanyuansu fanxiangshuyu baohanciyuansu jihehanyouyuansu baohanweichengyuan
+∌	bbhys	fxbsy jhbhys buhanciyuansu bubaohanyuansu fanxiangbushuyu jihebuhanyuansu
 ∍	xfxsyh	xiaofanxiangshuyuhao
 ∎	hfzb	zmwb zhengbifuhao heifangzhengbi zhengmingwanbi
 ∐	yjfh	yujifuhao
 ∓	fzh	jhj fuzheng jianjia fuzhenghao jianhuojia
 ∔	djiah	dianjiahao
 ∕	cfxx	chxx chufaxiexian chuhaoxiexian
-∖	xdbj	jihecha chajifuhao xiangduibuji
+∖	qcj	xdbj jihecha quchaji chajifuhao xiangduibuji jihexiangjian
 ∗	xhysf	juanji xingcheng shuxuexinghao xinghaoyunsuanfu
 ∘	fhys	hysf hanshufuhe fuheyingshe fuheyunsuan huanyunsuanfu
 ∙	dch	xmfhysf dianchenghao xiangmufuhaoyunsuanfu
 ∛	lfg	kailifang lifanggen sancigenhao
 ∜	scg	sicigen sicigenhao
-∟	zhij	zhijiao zhijiaofuhao
+∟	zhij	zjbj zjjh zhijiao zhijiaofuhao zhijiaojihao zhijiaobiaoji
 ∡	yxj	youxiangjiao
 ∢	ltj	litijiao
 ∣	zch	tjgl tjsx zhengchu zhengchuhao tiaojiangailv tiaojianshuxian
@@ -625,8 +625,8 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⊅	fzcj	feizhenchaoji
 ⊈	fzj	bbhy bszj feiziji bushiziji bubaohanyu
 ⊉	bbh	fcj bscj bubaohan feichaoji bushichaoji
-⊊	ygzj	ygbhy zjdfdy yangeziji yangebaohanyu zijidaifeidengyu
-⊋	ygbh	ygcj cjdfdy yangebaohan yangechaoji chaojidaifeidengyu
+⊊	ygzj	ygbhy zjdfdy ygbhyfh yangeziji yangebaohanyu zijidaifeidengyu yangebaohanyufuhao
+⊋	ygbh	ygcj cjdfdy ygbhfh yangebaohan yangechaoji yangebaohanfuhao chaojidaifeidengyu
 ⊌	dcj	duochongji
 ⊍	dcjch	duochongjichenghao
 ⊎	bxjb	dcjb bujiaobing duochongjibing buxiangjiaobing
@@ -1156,7 +1156,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ⧽	ywjkh	xywqjkh youwanjiankuohao xiangyouwanqujiaokuohao
 ⧾	wxjiah	weixingjiahao
 ⧿	wxjianh	weixingjianhao
-¬	fys	ljfd feihao fouding luojifei feiyunsuan luojifouding
+¬	fys	ljfd dmtqf ljffh feihao fouding luojifei feiyunsuan luojifouding luojifeifuhao duimingtiqufan
 ‰	qfb	qfh qianfen qianfenbi qianfenlv qianfenhao
 ‱	wfb	wfl wanfen wanfenbi wanfenlv wanfenhao
 ′	yjds	yipie jiaofen danpiehao yijiedaoshu jiaofenfuhao
@@ -1196,7 +1196,7 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ∇²	lplssf	lapulasisuanfu
 ∇·	sdsz	sandu sandusuanzi
 ∇×	xdsz	xuandu xuandusuanzi
-∃!	czwy	wycz cunzaiweiyi weiyicunzai
+∃!	czwy	wycz czqwy yqjyyg cunzaiweiyi weiyicunzai cunzaiqieweiyi youqiejinyouyige
 ℕ	zrs	zrsj ziranshu ziranshuji shuangxiantidaxien shuangxiantidaxieladingn
 ℤ	zshu	zhengshu zhengshuji shuangxiantidaxiez shuangxiantidaxieladingz
 ℚ	yls	ylsj youlishu youlishuji shuangxiantidaxieq shuangxiantidaxieladingq
@@ -1208,9 +1208,9 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ℑ	qxb	xubu quxubu getidaxiei
 ℵ	alf	alfs aliefu aliefushu
 ℘	mjfh	westlshs mijifuhao weiersitelasihanshu
-⇒	ktc	cftj sxyjt tuide ketuichu chongfentiaojian youshuangjiantou shuangxianyoujiantou youshuangxianjiantou xiangyoushuangjiantou
+⇒	ktc	cftj kytc yhfh sxyjt tuide ketuichu keyituichu yunhanfuhao chongfentiaojian youshuangjiantou shuangxianyoujiantou youshuangxianjiantou xiangyoushuangjiantou
 ⇐	bytj	sxzjt biyaotiaojian zuoshuangjiantou shuangxianzuojiantou zuoshuangxianjiantou xiangzuoshuangjiantou
-⇔	sxyh	zysjt sxsxjt shuangxiangyunhan zuoyoushuangjiantou shuangxianzuoyoujiantou zuoyoushuangxianjiantou shuangxiangshuangjiantou shuangxianshuangxiangjiantou
+⇔	hxtc	sxyh zysjt cytjfh sxsxjt huxiangtuichu shuangxiangyunhan zuoyoushuangjiantou chongyaotiaojianfuhao shuangxianzuoyoujiantou zuoyoushuangxianjiantou shuangxiangshuangjiantou shuangxianshuangxiangjiantou
 ⟹	csxyjt	changshuangxianyoujiantou
 ⟸	csxzjt	changshuangxianzuojiantou
 ⟺	csxsxjt	changshuangxianshuangxiangjiantou
@@ -1270,6 +1270,52 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 10⁻¹⁵	sdfswcf	shidefushiwucimi shidefushiwucifang
 10¹⁸	sdsbcf	shideshibacimi shideshibacifang
 10⁻¹⁸	sdfsbcf	shidefushibacimi shidefushibacifang
+×10¹	csdycf	chengshideyicifang chengyishideyicifang
+×10⁻¹	csdfycf	chengshidefuyicifang chengyishidefuyicifang
+×10²	csdecf	chengshideercifang chengyishideercifang
+×10⁻²	csdfecf	chengshidefuercifang chengyishidefuercifang
+×10³	csdscf	chengshidesancifang chengyishidesancifang
+×10⁻³	csdfscf	chengshidefusancifang chengyishidefusancifang
+×10⁴	cysdscf	chengshidesicifang chengyishidesicifang
+×10⁻⁴	cysdfscf	chengshidefusicifang chengyishidefusicifang
+×10⁵	csdwcf	chengshidewucifang chengyishidewucifang
+×10⁻⁵	csdfwcf	chengshidefuwucifang chengyishidefuwucifang
+×10⁶	csdlcf	chengshideliucifang chengyishideliucifang
+×10⁻⁶	csdflcf	chengshidefuliucifang chengyishidefuliucifang
+×10⁷	csdqcf	chengshideqicifang chengyishideqicifang
+×10⁻⁷	csdfqcf	chengshidefuqicifang chengyishidefuqicifang
+×10⁸	csdbcf	chengshidebacifang chengyishidebacifang
+×10⁻⁸	csdfbcf	chengshidefubacifang chengyishidefubacifang
+×10⁹	csdjcf	chengshidejiucifang chengyishidejiucifang
+×10⁻⁹	csdfjcf	chengshidefujiucifang chengyishidefujiucifang
+×10¹⁰	csdescf	chengshideshicifang chengyishideshicifang
+×10⁻¹⁰	csdefscf	chengshidefushicifang chengyishidefushicifang
+10¹¹	sdsycf	shideshiyicimi shideshiyicifang
+×10¹¹	csdsycf	chengshideshiyicifang chengyishideshiyicifang
+10⁻¹¹	sdfsycf	shidefushiyicimi shidefushiyicifang
+×10⁻¹¹	csdfsycf	chengshidefushiyicifang chengyishidefushiyicifang
+×10¹²	csdsecf	chengshideshiercifang chengyishideshiercifang
+×10⁻¹²	csdfsecf	chengshidefushiercifang chengyishidefushiercifang
+10¹³	sdsscf	shideshisancimi shideshisancifang
+×10¹³	csdsscf	chengshideshisancifang chengyishideshisancifang
+10⁻¹³	sdfsscf	shidefushisancimi shidefushisancifang
+×10⁻¹³	csdfsscf	chengshidefushisancifang chengyishidefushisancifang
+10¹⁴	sdsscm	shideshisicimi shideshisicifang
+×10¹⁴	cysdsscf	chengshideshisicifang chengyishideshisicifang
+10⁻¹⁴	sdfsscm	shidefushisicimi shidefushisicifang
+×10⁻¹⁴	cysdfsscf	chengshidefushisicifang chengyishidefushisicifang
+×10¹⁵	csdswcf	chengshideshiwucifang chengyishideshiwucifang
+×10⁻¹⁵	csdfswcf	chengshidefushiwucifang chengyishidefushiwucifang
+10¹⁶	sdslcf	shideshiliucimi shideshiliucifang
+×10¹⁶	csdslcf	chengshideshiliucifang chengyishideshiliucifang
+10⁻¹⁶	sdfslcf	shidefushiliucimi shidefushiliucifang
+×10⁻¹⁶	csdfslcf	chengshidefushiliucifang chengyishidefushiliucifang
+10¹⁷	sdsqcf	shideshiqicimi shideshiqicifang
+×10¹⁷	csdsqcf	chengshideshiqicifang chengyishideshiqicifang
+10⁻¹⁷	sdfsqcf	shidefushiqicimi shidefushiqicifang
+×10⁻¹⁷	csdfsqcf	chengshidefushiqicifang chengyishidefushiqicifang
+×10¹⁸	csdsbcf	chengshideshibacifang chengyishideshibacifang
+×10⁻¹⁸	csdfsbcf	chengshidefushibacifang chengyishidefushibacifang
 ₺	teqll	tuerqilila
 ₠	ozhbdw	ouzhouhuobidanwei
 ₡	gsdljkl	gesidalijiakelang
@@ -10168,3 +10214,67 @@ GB/s	jzjmm	jizijiemeimiao jizijiemeimiaozuhe
 🉆	ljkhdao	liujiaokuohaodao
 🉇	ljkhsheng	liujiaokuohaosheng
 🉈	ljkhbai	liujiaokuohaobai
+H₂	qingq	qingqi qingqihuaxueshi
+O₂	yangq	yangqi yangqihuaxueshi
+O₃	chouy	chouyang chouyanghuaxueshi
+N₂	danq	danqi danqihuaxueshi
+Cl₂	lvqi	lqhxs lvqihuaxueshi
+He	haiq	haiqi haiqihuaxueshi
+Ne	naiq	naiqi naiqihuaxueshi
+Ar	yaqi	yqhxs yaqihuaxueshi
+H₂O	sfzi	shuifenzi shuidehuaxueshi shuifenzihuaxueshi
+CO₂	eyht	eryanghuatan eryanghuatanhuaxueshi
+CO	yyht	yiyanghuatan yiyanghuatanhuaxueshi
+SO₂	eyhl	eryanghualiu eryanghualiuhuaxueshi
+SO₃	syhl	sanyanghualiu sanyanghualiuhuaxueshi
+NO	yyhd	yiyanghuadan yiyanghuadanhuaxueshi
+NO₂	eyhd	eryanghuadan eryanghuadanhuaxueshi
+SiO₂	eyhg	eryanghuagui eryanghuaguihuaxueshi
+CaO	yhgai	yanghuagai yanghuagaihuaxueshi
+MgO	yhmei	yanghuamei yanghuameihuaxueshi
+Al₂O₃	yhlv	yanghualv yanghualvhuaxueshi
+Fe₂O₃	yhtie	yanghuatie yanghuatiehuaxueshi
+Fe₃O₄	syhst	siyanghuasantie siyanghuasantiehuaxueshi
+CuO	yhuat	yanghuatong yanghuatonghuaxueshi
+HCl	lvhq	lvhuaqing yansuanhuaxueshi lvhuaqinghuaxueshi
+H₂SO₄	lius	liusuan liusuanhuaxueshi
+HNO₃	xshxs	xiaosuanhuaxueshi
+H₂CO₃	tans	tansuan tansuanhuaxueshi
+H₃PO₄	lins	linsuan linsuanhuaxueshi
+CH₃COOH	ysuan	cusuan yisuan cusuanhuaxueshi yisuanhuaxueshi
+NaOH	qyhn	qingyanghuana qingyanghuanahuaxueshi
+KOH	qyhj	qingyanghuajia qingyanghuajiahuaxueshi
+Ca(OH)₂	qyhg	qingyanghuagai qingyanghuagaihuaxueshi
+Mg(OH)₂	qyhm	qingyanghuamei qingyanghuameihuaxueshi
+NaCl	lvhn	shiyan lvhuana shiyanhuaxueshi lvhuanahuaxueshi
+KCl	lvhj	lvhuajia lvhuajiahuaxueshi
+NaHCO₃	tsqn	xiaosuda tansuanqingna xiaosudahuaxueshi tansuanqingnahuaxueshi
+Na₂CO₃	tsna	chunjian tansuanna chunjianhuaxueshi tansuannahuaxueshi
+CaCO₃	tansg	tansuangai tansuangaihuaxueshi
+CaCl₂	lvhg	lvhuagai lvhuagaihuaxueshi
+CuSO₄	liust	liusuantong liusuantonghuaxueshi
+Na₂SO₄	lsna	liusuanna liusuannahuaxueshi
+MgSO₄	liusm	liusuanmei liusuanmeihuaxueshi
+CH₄	jiaw	jiawan jiawanhuaxueshi
+C₂H₄	yixi	yxhxs yixihuaxueshi
+C₂H₆	ywhxs	yiwanhuaxueshi
+C₂H₅OH	jiuj	yichun jiujing yichunhuaxueshi jiujinghuaxueshi
+C₆H₁₂O₆	putt	putaotang putaotanghuaxueshi
+C₁₂H₂₂O₁₁	zhet	zhetang zhetanghuaxueshi
+H⁺	qlzi	qinglizi qinglizihuaxueshi
+Na⁺	nalz	nalizi nalizihuaxueshi
+K⁺	jlzi	jializi jializihuaxueshi
+Ca²⁺	glzi	gailizi gailizihuaxueshi
+Mg²⁺	mlzi	meilizi meilizihuaxueshi
+Fe²⁺	ytlz	yatielizi yatielizihuaxueshi
+Fe³⁺	tlzi	tielizi tielizihuaxueshi
+Cu²⁺	tliz	tonglizi tonglizihuaxueshi
+Al³⁺	lylz	lvyanglizi lvyanglizihuaxueshi
+NH₄⁺	aglz	angenlizi angenlizihuaxueshi
+Cl⁻	lvylz	lvyinlizi lvyinlizihuaxueshi
+OH⁻	qyglz	qingyanggenlizi qingyanggenlizihuaxueshi
+NO₃⁻	xsglz	xiaosuangenlizi xiaosuangenlizihuaxueshi
+SO₄²⁻	lsglz	liusuangenlizi liusuangenlizihuaxueshi
+CO₃²⁻	tsglz	tansuangenlizi tansuangenlizihuaxueshi
+HCO₃⁻	tsqglz	tansuanqinggenlizi tansuanqinggenlizihuaxueshi
+PO₄³⁻	lsglzi	linsuangenlizi linsuangenlizihuaxueshi

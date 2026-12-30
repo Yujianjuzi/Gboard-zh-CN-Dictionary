@@ -1,0 +1,8 @@
+单质 H₂氢气 O₂氧气 O₃臭氧 N₂氮气 Cl₂氯气 He氦气 Ne氖气 Ar氩气
+氧化物 H₂O水分子,水的化学式 CO₂二氧化碳 CO一氧化碳 SO₂二氧化硫 SO₃三氧化硫 NO一氧化氮 NO₂二氧化氮 SiO₂二氧化硅 CaO氧化钙 MgO氧化镁 Al₂O₃氧化铝 Fe₂O₃氧化铁 Fe₃O₄四氧化三铁 CuO氧化铜
+常见酸 HCl氯化氢,盐酸化学式 H₂SO₄硫酸 HNO₃硝酸 H₂CO₃碳酸 H₃PO₄磷酸 CH₃COOH乙酸,醋酸
+常见碱 NaOH氢氧化钠 KOH氢氧化钾 Ca(OH)₂氢氧化钙 Mg(OH)₂氢氧化镁
+常见盐 NaCl氯化钠,食盐 KCl氯化钾 NaHCO₃碳酸氢钠,小苏打 Na₂CO₃碳酸钠,纯碱 CaCO₃碳酸钙 CaCl₂氯化钙 CuSO₄硫酸铜 Na₂SO₄硫酸钠 MgSO₄硫酸镁
+有机物 CH₄甲烷 C₂H₄乙烯 C₂H₆乙烷 C₂H₅OH乙醇,酒精 C₆H₁₂O₆葡萄糖 C₁₂H₂₂O₁₁蔗糖
+阳离子 H⁺氢离子 Na⁺钠离子 K⁺钾离子 Ca²⁺钙离子 Mg²⁺镁离子 Fe²⁺亚铁离子 Fe³⁺铁离子 Cu²⁺铜离子 Al³⁺铝阳离子 NH₄⁺铵根离子
+阴离子 Cl⁻氯阴离子 OH⁻氢氧根离子 NO₃⁻硝酸根离子 SO₄²⁻硫酸根离子 CO₃²⁻碳酸根离子 HCO₃⁻碳酸氢根离子 PO₄³⁻磷酸根离子

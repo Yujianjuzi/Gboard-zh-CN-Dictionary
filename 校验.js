@@ -49,8 +49,12 @@ let outputs=new Set
  const file=f.split('/').pop()
  if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
   const proper=local.get('zuijianzhenfenshu')
+  assert.deepStrictEqual(local.get('lvlizi'),new Set(['Al³⁺','Cl⁻']))
+  for(const [k,c] of Object.entries({lvyanglizi:'Al³⁺',lvyinlizi:'Cl⁻',eryanghuatan:'CO₂',shuifenzi:'H₂O',chengyishidefusancifang:'×10⁻³',qujiaoji:'∩',qubingji:'∪',cunzaiqieweiyi:'∃!'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  for(const c of local.get('shidemi'))assert(local.get('kexuejishufa').has('×'+c))
+  assert.deepStrictEqual(local.get('lizishi'),new Set([...local.get('yanglizi'),...local.get('yinlizi')]))
   for(const [k,c] of Object.entries({pingfangmi:'㎡',pingfangmizuhe:'m²',gonglimeixiaoshi:'km/h',qianwashi:'kWh',haokemeisheng:'mg/L',weikemeisheng:'μg/L',haoanshi:'mAh',sheshiduzuhe:'°C',xpingfang:'x²',xdencifang:'xⁿ',shidefusancifang:'10⁻³',shidefushiercifang:'10⁻¹²'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
-  for(const [k,n] of Object.entries({zuhedanwei:75,zimumici:28,shidemi:26}))assert.equal(local.get(k).size,n,k)
+  for(const [k,n] of Object.entries({zuhedanwei:75,zimumici:28,shidemi:36,kexuejishufa:36,huaxueshi:64}))assert.equal(local.get(k).size,n,k)
   assert.equal(proper.size,45)
   const values=new Set([...proper].map(c=>c.normalize('NFKC')))
   assert.equal(values.size,45)
@@ -213,6 +217,7 @@ fs.writeFileSync('预览/检查结果.tsv',['文件\t输出种数\t映射数',..
 
 
 require('./查询')(all,cats,read)
+require('./查询校验')()
 
 
 
