@@ -8,11 +8,11 @@
 
 </div>
 
-当前分支的综合版按统一码 18.0.0 整理，收录 **10,013 种字符及组合、83,878 条词条**。精简版收录 7,273 种输出、61,227 条词条。每种输出都有一个不超过 10 个字母的独占码，实际候选还会受到手机词库影响。压缩包已通过程序校验，尚未做真机导入测试。
+当前分支的综合版按统一码 18.0.0 整理，收录 **10,040 种字符及组合、84,123 条词条**。精简版收录 7,300 种输出、61,472 条词条。每种输出都有一个不超过 10 个字母的独占码，实际候选还会受到手机词库影响。压缩包已通过程序校验，尚未做真机导入测试。
 
-与 2.0 版相比，新增 161 个图标，包括窗口操作、文件、手势和交通标志。部分图标需要字体支持。[逐项查看新增和移除的输入方式](预览/词库差异.tsv)。
+与 2.1 版相比，新增 27 个组合分数。分母从 2 到 12 的 45 个正最简真分数均可输入。离线查询页可直接搜索 `2/7`，键盘上输入 `qifenzhier` 或 `qifzer` 得到 ²⁄₇。组合分数的显示效果取决于字体。[逐项查看变化](预览/词库差异.tsv)。
 
-[下载已发布的 2.0 版](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/tag/v2.0) · [综合版压缩包直链](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/download/v2.0/PersonalDictionary.zip)
+[最新正式版](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/latest) · [正式版综合包](https://github.com/Yujianjuzi/Gboard-zh-CN-Dictionary/releases/latest/download/PersonalDictionary.zip)
 
 综合版、精简版和分类包内容重叠，任选一种方案。点击文件页面的下载按钮保存压缩包。导入前建议备份原个人词典。
 
@@ -69,7 +69,7 @@
 
 ## 统一码更新与构建
 
-构建完成后运行 `node 词库差异.js v2.0`，可对照本地版本标签生成差异表。也可以传入新旧两个压缩包的路径，旧包在前。
+构建完成后运行 `node 词库差异.js v2.1`，可对照本地版本标签生成差异表。也可以传入新旧两个压缩包的路径，旧包在前。
 
 在项目根目录用 PowerShell 7 运行 `./统一码.ps1`，对照[官方正式版](https://www.unicode.org/Public/UCD/latest/ucd/ReadMe.txt)检查区块、字符、表情、配对括号和部首对应关系。默认分支上的自动检查每周一北京时间上午 9 点 23 分运行，发现新版后上传差异清单并提示审阅。不会直接替换发布包。
 

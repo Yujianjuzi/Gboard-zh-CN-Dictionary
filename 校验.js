@@ -48,6 +48,16 @@ let outputs=new Set
  }
  const file=f.split('/').pop()
  if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
+  const proper=local.get('zuijianzhenfenshu')
+  assert.equal(proper.size,45)
+  const values=new Set([...proper].map(c=>c.normalize('NFKC')))
+  assert.equal(values.size,45)
+  for(let b=2;b<=12;b++)for(let a=1;a<b;a++){
+   let reduced=true
+   for(let i=2;i<=a;i++)if(a%i===0&&b%i===0)reduced=false
+   assert.equal(values.has(a+'⁄'+b),reduced)
+  }
+  for(const [k,c] of Object.entries({erfenzhiyi:'½',qifenzhier:'²⁄₇',shierfenzhiwu:'⁵⁄₁₂',shierfenzhishiyi:'¹¹⁄₁₂'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
   for(const [k,c] of Object.entries({zuixiaohua:'🗕',zuidahua:'🗖',guanbichuangkou:'🗙',fangdaziti:'🗚',suoxiaoziti:'🗛',jianshu:'🖦',shangbingxiajiao:'⩆',shangjiaoxiabing:'⩇'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
   assert.deepStrictEqual(local.get('celiangjiaojiantou'),new Set('⦨⦩⦪⦫⦬⦭⦮⦯'))
   for(const line of read('资料/补充图标.txt').filter(Boolean)){

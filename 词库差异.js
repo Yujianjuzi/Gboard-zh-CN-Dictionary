@@ -1,6 +1,6 @@
 // 比较两个实际压缩包，保留表情选择符和连接符。
 const fs=require('fs'),zip=require('./.cache/node_modules/fflate'),git=require('child_process')
-const [base='v2.0',target='导入包/PersonalDictionary.zip']=process.argv.slice(2)
+const [base='v2.1',target='导入包/PersonalDictionary.zip']=process.argv.slice(2)
 function load(source){
  const bytes=fs.existsSync(source)?fs.readFileSync(source):git.execFileSync('git',['show','--end-of-options',source+':导入包/PersonalDictionary.zip'],{maxBuffer:16777216})
  const dict=zip.strFromU8(zip.unzipSync(bytes)['dictionary.txt'])
