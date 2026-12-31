@@ -220,6 +220,7 @@ require('./语言与编号')({groups,Glossary,add,py})
 require('./调值与标点')({groups,Glossary,add,py})
 require('./音标组合')({groups,Glossary,add,py})
 require('./拉丁与部首')({groups,Glossary,add,py})
+require('./修饰与希腊')({groups,Glossary,add,py})
 const out='预览/',save=(f,s)=>fs.writeFileSync(out+f,s)
 fs.mkdirSync(out,{recursive:true})
 let codes=new Set,rows=new Set,src=[],check=[]
@@ -249,7 +250,7 @@ save('名称对照.tsv',['字符\t码位\t中文检索词（含自动生成别�
 save('词条.tsv',src.join('\n'))
 save('表情待核.txt',missing.join('\n'))
 const dict=lines('ids/dictionary.txt').slice(0,2).join('\n')+'\n'+[...rows].join('\n')+'\n'
-for(let [k,n] of Object.entries({kangxi:214,bushou:214,kangxibushou:214,kxbs:214,jg:5,bw:9,ids:19,xq:0,kxnbs:0,xlzm:60,jcxlzm:48,xlkz:12})){
+for(let [k,n] of Object.entries({kangxi:214,bushou:214,kangxibushou:214,kxbs:214,jg:5,bw:9,ids:19,xq:0,kxnbs:0,xlzm:80,jcxlzm:48,xlkz:32})){
  if([...rows].filter(r=>r.split('\t')[0]===k).length!==n)throw Error(k)}
 for(let [g,m] of groups)for(let [c,ks] of m)if(g==='康熙部首'&&ks.size<5)throw Error(c)
 const index=new Map,reverse=new Map

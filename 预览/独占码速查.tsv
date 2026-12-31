@@ -260,14 +260,14 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ʊ	cbchycyy	cibicihouyuanchunyuanyin
 ʌ	xxxzv	xiaoxiexuanzhuanv yinbiaoxuanzhuanv bankaihoubuyuanchunyuanyin
 ʒ	zyhcy	xiaoxieezh yinbiaoezh zhuoyinhoucayin
-ʰ	songqifu	shangbiaoh songqifuhao
+ʰ	sbh	songqifu shangbiaoh songqifuhao
 ʲ	ehuafu	ehuafuhao shangbiaoj
-ʳ	shangbiaor	
-ʷ	chunhuafu	shangbiaow chunhuafuhao
-ʸ	shangbiaoy	
-ˡ	bianycz	shangbiaol bianyinchuzu
-ˢ	shangbiaos	
-ˣ	shangbiaox	
+ʳ	jsbr	shangbiaor
+ʷ	jsbw	chunhuafu shangbiaow chunhuafuhao
+ʸ	shangby	shangbiaoy
+ˡ	jsbl	bianycz shangbiaol bianyinchuzu
+ˢ	jsbs	shangbiaos
+ˣ	sbx	shangbiaox
 Δ	dxdet	daxiedeerta xiladaxiedeerta
 Σ	dxxgm	daxiexigema
 Ω	dxomg	daxieoumiga xiladaxieoumiga
@@ -296,22 +296,22 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 ψ	xxpx	xiaoxiepuxi
 ω	omega	xxomg xiaoxieoumiga xilaxiaoxieoumiga
 ฿	taizhu	
-ᵃ	shangbiaoa	
-ᵇ	shangbiaob	
-ᵈ	shangbiaod	
-ᵉ	shangbiaoe	
-ᵍ	shangbiaog	
-ᵏ	shangbiaok	
-ᵐ	shangbiaom	
-ᵒ	shangbiaoo	
-ᵖ	shangbiaop	
-ᵗ	shangbiaot	
-ᵘ	shangbiaou	
-ᵛ	shangbiaov	
+ᵃ	sba	shangbiaoa
+ᵇ	jsbb	shangbiaob
+ᵈ	jsbd	shangbiaod
+ᵉ	jsbe	shangbiaoe
+ᵍ	sbg	shangbiaog
+ᵏ	jsbk	shangbiaok
+ᵐ	sbm	shangbiaom
+ᵒ	sbo	shangbiaoo
+ᵖ	sbp	shangbiaop
+ᵗ	sbt	shangbiaot
+ᵘ	sbu	shangbiaou
+ᵛ	sbv	shangbiaov
 ᵧ	xbgm	xiabiaogama
-ᶜ	shangbiaoc	
-ᶠ	shangbiaof	
-ᶻ	shangbiaoz	
+ᶜ	sbc	shangbiaoc
+ᶠ	sbf	shangbiaof
+ᶻ	sbz	shangbiaoz
 ——	po	zhe schx spzh ydpzh zwpzh changheng shuangpozhe yiduipozhehao shuangpozhehao zhongwenpozhehao shuangchanghengxian
 ‘	zph	zzwdyh zuopiehao zuozhongwendanyinhao
 ’	yph	yzwdyh youpiehao youzhongwendanyinhao
@@ -320,12 +320,12 @@ $	myfh	meiyuanfuhao banjiaomeiyuan
 †	jiaozhu	
 ‡	sjianh	shuangjiao shuangjianhao
 ……	lue	ldslh ydslh zwslh yiduishengluehao yiduishenglvehao shuangshengluehao shuangshenglvehao liudianshengluehao liudianshenglvehao zhongwenshengluehao zhongwenshenglvehao
-ⁱ	shangbiaoi	
+ⁱ	sbi	shangbiaoi
 ⁿ	biqcz	shangbiaon biqiangchuzu
-ₐ	xiabiaoa	
-ₑ	xiabiaoe	
-ₒ	xiabiaoo	
-ₓ	xiabiaox	
+ₐ	xba	xiabiaoa
+ₑ	jxbe	xiabiaoe
+ₒ	xbo	xiabiaoo
+ₓ	xbx	xiabiaox
 ₔ	xbzyyy	xiabiaozhongyangyuanyin
 ₩	hany	hanyuan
 ₪	xxke	yslxxke xinxiekeer yiseliexinxiekeer
@@ -2394,7 +2394,7 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 ⁺	sbjia	shangbiaojia
 ⁻	sbjian	shangbiaojian shangbiaojianhao
 ⁼	sbdh	shangbiaodenghao
-𐞥	shangbiaoq	
+𐞥	jsbq	shangbiaoq
 ⱽ	sbdxv	shangbiaodaxiev
 ₀	xbling	xiabiaoling
 ₁	xbyi	xiabiaoyi
@@ -2409,22 +2409,22 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 ₊	xbjia	xiabiaojia
 ₋	xbjian	xiabiaojian
 ₌	xbdh	xiabiaodenghao
-ₕ	xiabiaoh	
-ₖ	xiabiaok	
-ₗ	xiabiaol	
-ₘ	xiabiaom	
-ₙ	xiabiaon	
-ₚ	xiabiaop	
-ₛ	xiabiaos	
-ₜ	xiabiaot	
-₝	xiabiaow	
-₞	xiabiaoy	
-₟	xiabiaoz	
-ᵢ	xiabiaoi	
-ᵣ	xiabiaor	
-ᵤ	xiabiaou	
-ᵥ	xiabiaov	
-ⱼ	xiabiaoj	
+ₕ	xbh	xiabiaoh
+ₖ	xbk	xiabiaok
+ₗ	jxbl	xiabiaol
+ₘ	xbm	xiabiaom
+ₙ	xbn	xiabiaon
+ₚ	xbp	xiabiaop
+ₛ	jxbs	xiabiaos
+ₜ	xbt	xiabiaot
+₝	jxbw	xiabiaow
+₞	jxby	xiabiaoy
+₟	xbz	xiabiaoz
+ᵢ	xbi	xiabiaoi
+ᵣ	xbr	xiabiaor
+ᵤ	xbu	xiabiaou
+ᵥ	xbv	xiabiaov
+ⱼ	jxbj	xiabiaoj
 ⓪	dqszil	daiquanshuziling
 ④	quansi	daiquanshuzisi
 ⑤	dqszw	quanwu daiquanshuziwu
@@ -2506,6 +2506,26 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 ϵ	yxapxl	yuexingaipuxilong xilayuexingaipuxilong
 Ϝ	dxdgm	daxiedigama xiladaxiedigama
 ϝ	xxdigama	xiaoxiedigama xilaxiaoxiedigama
+Ά	dxzyaef	daxiezhongyinaerfa
+Έ	dxzyapxl	daxiezhongyinaipuxilong
+Ή	dxzyyt	daxiezhongyinyita
+Ί	daxzyyt	daxiezhongyinyueta
+Ό	dxzyamkr	daxiezhongyinaomikerong
+Ύ	dxzyypxl	daxiezhongyinyupuxilong
+Ώ	dxzyomg	daxiezhongyinoumiga
+ά	xxzyaef	xiaoxiezhongyinaerfa
+έ	xxzyapxl	xiaoxiezhongyinaipuxilong
+ή	xxzyyt	xiaoxiezhongyinyita
+ί	xiaoxzyyt	xiaoxiezhongyinyueta
+ό	xxzyamkr	xiaoxiezhongyinaomikerong
+ύ	xxzyypxl	xiaoxiezhongyinyupuxilong
+ώ	xxzyomg	xiaoxiezhongyinoumiga
+Ϊ	dxfyyt	daxiefenyinyueta
+Ϋ	dxfyypxl	daxiefenyinyupuxilong
+ϊ	xxfyyt	xiaoxiefenyinyueta
+ϋ	xxfyypxl	xiaoxiefenyinyupuxilong
+ΐ	xxfyzyyt	xiaoxiefenyinzhongyinyueta
+ΰ	xxfyzyypxl	xiaoxiefenyinzhongyinyupuxilong
 !	bjgtf	banjiaogantanfu
 "	bjsyh	banjiaoshuangpie banjiaoshuangyinhao
 #	jingh	jinghao
@@ -8492,6 +8512,65 @@ d͜ʐ	xlzjsscy	xialianzhuojuanshesecayin xialianzhuojuanshesaicayin
 ₏	gdsx	gaodishuxian
 𖿲	jtxze	jiantixiaozier
 𖿳	ftxze	fantixiaozier
+ʱ	xsdgxxh	xiushidaigouxiaoxieh
+ʴ	xsxzxxr	xiushixuanzhuanxiaoxier
+ʵ	xsdgxzxxr	xiushidaigouxuanzhuanxiaoxier
+ʶ	xsdzxxdxr	xiushidaozhixiaoxingdaxier
+ʹ	xsdp	xiushidanpie
+ʺ	xssp	xiushishuangpie
+ʻ	xsxzdh	xiushixuanzhuandouhao
+ʼ	xsph	xiushipiehao
+ʽ	xsfxdh	xiushifanxiangdouhao
+ʾ	xsybh	xiushiyoubanhuan
+ʿ	xszbh	xiushizuobanhuan
+ˁ	xsfxhsy	xiushifanxianghouseyin
+˂	xszjtj	xiushizuojiantoujian
+˃	xsyjtj	xiushiyoujiantoujian
+˄	xssjtj	xiushishangjiantoujian
+˅	xsxjtj	xiushixiajiantoujian
+ˆ	xsyyf	xiushiyiyangfu
+ˇ	xsdmf	xiushidaomaofu
+ˉ	xscyx	xiushichangyinxian
+ˊ	xsjyf	xiushijianyinfu
+ˋ	xszyf	xiushizhongyinfu
+ˍ	xsdwcyx	xiushidiweichangyinxian
+ˎ	xsdwzyf	xiushidiweizhongyinfu
+ˏ	xsdwjyf	xiushidiweijianyinfu
+˒	xsjzybh	xiushijuzhongyoubanhuan
+˓	xsjzzbh	xiushijuzhongzuobanhuan
+˔	xssdf	xiushishangdingfu
+˕	xsxdf	xiushixiadingfu
+˖	xsjh	xiushijiahao
+˗	xiusjh	xiushijianhao
+˘	xsdyf	xiushiduanyinfu
+˙	xssd	xiushishangdian
+˚	xssq	xiushishangquan
+˛	xsfwg	xiushifanweigou
+˜	xsxblh	xiushixiaobolanghao
+˝	xssjyf	xiushishuangjianyinfu
+˟	xsjczyf	xiushijiaochazhongyinfu
+˪	xsyqsf	xiushiyinqushengfu
+˫	xiusyqsf	xiushiyangqushengfu
+ˬ	xiuszyf	xiushizhuoyinfu
+˭	xsbsqf	xiushibusongqifu
+ˮ	xssph	xiushishuangpiehao
+˯	xsdwxjtj	xiushidiweixiajiantoujian
+˰	xsdwsjtj	xiushidiweishangjiantoujian
+˱	xsdwzjtj	xiushidiweizuojiantoujian
+˲	xsdwyjtj	xiushidiweiyoujiantoujian
+˳	xsdwyq	xiushidiweiyuanquan
+˴	xszwzyf	xiushizhongweizhongyinfu
+˵	xszwszyf	xiushizhongweishuangzhongyinfu
+˶	xszwsjyf	xiushizhongweishuangjianyinfu
+˷	xsdwblh	xiushidiweibolanghao
+˸	xssymh	xiushishangyimaohao
+˹	xsgdks	xiushigaodiaokaishi
+˺	xsgdjs	xiushigaodiaojieshu
+˻	xsddks	xiushididiaokaishi
+˼	xsddjs	xiushididiaojieshu
+˽	xsjxf	xiushijiaxingfu
+˾	xskkjxf	xiushikaikoujiaxingfu
+˿	xsdwzjt	xiushidiweizuojiantou
 𜰡	flsfky	fenlisifenkuaiyi
 𜰢	flsfke	fenlisifenkuaier
 𜰣	flsfkye	fenlisifenkuaiyier
