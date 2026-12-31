@@ -6,13 +6,26 @@ module.exports=({groups,Glossary,add,py})=>{
  }
  function register(g,c,name,codes){
   const p=py(name).map((v,i)=>name[i]==='调'?'diao':name[i]==='重'?'zhong':v),full=p.join('')
-  const short=[-1,...p.keys()].map(i=>p.map((v,j)=>i===j?v:v[0]).join('')).find(k=>k.length<=10&&!used.has(k))
+  const short=[-1,...p.keys()].map(i=>p.map((v,j)=>i===j?v:v[0]).join('')).concat(p.map(s=>s[0]).join('').replace('fxdd','fdd')).find(k=>k.length<=10&&!used.has(k))
   if(owners.has(c)||used.has(full)||!short)throw Error('名称冲突 '+c+name+' '+full)
   add(g,c,...codes,full,short)
   used.set(full,c)
   used.set(short,c)
   Glossary.set(c,new Set([name]))
  }
+ // 科普特字母独立检索，中文音译用作检索别名。
+ for(const [i,n] of '谢伊 费伊 凯伊 霍里 冈吉亚 希马 德伊'.split(' ').entries()){
+  for(let j=0;j<2;j++)register('科普特字母',String.fromCodePoint(0x3e2+2*i+j),
+   (j?'小写':'大写')+'科普特'+n,['keputezimu','kptzm','kepute'])
+ }
+ const greekCodes=['xila','xilazimu','xlzm','xilakuozhan','xlkz']
+ for(const pair of 'Ͱͱ赫塔 Ͳͳ古桑皮 Ͷͷ潘菲利亚迪伽马 Ϳϳ约特 Ϗϗ卡伊 Ϙϙ古科帕 Ϛϛ斯提格马 Ϟϟ科帕 Ϡϡ桑皮 Ϲϲ月牙西格玛 Ϸϸ绍 Ϻϻ桑 Ͻͻ反向月牙西格玛 Ͼͼ带点月牙西格玛 Ͽͽ反向带点月牙西格玛'.split(' ')){
+  for(let i=0;i<2;i++)register('希腊字母',pair[i],(i?'小写':'大写')+pair.slice(2),greekCodes)
+ }
+ for(const token of 'ϓ尖音带钩宇普西隆 ϔ双点带钩宇普西隆 ϼ带划柔'.split(' '))
+  register('希腊字母',token[0],token.slice(1),greekCodes)
+ for(const token of 'ʹ数字记号 ͵低位数字记号 ͺ下标约塔 ;问号 ΄重音符 ΅分音重音符 ·上点 ϶反向月牙艾普西隆'.split(' '))
+  register('希腊符号',token[0],'希腊'+token.slice(1),['xilafuhao','xlfh'])
  const labels=`ʱ带钩小写h ʴ旋转小写r ʵ带钩旋转小写r ʶ倒置小型大写r ʹ单撇 ʺ双撇 ʻ旋转逗号 ʼ撇号 ʽ反向逗号 ʾ右半环 ʿ左半环
  ˁ反向喉塞音 ˂左箭头尖 ˃右箭头尖 ˄上箭头尖 ˅下箭头尖 ˆ抑扬符 ˇ倒帽符 ˉ长音线 ˊ尖音符 ˋ重音符 ˍ低位长音线 ˎ低位重音符 ˏ低位尖音符
  ˒居中右半环 ˓居中左半环 ˔上钉符 ˕下钉符 ˖加号 ˗减号 ˘短音符 ˙上点 ˚上圈 ˛反尾钩 ˜小波浪号 ˝双尖音符 ˟交叉重音符

@@ -62,6 +62,12 @@ let outputs=new Set
   }
   const shortUnique=new Set([...local].filter(([k,v])=>k.length<=8&&v.size===1).map(([,v])=>[...v][0]))
   for(const c of local.get('kangxi'))assert(shortUnique.has(c),c)
+  for(const [start,n,keys] of [[0x1d00,128,['yykz','yuyinkuozhan']],[0x1d80,64,['yykzbc','yuyinkuozhanbuchong']]]){
+   const expected=new Set(Array.from({length:n},(_,i)=>String.fromCodePoint(start+i)))
+   for(const k of keys)assert.deepStrictEqual(local.get(k),expected,k)
+  }
+  assert.deepStrictEqual(local.get('xlfh'),new Set('ʹ͵ͺ;΄΅·϶'))
+  for(const k of ['keputezimu','kptzm','kepute'])assert.deepStrictEqual(local.get(k),new Set('ϢϣϤϥϦϧϨϩϪϫϬϭϮϯ'))
   const modifiers=new Set(Array.from({length:80},(_,i)=>String.fromCodePoint(0x2b0+i)))
   for(const k of ['zhanweixiushizimu','zwxszm'])assert.deepStrictEqual(local.get(k),modifiers)
   for(const k of ['xszm','xiushizimu'])for(const c of modifiers)assert(local.get(k).has(c))
@@ -159,7 +165,7 @@ for(const [c,k] of Object.entries({'↷':'chongzuo','⏒':'yunlvshangchangxiadua
  const missing=[...unique].filter(([,ks])=>!ks.length).map(([c])=>c)
  const long=[...unique].filter(([,ks])=>!ks.some(k=>k.length<=10)).map(([c])=>c)
  assert(!long.length,'缺少十字母以内独占码 '+long.join(''))
- const base='αβγδεζηθικλμνξοπρστυφχψω',letters=base+base.toUpperCase(),variants='ΆΈΉΊΌΎΏάέήίόύώΪΫϊϋΐΰ',extra='ςϐϑϒϕϖϰϱϴϵϜϝ'+variants
+ const base='αβγδεζηθικλμνξοπρστυφχψω',letters=base+base.toUpperCase(),variants='ΆΈΉΊΌΎΏάέήίόύώΪΫϊϋΐΰ',extra='ςϐϑϒϕϖϰϱϴϵϜϝͰͱͲͳͶͷͿϳϏϗϘϙϚϛϞϟϠϡϹϲϷϸϺϻϽͻϾͼϿͽϓϔϼ'+variants
  for(const [k,cs] of Object.entries({
   xlyybt:variants,xilayuanyinbianti:variants,
   xlzm:letters+extra,xilazimu:letters+extra,jcxlzm:letters,xlkz:extra,

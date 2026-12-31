@@ -6,7 +6,7 @@
 0250	02AF	IPA Extensions	96	96	已覆盖全部已分配码位
 02B0	02FF	Spacing Modifier Letters	80	80	已覆盖全部已分配码位
 0300	036F	Combining Diacritical Marks	112	8	部分收录
-0370	03FF	Greek and Coptic	135	80	部分收录
+0370	03FF	Greek and Coptic	135	135	已覆盖全部已分配码位
 0400	04FF	Cyrillic	256	0	暂缓，其他文字系统
 0500	052F	Cyrillic Supplement	48	0	暂缓，其他文字系统
 0530	058F	Armenian	94	0	暂缓，其他文字系统
@@ -66,8 +66,8 @@
 1C90	1CBF	Georgian Extended	46	0	暂缓，其他文字系统
 1CC0	1CCF	Sundanese Supplement	8	0	暂缓，其他文字系统
 1CD0	1CFF	Vedic Extensions	43	0	暂缓，其他文字系统
-1D00	1D7F	Phonetic Extensions	128	17	部分收录
-1D80	1DBF	Phonetic Extensions Supplement	64	3	部分收录
+1D00	1D7F	Phonetic Extensions	128	128	已覆盖全部已分配码位
+1D80	1DBF	Phonetic Extensions Supplement	64	64	已覆盖全部已分配码位
 1DC0	1DFF	Combining Diacritical Marks Supplement	64	0	不单独输入
 1E00	1EFF	Latin Extended Additional	256	256	已覆盖全部已分配码位
 1F00	1FFF	Greek Extended	233	0	暂缓，专用或历史字符
