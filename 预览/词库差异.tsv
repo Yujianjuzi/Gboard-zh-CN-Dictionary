@@ -143,6 +143,12 @@
 新增	bdesancifang	b³	U+0062 U+00B3	0	1
 新增	bdfym	b⁻¹	U+0062 U+207B U+00B9	0	1
 新增	bdncm	bⁿ	U+0062 U+207F	0	1
+新增	beimingtidaozhim	ꟽ	U+A7FD	0	1
+新增	beimingtifanxiangf	ꟻ	U+A7FB	0	1
+新增	beimingtifanxiangp	ꟼ	U+A7FC	0	1
+新增	beimingtigum	ꟿ	U+A7FF	0	1
+新增	beimingtihengzhii	ꟷ	U+A7F7	0	1
+新增	beimingtiichangti	ꟾ	U+A7FE	0	1
 新增	bhbycbcyy	ɯˑ	U+026F U+02D1	0	1
 新增	bhbycbhcyy	ɯ̃ː	U+026F U+0303 U+02D0	0	1
 新增	bhbycbhyy	ɯ̃	U+026F U+0303	0	1
@@ -268,6 +274,12 @@
 新增	bkyyccyy	ɞː	U+025E U+02D0	0	1
 新增	blif	b³	U+0062 U+00B3	0	1
 新增	blifang	b³	U+0062 U+00B3	0	1
+新增	bmtdzm	ꟽ	U+A7FD	0	1
+新增	bmtfxf	ꟻ	U+A7FB	0	1
+新增	bmtfxp	ꟼ	U+A7FC	0	1
+新增	bmtgm	ꟿ	U+A7FF	0	1
+新增	bmthzi	ꟷ	U+A7F7	0	1
+新增	bmtict	ꟾ	U+A7FE	0	1
 新增	bpingfang	b²	U+0062 U+00B2	0	1
 新增	bqbycbcyy	iˑ	U+0069 U+02D1	0	1
 新增	bqbycbhcyy	ĩː	U+0129 U+02D0	0	1
@@ -632,6 +644,16 @@
 新增	czmg	∃	U+2203	0	1
 新增	czqwy	∃!	U+2203 U+0021	0	1
 新增	czyfh	ˌ	U+02CC	0	1
+新增	daidianchaodidiaofu	꜌	U+A70C	0	1
+新增	daidianchaogaodiaofu	꜈	U+A708	0	1
+新增	daidiandidiaofu	꜋	U+A70B	0	1
+新增	daidiangaodiaofu	꜉	U+A709	0	1
+新增	daidianzhongdiaofu	꜊	U+A70A	0	1
+新增	daidianzuoganchaodidiaofu	꜑	U+A711	0	1
+新增	daidianzuoganchaogaodiaofu	꜍	U+A70D	0	1
+新增	daidianzuogandidiaofu	꜐	U+A710	0	1
+新增	daidianzuogangaodiaofu	꜎	U+A70E	0	1
+新增	daidianzuoganzhongdiaofu	꜏	U+A70F	0	1
 新增	daiegouaishen	ᶋ	U+1D8B	0	1
 新增	daiegoub	ᶀ	U+1D80	0	1
 新增	daiegoud	ᶁ	U+1D81	0	1
@@ -785,27 +807,81 @@
 新增	danzifufenshu	½	U+00BD	0	18
 新增	danzifufenshu	¾	U+00BE	0	18
 新增	daotig	ᵹ	U+1D79	0	1
+新增	daozhihouseyindaijuanqu	𝼎	U+1DF0E	0	1
+新增	daxbt	Ꞵ	U+A7B4	0	1
 新增	daxdgm	Ɱ	U+2C6E	0	1
+新增	daxdha	𝽀	U+1DF40	0	1
+新增	daxh	Ꜧ	U+A726	0	1
+新增	daxieaa	Ꜳ	U+A732	0	1
+新增	daxieadaidingheng	𝾀	U+1DF80	0	1
+新增	daxieaijixueaiyin	Ꜥ	U+A724	0	1
+新增	daxieaijixuealiefu	Ꜣ	U+A722	0	1
+新增	daxieao	Ꜵ	U+A734	0	1
+新增	daxieau	Ꜷ	U+A736	0	1
+新增	daxieav	Ꜹ	U+A738	0	1
+新增	daxieavdaishuipinghengxian	Ꜻ	U+A73A	0	1
+新增	daxieay	Ꜽ	U+A73C	0	1
 新增	daxiebangeh	Ⱶ	U+2C75	0	1
+新增	daxiebdaihuashi	Ꞗ	U+A796	0	1
+新增	daxiebikoudaotig	Ꟑ	U+A7D0	0	1
+新增	daxiebikououmiga	꟝	U+A7DD	0	1
+新增	daxiebikououmigadaichangshugan	𝽴	U+1DF74	0	1
+新增	daxiecdaiegou	Ꞔ	U+A7C4	0	1
+新增	daxiecdaihengxian	Ꞓ	U+A792	0	1
+新增	daxiecon	Ꝯ	U+A76E	0	1
 新增	daxiedaidianyueyaxigema	Ͼ	U+03FE	0	1
 新增	daxiedaigoum	Ɱ	U+2C6E	0	1
 新增	daxiedaigouw	Ⱳ	U+2C72	0	1
+新增	daxiedaihenga	𝽀	U+1DF40	0	1
+新增	daxiedaihengk	𝽈	U+1DF48	0	1
+新增	daxiedaihengm	𝽊	U+1DF4A	0	1
+新增	daxiedaihengn	𝽍	U+1DF4D	0	1
+新增	daxiedaihengv	𝽑	U+1DF51	0	1
 新增	daxiedaihuap	Ᵽ	U+2C63	0	1
 新增	daxiedaiweir	Ɽ	U+2C64	0	1
 新增	daxiedaixiashenbuh	Ⱨ	U+2C67	0	1
 新增	daxiedaixiashenbuk	Ⱪ	U+2C69	0	1
 新增	daxiedaixiashenbuz	Ⱬ	U+2C6B	0	1
 新增	daxiedaizhongbolangxianl	Ɫ	U+2C62	0	1
+新增	daxiedaotid	Ꝺ	U+A779	0	1
+新增	daxiedaotif	Ꝼ	U+A77B	0	1
+新增	daxiedaotig	Ᵹ	U+A77D	0	1
+新增	daxiedaotir	Ꞃ	U+A782	0	1
+新增	daxiedaotis	Ꞅ	U+A784	0	1
+新增	daxiedaotit	Ꞇ	U+A786	0	1
+新增	daxieddaiduanhuafugai	Ꟈ	U+A7C7	0	1
+新增	daxieduankail	Ꝇ	U+A746	0	1
+新增	daxieedaiwandingheng	𝾁	U+1DF81	0	1
+新增	daxieet	Ꝫ	U+A76A	0	1
+新增	daxiefanxiangbanh	Ꟶ	U+A7F5	0	1
+新增	daxiefanxiangcdaidian	Ꜿ	U+A73E	0	1
 新增	daxiefanxiangdaidianyueyaxigema	Ͽ	U+03FF	0	1
+新增	daxiefanxiangkaikoue	Ɜ	U+A7AB	0	1
+新增	daxiefanxiangsikelupuer	𝽬	U+1DF6C	0	1
+新增	daxiefanxiangu	𝽾	U+1DF7E	0	1
 新增	daxiefanxiangyueyaxigema	Ͻ	U+03FD	0	1
+新增	daxiefdaihua	Ꞙ	U+A798	0	1
 新增	daxiefenyinyueta	Ϊ	U+03AA	0	1
 新增	daxiefenyinyupuxilong	Ϋ	U+03AB	0	1
+新增	daxiegdaiqingxiehua	Ꞡ	U+A7A0	0	1
+新增	daxiegubolano	Ꟁ	U+A7C0	0	1
 新增	daxiegukepa	Ϙ	U+03D8	0	1
 新增	daxiegusangpi	Ͳ	U+0372	0	1
+新增	daxiehdaigou	Ɦ	U+A7AA	0	1
+新增	daxieheng	Ꜧ	U+A726	0	1
 新增	daxieheta	Ͱ	U+0370	0	1
+新增	daxiehoua	Ꞻ	U+A7BA	0	1
+新增	daxiehoui	Ꞽ	U+A7BC	0	1
+新增	daxiehouu	Ꞿ	U+A7BE	0	1
 新增	daxiehuaweis	Ȿ	U+2C7E	0	1
 新增	daxiehuaweiz	Ɀ	U+2C7F	0	1
+新增	daxieis	Ꝭ	U+A76C	0	1
+新增	daxiejdaijiaochawei	Ʝ	U+A7B2	0	1
 新增	daxiekayi	Ϗ	U+03CF	0	1
+新增	daxiekdaiduijiaohua	Ꝃ	U+A742	0	1
+新增	daxiekdaihua	Ꝁ	U+A740	0	1
+新增	daxiekdaihuaheduijiaohua	Ꝅ	U+A744	0	1
+新增	daxiekdaiqingxiehua	Ꞣ	U+A7A2	0	1
 新增	daxiekepa	Ϟ	U+03DE	0	1
 新增	daxiekeputedeyi	Ϯ	U+03EE	0	1
 新增	daxiekeputefeiyi	Ϥ	U+03E4	0	1
@@ -814,17 +890,78 @@
 新增	daxiekeputekaiyi	Ϧ	U+03E6	0	1
 新增	daxiekeputexieyi	Ϣ	U+03E2	0	1
 新增	daxiekeputexima	Ϭ	U+03EC	0	1
+新增	daxiekuatelilve	Ꜭ	U+A72C	0	1
+新增	daxiekuatelilvedaidouhao	Ꜯ	U+A72E	0	1
 新增	daxieladingaerfa	Ɑ	U+2C6D	0	1
+新增	daxielamudadaihua	Ƛ	U+A7DC	0	1
+新增	daxieldaigaohua	Ꝉ	U+A748	0	1
+新增	daxieldaiyaodai	Ɬ	U+A7AD	0	1
+新增	daxiendaiqingxiehua	Ꞥ	U+A7A4	0	1
+新增	daxiendaixiashenbu	Ꞑ	U+A790	0	1
+新增	daxieodaichanghuafugai	Ꝋ	U+A74A	0	1
+新增	daxieodaihuan	Ꝍ	U+A74C	0	1
+新增	daxieodaijuanqu	𝽲	U+1DF72	0	1
+新增	daxieoo	Ꝏ	U+A74E	0	1
 新增	daxiepanfeiliyadigama	Ͷ	U+0376	0	1
+新增	daxiepdaihuachuanguoxiashenbu	Ꝑ	U+A750	0	1
+新增	daxiepdaihuashi	Ꝓ	U+A752	0	1
+新增	daxiepdaisongshuwei	Ꝕ	U+A754	0	1
+新增	daxieqdaiduijiaohua	Ꝙ	U+A758	0	1
+新增	daxieqdaihuachuanguoxiashenbu	Ꝗ	U+A756	0	1
+新增	daxiequxianxings	Ꟙ	U+A7D8	0	1
+新增	daxierdaichangtui	꟢	U+A7E2	0	1
+新增	daxierdaiqingxiehua	Ꞧ	U+A7A6	0	1
+新增	daxierumyuanti	Ꝝ	U+A75C	0	1
+新增	daxieryuanti	Ꝛ	U+A75A	0	1
+新增	daxiesaerdiyue	Ꞌ	U+A78B	0	1
 新增	daxiesang	Ϻ	U+03FA	0	1
 新增	daxiesangpi	Ϡ	U+03E0	0	1
+新增	daxiesdaiduanhuafugai	Ꟊ	U+A7C9	0	1
+新增	daxiesdaiduijiaohua	Ꟍ	U+A7CC	0	1
+新增	daxiesdaigou	Ʂ	U+A7C5	0	1
+新增	daxiesdaiqingxiehua	Ꞩ	U+A7A8	0	1
 新增	daxieshao	Ϸ	U+03F7	0	1
+新增	daxieshouxietig	Ɡ	U+A7AC	0	1
+新增	daxieshouxietir	꭬	U+AB6C	0	1
+新增	daxieshouxietirdaiquan	꭭	U+AB6D	0	1
 新增	daxieshuanghengl	Ⱡ	U+2C60	0	1
+新增	daxieshuangsuoen	꟒	U+A7D2	0	1
+新增	daxieshuangwen	꟔	U+A7D4	0	1
 新增	daxiesitigema	Ϛ	U+03DA	0	1
+新增	daxiesuoendaihua	Ꝥ	U+A764	0	1
+新增	daxiesuoendaihuachuanguoxiashenbu	Ꝧ	U+A766	0	1
+新增	daxieteleixilve	Ꜫ	U+A72A	0	1
+新增	daxietz	Ꜩ	U+A728	0	1
+新增	daxieudaidibuquekou	𝽼	U+1DF7C	0	1
+新增	daxieudaigouwei	𝽺	U+1DF7A	0	1
+新增	daxieudaihua	Ꞹ	U+A7B8	0	1
+新增	daxievdaiduijiaohua	Ꝟ	U+A75E	0	1
+新增	daxievy	Ꝡ	U+A760	0	1
+新增	daxiewende	Ꝩ	U+A768	0	1
+新增	daxiewolapukeae	Ꞛ	U+A79A	0	1
+新增	daxiewolapukeoe	Ꞝ	U+A79C	0	1
+新增	daxiewolapukeue	Ꞟ	U+A79E	0	1
+新增	daxiexiaoxingdaxiei	Ɪ	U+A7AE	0	1
+新增	daxiexigetez	Ꝣ	U+A762	0	1
 新增	daxiexuanzhuana	Ɐ	U+2C6F	0	1
 新增	daxiexuanzhuanaerfa	Ɒ	U+2C70	0	1
+新增	daxiexuanzhuanbikououmiga	𝽶	U+1DF76	0	1
+新增	daxiexuanzhuandaotig	Ꝿ	U+A77E	0	1
+新增	daxiexuanzhuanh	Ɥ	U+A78D	0	1
+新增	daxiexuanzhuank	Ʞ	U+A7B0	0	1
+新增	daxiexuanzhuanl	Ꞁ	U+A780	0	1
+新增	daxiexuanzhuant	Ʇ	U+A7B1	0	1
+新增	daxieyangjiao	Ɤ	U+A7CB	0	1
+新增	daxieyanzhuocayin	꟎	U+A7CE	0	1
+新增	daxieyinbiaotiadaihuawei	𝽨	U+1DF68	0	1
+新增	daxieyinbiaotishuangyuanyinai	𝽮	U+1DF6E	0	1
+新增	daxieyinbiaotith	𝽸	U+1DF78	0	1
+新增	daxieyinbiaotiyuandinga	𝽪	U+1DF6A	0	1
+新增	daxieyingshiw	Ꟃ	U+A7C2	0	1
 新增	daxieyuete	Ϳ	U+037F	0	1
 新增	daxieyueyaxigema	Ϲ	U+03F9	0	1
+新增	daxiezdaiegou	Ᶎ	U+A7C6	0	1
+新增	daxiezhongbusugelans	Ꟗ	U+A7D6	0	1
 新增	daxiezhongyinaerfa	Ά	U+0386	0	1
 新增	daxiezhongyinaipuxilong	Έ	U+0388	0	1
 新增	daxiezhongyinaomikerong	Ό	U+038C	0	1
@@ -833,9 +970,25 @@
 新增	daxiezhongyinyueta	Ί	U+038A	0	1
 新增	daxiezhongyinyupuxilong	Ύ	U+038E	0	1
 新增	daxkp	Ϟ	U+03DE	0	1
+新增	daxlmd	Ꟛ	U+A7DA	0	1
+新增	daxomg	Ꞷ	U+A7B6	0	1
+新增	daxryt	Ꝛ	U+A75A	0	1
 新增	daxs	Ϻ	U+03FA	0	1
+新增	daxsdg	Ʂ	U+A7C5	0	1
+新增	daxx	Ꭓ	U+A7B3	0	1
 新增	daxyt	Ϳ	U+037F	0	1
 新增	daxzyyt	Ί	U+038A	0	1
+新增	dbkomgdcsg	𝽴	U+1DF74	0	1
+新增	ddcddf	꜌	U+A70C	0	1
+新增	ddcgdf	꜈	U+A708	0	1
+新增	ddddf	꜋	U+A70B	0	1
+新增	ddgdf	꜉	U+A709	0	1
+新增	ddzdf	꜊	U+A70A	0	1
+新增	ddzgcddf	꜑	U+A711	0	1
+新增	ddzgcgdf	꜍	U+A70D	0	1
+新增	ddzgddf	꜐	U+A710	0	1
+新增	ddzggdf	꜎	U+A70E	0	1
+新增	ddzgzdf	꜏	U+A70F	0	1
 新增	degas	ᶋ	U+1D8B	0	1
 新增	degb	ᶀ	U+1D80	0	1
 新增	degd	ᶁ	U+1D81	0	1
@@ -878,6 +1031,11 @@
 新增	dhyi	1、	U+0031 U+3001	0	1
 新增	dhypxl	ᵿ	U+1D7F	0	1
 新增	dhyt	ᵼ	U+1D7C	0	1
+新增	dianhengxian	ꜙ	U+A719	0	1
+新增	dianhx	ꜙ	U+A719	0	1
+新增	dianshuxian	ꜗ	U+A717	0	1
+新增	diansx	ꜗ	U+A717	0	1
+新增	dianxiexian	ꜘ	U+A718	0	1
 新增	dianxuezuhe	mAh	U+006D U+0041 U+0068	0	14
 新增	dianxuezuhe	Ah	U+0041 U+0068	0	14
 新增	dianxuezuhe	mA	U+006D U+0041	0	14
@@ -892,6 +1050,7 @@
 新增	dianxuezuhe	μF	U+03BC U+0046	0	14
 新增	dianxuezuhe	nF	U+006E U+0046	0	14
 新增	dianxuezuhe	pF	U+0070 U+0046	0	14
+新增	dianxx	ꜘ	U+A718	0	1
 新增	diaoze	˨	U+02E8	0	1
 新增	diaozhier	˨	U+02E8	0	1
 新增	diaozhierer	˨˨	U+02E8 U+02E8	0	1
@@ -933,6 +1092,7 @@
 新增	diaozy	˩	U+02E9	0	1
 新增	digaodanyinhao	‚‘	U+201A U+2018	0	1
 新增	digaoshuangyinhao	„“	U+201E U+201C	0	1
+新增	diweidaotanhao	ꜟ	U+A71F	0	1
 新增	diweishuangpieyinhao	〝〟	U+301D U+301F	0	1
 新增	djsga	ᶏ	U+1D8F	0	1
 新增	djsgaef	ᶐ	U+1D90	0	1
@@ -947,6 +1107,7 @@
 新增	djsgzyyy	ᶕ	U+1D95	0	1
 新增	dmtqf	¬	U+00AC	0	1
 新增	doushih	⾾	U+2FBE	0	1
+新增	dsedhcgxsb	Ꝧ	U+A766	0	1
 新增	dtg	ᵹ	U+1D79	0	1
 新增	duimingtiqufan	¬	U+00AC	0	1
 新增	duiyurenyi	∀	U+2200	0	1
@@ -990,25 +1151,73 @@
 新增	dunhaobianhaosi	4、	U+0034 U+3001	0	1
 新增	dunhaobianhaowu	5、	U+0035 U+3001	0	1
 新增	dunhaobianhaoyi	1、	U+0031 U+3001	0	1
+新增	dwdth	ꜟ	U+A71F	0	1
 新增	dwspyh	〝〟	U+301D U+301F	0	1
+新增	dxaa	Ꜳ	U+A732	0	1
+新增	dxaddh	𝾀	U+1DF80	0	1
+新增	dxajxalf	Ꜣ	U+A722	0	1
+新增	dxajxay	Ꜥ	U+A724	0	1
+新增	dxao	Ꜵ	U+A734	0	1
+新增	dxau	Ꜷ	U+A736	0	1
+新增	dxav	Ꜹ	U+A738	0	1
+新增	dxavdsphx	Ꜻ	U+A73A	0	1
+新增	dxay	Ꜽ	U+A73C	0	1
+新增	dxbdhs	Ꞗ	U+A796	0	1
 新增	dxbgh	Ⱶ	U+2C75	0	1
+新增	dxbkdtg	Ꟑ	U+A7D0	0	1
+新增	dxbkomg	꟝	U+A7DD	0	1
+新增	dxcdeg	Ꞔ	U+A7C4	0	1
+新增	dxcdhx	Ꞓ	U+A792	0	1
+新增	dxcon	Ꝯ	U+A76E	0	1
+新增	dxdddhfg	Ꟈ	U+A7C7	0	1
 新增	dxddyyxgm	Ͼ	U+03FE	0	1
 新增	dxdgw	Ⱳ	U+2C72	0	1
+新增	dxdhk	𝽈	U+1DF48	0	1
+新增	dxdhm	𝽊	U+1DF4A	0	1
+新增	dxdhn	𝽍	U+1DF4D	0	1
 新增	dxdhp	Ᵽ	U+2C63	0	1
+新增	dxdhv	𝽑	U+1DF51	0	1
+新增	dxdkl	Ꝇ	U+A746	0	1
+新增	dxdtd	Ꝺ	U+A779	0	1
+新增	dxdtf	Ꝼ	U+A77B	0	1
+新增	dxdtg	Ᵹ	U+A77D	0	1
+新增	dxdtr	Ꞃ	U+A782	0	1
+新增	dxdts	Ꞅ	U+A784	0	1
+新增	dxdtt	Ꞇ	U+A786	0	1
 新增	dxdwr	Ɽ	U+2C64	0	1
 新增	dxdxsbh	Ⱨ	U+2C67	0	1
 新增	dxdxsbk	Ⱪ	U+2C69	0	1
 新增	dxdxsbz	Ⱬ	U+2C6B	0	1
 新增	dxdzblxl	Ɫ	U+2C62	0	1
+新增	dxedwdh	𝾁	U+1DF81	0	1
+新增	dxet	Ꝫ	U+A76A	0	1
 新增	dxfddyyxgm	Ͽ	U+03FF	0	1
+新增	dxfdh	Ꞙ	U+A798	0	1
+新增	dxfxbh	Ꟶ	U+A7F5	0	1
+新增	dxfxcdd	Ꜿ	U+A73E	0	1
+新增	dxfxkke	Ɜ	U+A7AB	0	1
+新增	dxfxsklpe	𝽬	U+1DF6C	0	1
+新增	dxfxu	𝽾	U+1DF7E	0	1
 新增	dxfxyyxgm	Ͻ	U+03FD	0	1
 新增	dxfyypxl	Ϋ	U+03AB	0	1
 新增	dxfyyt	Ϊ	U+03AA	0	1
+新增	dxgblo	Ꟁ	U+A7C0	0	1
+新增	dxgdqxh	Ꞡ	U+A7A0	0	1
 新增	dxgkp	Ϙ	U+03D8	0	1
 新增	dxgsp	Ͳ	U+0372	0	1
+新增	dxha	Ꞻ	U+A7BA	0	1
+新增	dxhdg	Ɦ	U+A7AA	0	1
+新增	dxhi	Ꞽ	U+A7BC	0	1
 新增	dxht	Ͱ	U+0370	0	1
+新增	dxhu	Ꞿ	U+A7BE	0	1
 新增	dxhws	Ȿ	U+2C7E	0	1
 新增	dxhwz	Ɀ	U+2C7F	0	1
+新增	dxis	Ꝭ	U+A76C	0	1
+新增	dxjdjcw	Ʝ	U+A7B2	0	1
+新增	dxkddjh	Ꝃ	U+A742	0	1
+新增	dxkdh	Ꝁ	U+A740	0	1
+新增	dxkdhhdjh	Ꝅ	U+A744	0	1
+新增	dxkdqxh	Ꞣ	U+A7A2	0	1
 新增	dxkptdy	Ϯ	U+03EE	0	1
 新增	dxkptfy	Ϥ	U+03E4	0	1
 新增	dxkptgjy	Ϫ	U+03EA	0	1
@@ -1016,16 +1225,74 @@
 新增	dxkptky	Ϧ	U+03E6	0	1
 新增	dxkptxm	Ϭ	U+03EC	0	1
 新增	dxkptxy	Ϣ	U+03E2	0	1
+新增	dxktll	Ꜭ	U+A72C	0	1
+新增	dxktllddh	Ꜯ	U+A72E	0	1
 新增	dxky	Ϗ	U+03CF	0	1
 新增	dxldaef	Ɑ	U+2C6D	0	1
+新增	dxldgh	Ꝉ	U+A748	0	1
+新增	dxldyd	Ɬ	U+A7AD	0	1
+新增	dxlmddh	Ƛ	U+A7DC	0	1
+新增	dxndqxh	Ꞥ	U+A7A4	0	1
+新增	dxndxsb	Ꞑ	U+A790	0	1
+新增	dxodchfg	Ꝋ	U+A74A	0	1
+新增	dxodh	Ꝍ	U+A74C	0	1
+新增	dxodjq	𝽲	U+1DF72	0	1
+新增	dxoo	Ꝏ	U+A74E	0	1
+新增	dxpdhcgxsb	Ꝑ	U+A750	0	1
+新增	dxpdhs	Ꝓ	U+A752	0	1
+新增	dxpdssw	Ꝕ	U+A754	0	1
 新增	dxpflydgm	Ͷ	U+0376	0	1
+新增	dxqddjh	Ꝙ	U+A758	0	1
+新增	dxqdhcgxsb	Ꝗ	U+A756	0	1
+新增	dxqxxs	Ꟙ	U+A7D8	0	1
+新增	dxrdct	꟢	U+A7E2	0	1
+新增	dxrdqxh	Ꞧ	U+A7A6	0	1
+新增	dxrumyt	Ꝝ	U+A75C	0	1
 新增	dxs	Ϸ	U+03F7	0	1
+新增	dxsddhfg	Ꟊ	U+A7C9	0	1
+新增	dxsddjh	Ꟍ	U+A7CC	0	1
+新增	dxsdqxh	Ꞩ	U+A7A8	0	1
+新增	dxsedh	Ꝥ	U+A764	0	1
+新增	dxsedy	Ꞌ	U+A78B	0	1
 新增	dxshl	Ⱡ	U+2C60	0	1
 新增	dxsp	Ϡ	U+03E0	0	1
+新增	dxsse	꟒	U+A7D2	0	1
 新增	dxstgm	Ϛ	U+03DA	0	1
+新增	dxsw	꟔	U+A7D4	0	1
+新增	dxsxtg	Ɡ	U+A7AC	0	1
+新增	dxsxtr	꭬	U+AB6C	0	1
+新增	dxsxtrdq	꭭	U+AB6D	0	1
+新增	dxtlxl	Ꜫ	U+A72A	0	1
+新增	dxtz	Ꜩ	U+A728	0	1
+新增	dxuddbqk	𝽼	U+1DF7C	0	1
+新增	dxudgw	𝽺	U+1DF7A	0	1
+新增	dxudh	Ꞹ	U+A7B8	0	1
+新增	dxvddjh	Ꝟ	U+A75E	0	1
+新增	dxvy	Ꝡ	U+A760	0	1
+新增	dxwd	Ꝩ	U+A768	0	1
+新增	dxwlpkae	Ꞛ	U+A79A	0	1
+新增	dxwlpkoe	Ꞝ	U+A79C	0	1
+新增	dxwlpkue	Ꞟ	U+A79E	0	1
+新增	dxxgtz	Ꝣ	U+A762	0	1
+新增	dxxxdxi	Ɪ	U+A7AE	0	1
 新增	dxxza	Ɐ	U+2C6F	0	1
 新增	dxxzaef	Ɒ	U+2C70	0	1
+新增	dxxzbkomg	𝽶	U+1DF76	0	1
+新增	dxxzdtg	Ꝿ	U+A77E	0	1
+新增	dxxzh	Ɥ	U+A78D	0	1
+新增	dxxzk	Ʞ	U+A7B0	0	1
+新增	dxxzl	Ꞁ	U+A780	0	1
+新增	dxxzt	Ʇ	U+A7B1	0	1
+新增	dxybtadhw	𝽨	U+1DF68	0	1
+新增	dxybtsyyai	𝽮	U+1DF6E	0	1
+新增	dxybtth	𝽸	U+1DF78	0	1
+新增	dxybtyda	𝽪	U+1DF6A	0	1
+新增	dxyj	Ɤ	U+A7CB	0	1
+新增	dxysw	Ꟃ	U+A7C2	0	1
 新增	dxyyxgm	Ϲ	U+03F9	0	1
+新增	dxyzcy	꟎	U+A7CE	0	1
+新增	dxzbsgls	Ꟗ	U+A7D6	0	1
+新增	dxzdeg	Ᶎ	U+A7C6	0	1
 新增	dxzyaef	Ά	U+0386	0	1
 新增	dxzyamkr	Ό	U+038C	0	1
 新增	dxzyapxl	Έ	U+0388	0	1
@@ -1051,6 +1318,7 @@
 新增	dzerwu	˨˥	U+02E8 U+02E5	0	1
 新增	dzeryi	˨˩	U+02E8 U+02E9	0	1
 新增	dzhis	˧	U+02E7	0	1
+新增	dzhsydjq	𝼎	U+1DF0E	0	1
 新增	dzsaner	˧˨	U+02E7 U+02E8	0	1
 新增	dzsansan	˧˧	U+02E7 U+02E7	0	1
 新增	dzsansi	˧˦	U+02E7 U+02E6	0	1
@@ -1583,10 +1851,23 @@
 新增	guojiyinbiao	d͜z	U+0064 U+035C U+007A	100	280
 新增	guojiyinbiao	d͜ʑ	U+0064 U+035C U+0291	100	280
 新增	guojiyinbiao	d͜ʐ	U+0064 U+035C U+0290	100	280
+新增	gxsxiujsg	𝿥	U+1DFE5	0	1
+新增	gxxxiaodeg	𝼸	U+1DF38	0	1
+新增	gxxxiaojsg	𝼜	U+1DF1C	0	1
 新增	haiq	He	U+0048 U+0065	0	1
 新增	haiqi	He	U+0048 U+0065	0	1
 新增	haiqihuaxueshi	He	U+0048 U+0065	0	1
 新增	hans	mAh	U+006D U+0041 U+0068	0	1
+新增	hanxd	ꞏ	U+A78F	0	1
+新增	hanxuedian	ꞏ	U+A78F	0	1
+新增	hanyubasheng	꜀	U+A700	0	8
+新增	hanyubasheng	꜁	U+A701	0	8
+新增	hanyubasheng	꜂	U+A702	0	8
+新增	hanyubasheng	꜃	U+A703	0	8
+新增	hanyubasheng	꜄	U+A704	0	8
+新增	hanyubasheng	꜅	U+A705	0	8
+新增	hanyubasheng	꜆	U+A706	0	8
+新增	hanyubasheng	꜇	U+A707	0	8
 新增	haoanshi	mAh	U+006D U+0041 U+0068	0	1
 新增	haoanshizuhe	mAh	U+006D U+0041 U+0068	0	1
 新增	haoanxiaoshi	mAh	U+006D U+0041 U+0068	0	1
@@ -1619,9 +1900,11 @@
 新增	hkmhs	mg/mL	U+006D U+0067 U+002F U+006D U+004C	0	1
 新增	hkms	mg/L	U+006D U+0067 U+002F U+004C	0	1
 新增	hmms	mmol/L	U+006D U+006D U+006F U+006C U+002F U+004C	0	1
+新增	houseyindaishuanghua	𝽖	U+1DF56	0	1
 新增	houseyinshangbiao	ˀ	U+02C0	0	1
 新增	hsdzh	°F	U+00B0 U+0046	0	1
 新增	hsmfz	mL/min	U+006D U+004C U+002F U+006D U+0069 U+006E	0	1
+新增	hsydsh	𝽖	U+1DF56	0	1
 新增	hsysb	ˀ	U+02C0	0	1
 新增	huashiduzuhe	°F	U+00B0 U+0046	0	1
 新增	huaxueshi	H₂	U+0048 U+2082	0	64
@@ -1755,6 +2038,14 @@
 新增	hxs	HCO₃⁻	U+0048 U+0043 U+004F U+2083 U+207B	0	64
 新增	hxs	PO₄³⁻	U+0050 U+004F U+2084 U+00B3 U+207B	0	64
 新增	hxtc	⇔	U+21D4	0	1
+新增	hybs	꜀	U+A700	0	8
+新增	hybs	꜁	U+A701	0	8
+新增	hybs	꜂	U+A702	0	8
+新增	hybs	꜃	U+A703	0	8
+新增	hybs	꜄	U+A704	0	8
+新增	hybs	꜅	U+A705	0	8
+新增	hybs	꜆	U+A706	0	8
+新增	hybs	꜇	U+A707	0	8
 新增	hzdho	ᴓ	U+1D13	0	1
 新增	hzkko	ᴒ	U+1D12	0	1
 新增	hzo	ᴑ	U+1D11	0	1
@@ -2136,7 +2427,9 @@
 新增	jsbr	ʳ	U+02B3	0	1
 新增	jsbs	ˢ	U+02E2	0	1
 新增	jsbw	ʷ	U+02B7	0	1
+新增	jsdzydjsg	𝼊	U+1DF0A	0	1
 新增	jshfh	˞	U+02DE	0	1
+新增	juanshedazuiyindaijuanshegou	𝼊	U+1DF0A	0	1
 新增	juanshehuafuhao	˞	U+02DE	0	1
 新增	juzhongliudianshengluehao	⋯⋯	U+22EF U+22EF	0	1
 新增	juzhongliudianshenglvehao	⋯⋯	U+22EF U+22EF	0	1
@@ -2281,37 +2574,559 @@
 新增	kuohaogantanhao	（！）	U+FF08 U+FF01 U+FF09	0	1
 新增	kuohaowenhao	（？）	U+FF08 U+FF1F U+FF09	0	1
 新增	kytc	⇒	U+21D2	0	1
+新增	lachangcdaijuanqu	𝼏	U+1DF0F	0	1
 新增	ladingaiyin	ᴥ	U+1D25	0	1
-新增	ladingkuozhan	Ⱡ	U+2C60	654	684
-新增	ladingkuozhan	ⱡ	U+2C61	654	684
-新增	ladingkuozhan	Ɫ	U+2C62	654	684
-新增	ladingkuozhan	Ᵽ	U+2C63	654	684
-新增	ladingkuozhan	Ɽ	U+2C64	654	684
-新增	ladingkuozhan	ⱥ	U+2C65	654	684
-新增	ladingkuozhan	ⱦ	U+2C66	654	684
-新增	ladingkuozhan	Ⱨ	U+2C67	654	684
-新增	ladingkuozhan	ⱨ	U+2C68	654	684
-新增	ladingkuozhan	Ⱪ	U+2C69	654	684
-新增	ladingkuozhan	ⱪ	U+2C6A	654	684
-新增	ladingkuozhan	Ⱬ	U+2C6B	654	684
-新增	ladingkuozhan	ⱬ	U+2C6C	654	684
-新增	ladingkuozhan	Ɑ	U+2C6D	654	684
-新增	ladingkuozhan	Ɱ	U+2C6E	654	684
-新增	ladingkuozhan	Ɐ	U+2C6F	654	684
-新增	ladingkuozhan	Ɒ	U+2C70	654	684
-新增	ladingkuozhan	ⱱ	U+2C71	654	684
-新增	ladingkuozhan	Ⱳ	U+2C72	654	684
-新增	ladingkuozhan	ⱳ	U+2C73	654	684
-新增	ladingkuozhan	ⱴ	U+2C74	654	684
-新增	ladingkuozhan	Ⱶ	U+2C75	654	684
-新增	ladingkuozhan	ⱶ	U+2C76	654	684
-新增	ladingkuozhan	ⱷ	U+2C77	654	684
-新增	ladingkuozhan	ⱸ	U+2C78	654	684
-新增	ladingkuozhan	ⱹ	U+2C79	654	684
-新增	ladingkuozhan	ⱺ	U+2C7A	654	684
-新增	ladingkuozhan	ⱻ	U+2C7B	654	684
-新增	ladingkuozhan	Ȿ	U+2C7E	654	684
-新增	ladingkuozhan	Ɀ	U+2C7F	654	684
+新增	ladingdaxiebeita	Ꞵ	U+A7B4	0	1
+新增	ladingdaxielamuda	Ꟛ	U+A7DA	0	1
+新增	ladingdaxieoumiga	Ꞷ	U+A7B6	0	1
+新增	ladingdaxiexi	Ꭓ	U+A7B3	0	1
+新增	ladingkuozhan	Ⱡ	U+2C60	654	1201
+新增	ladingkuozhan	ⱡ	U+2C61	654	1201
+新增	ladingkuozhan	Ɫ	U+2C62	654	1201
+新增	ladingkuozhan	Ᵽ	U+2C63	654	1201
+新增	ladingkuozhan	Ɽ	U+2C64	654	1201
+新增	ladingkuozhan	ⱥ	U+2C65	654	1201
+新增	ladingkuozhan	ⱦ	U+2C66	654	1201
+新增	ladingkuozhan	Ⱨ	U+2C67	654	1201
+新增	ladingkuozhan	ⱨ	U+2C68	654	1201
+新增	ladingkuozhan	Ⱪ	U+2C69	654	1201
+新增	ladingkuozhan	ⱪ	U+2C6A	654	1201
+新增	ladingkuozhan	Ⱬ	U+2C6B	654	1201
+新增	ladingkuozhan	ⱬ	U+2C6C	654	1201
+新增	ladingkuozhan	Ɑ	U+2C6D	654	1201
+新增	ladingkuozhan	Ɱ	U+2C6E	654	1201
+新增	ladingkuozhan	Ɐ	U+2C6F	654	1201
+新增	ladingkuozhan	Ɒ	U+2C70	654	1201
+新增	ladingkuozhan	ⱱ	U+2C71	654	1201
+新增	ladingkuozhan	Ⱳ	U+2C72	654	1201
+新增	ladingkuozhan	ⱳ	U+2C73	654	1201
+新增	ladingkuozhan	ⱴ	U+2C74	654	1201
+新增	ladingkuozhan	Ⱶ	U+2C75	654	1201
+新增	ladingkuozhan	ⱶ	U+2C76	654	1201
+新增	ladingkuozhan	ⱷ	U+2C77	654	1201
+新增	ladingkuozhan	ⱸ	U+2C78	654	1201
+新增	ladingkuozhan	ⱹ	U+2C79	654	1201
+新增	ladingkuozhan	ⱺ	U+2C7A	654	1201
+新增	ladingkuozhan	ⱻ	U+2C7B	654	1201
+新增	ladingkuozhan	Ȿ	U+2C7E	654	1201
+新增	ladingkuozhan	Ɀ	U+2C7F	654	1201
+新增	ladingkuozhan	꜠	U+A720	654	1201
+新增	ladingkuozhan	꜡	U+A721	654	1201
+新增	ladingkuozhan	Ꜣ	U+A722	654	1201
+新增	ladingkuozhan	ꜣ	U+A723	654	1201
+新增	ladingkuozhan	Ꜥ	U+A724	654	1201
+新增	ladingkuozhan	ꜥ	U+A725	654	1201
+新增	ladingkuozhan	Ꜧ	U+A726	654	1201
+新增	ladingkuozhan	ꜧ	U+A727	654	1201
+新增	ladingkuozhan	Ꜩ	U+A728	654	1201
+新增	ladingkuozhan	ꜩ	U+A729	654	1201
+新增	ladingkuozhan	Ꜫ	U+A72A	654	1201
+新增	ladingkuozhan	ꜫ	U+A72B	654	1201
+新增	ladingkuozhan	Ꜭ	U+A72C	654	1201
+新增	ladingkuozhan	ꜭ	U+A72D	654	1201
+新增	ladingkuozhan	Ꜯ	U+A72E	654	1201
+新增	ladingkuozhan	ꜯ	U+A72F	654	1201
+新增	ladingkuozhan	ꜰ	U+A730	654	1201
+新增	ladingkuozhan	ꜱ	U+A731	654	1201
+新增	ladingkuozhan	Ꜳ	U+A732	654	1201
+新增	ladingkuozhan	ꜳ	U+A733	654	1201
+新增	ladingkuozhan	Ꜵ	U+A734	654	1201
+新增	ladingkuozhan	ꜵ	U+A735	654	1201
+新增	ladingkuozhan	Ꜷ	U+A736	654	1201
+新增	ladingkuozhan	ꜷ	U+A737	654	1201
+新增	ladingkuozhan	Ꜹ	U+A738	654	1201
+新增	ladingkuozhan	ꜹ	U+A739	654	1201
+新增	ladingkuozhan	Ꜻ	U+A73A	654	1201
+新增	ladingkuozhan	ꜻ	U+A73B	654	1201
+新增	ladingkuozhan	Ꜽ	U+A73C	654	1201
+新增	ladingkuozhan	ꜽ	U+A73D	654	1201
+新增	ladingkuozhan	Ꜿ	U+A73E	654	1201
+新增	ladingkuozhan	ꜿ	U+A73F	654	1201
+新增	ladingkuozhan	Ꝁ	U+A740	654	1201
+新增	ladingkuozhan	ꝁ	U+A741	654	1201
+新增	ladingkuozhan	Ꝃ	U+A742	654	1201
+新增	ladingkuozhan	ꝃ	U+A743	654	1201
+新增	ladingkuozhan	Ꝅ	U+A744	654	1201
+新增	ladingkuozhan	ꝅ	U+A745	654	1201
+新增	ladingkuozhan	Ꝇ	U+A746	654	1201
+新增	ladingkuozhan	ꝇ	U+A747	654	1201
+新增	ladingkuozhan	Ꝉ	U+A748	654	1201
+新增	ladingkuozhan	ꝉ	U+A749	654	1201
+新增	ladingkuozhan	Ꝋ	U+A74A	654	1201
+新增	ladingkuozhan	ꝋ	U+A74B	654	1201
+新增	ladingkuozhan	Ꝍ	U+A74C	654	1201
+新增	ladingkuozhan	ꝍ	U+A74D	654	1201
+新增	ladingkuozhan	Ꝏ	U+A74E	654	1201
+新增	ladingkuozhan	ꝏ	U+A74F	654	1201
+新增	ladingkuozhan	Ꝑ	U+A750	654	1201
+新增	ladingkuozhan	ꝑ	U+A751	654	1201
+新增	ladingkuozhan	Ꝓ	U+A752	654	1201
+新增	ladingkuozhan	ꝓ	U+A753	654	1201
+新增	ladingkuozhan	Ꝕ	U+A754	654	1201
+新增	ladingkuozhan	ꝕ	U+A755	654	1201
+新增	ladingkuozhan	Ꝗ	U+A756	654	1201
+新增	ladingkuozhan	ꝗ	U+A757	654	1201
+新增	ladingkuozhan	Ꝙ	U+A758	654	1201
+新增	ladingkuozhan	ꝙ	U+A759	654	1201
+新增	ladingkuozhan	Ꝛ	U+A75A	654	1201
+新增	ladingkuozhan	ꝛ	U+A75B	654	1201
+新增	ladingkuozhan	Ꝝ	U+A75C	654	1201
+新增	ladingkuozhan	ꝝ	U+A75D	654	1201
+新增	ladingkuozhan	Ꝟ	U+A75E	654	1201
+新增	ladingkuozhan	ꝟ	U+A75F	654	1201
+新增	ladingkuozhan	Ꝡ	U+A760	654	1201
+新增	ladingkuozhan	ꝡ	U+A761	654	1201
+新增	ladingkuozhan	Ꝣ	U+A762	654	1201
+新增	ladingkuozhan	ꝣ	U+A763	654	1201
+新增	ladingkuozhan	Ꝥ	U+A764	654	1201
+新增	ladingkuozhan	ꝥ	U+A765	654	1201
+新增	ladingkuozhan	Ꝧ	U+A766	654	1201
+新增	ladingkuozhan	ꝧ	U+A767	654	1201
+新增	ladingkuozhan	Ꝩ	U+A768	654	1201
+新增	ladingkuozhan	ꝩ	U+A769	654	1201
+新增	ladingkuozhan	Ꝫ	U+A76A	654	1201
+新增	ladingkuozhan	ꝫ	U+A76B	654	1201
+新增	ladingkuozhan	Ꝭ	U+A76C	654	1201
+新增	ladingkuozhan	ꝭ	U+A76D	654	1201
+新增	ladingkuozhan	Ꝯ	U+A76E	654	1201
+新增	ladingkuozhan	ꝯ	U+A76F	654	1201
+新增	ladingkuozhan	ꝰ	U+A770	654	1201
+新增	ladingkuozhan	ꝱ	U+A771	654	1201
+新增	ladingkuozhan	ꝲ	U+A772	654	1201
+新增	ladingkuozhan	ꝳ	U+A773	654	1201
+新增	ladingkuozhan	ꝴ	U+A774	654	1201
+新增	ladingkuozhan	ꝵ	U+A775	654	1201
+新增	ladingkuozhan	ꝶ	U+A776	654	1201
+新增	ladingkuozhan	ꝷ	U+A777	654	1201
+新增	ladingkuozhan	ꝸ	U+A778	654	1201
+新增	ladingkuozhan	Ꝺ	U+A779	654	1201
+新增	ladingkuozhan	ꝺ	U+A77A	654	1201
+新增	ladingkuozhan	Ꝼ	U+A77B	654	1201
+新增	ladingkuozhan	ꝼ	U+A77C	654	1201
+新增	ladingkuozhan	Ᵹ	U+A77D	654	1201
+新增	ladingkuozhan	Ꝿ	U+A77E	654	1201
+新增	ladingkuozhan	ꝿ	U+A77F	654	1201
+新增	ladingkuozhan	Ꞁ	U+A780	654	1201
+新增	ladingkuozhan	ꞁ	U+A781	654	1201
+新增	ladingkuozhan	Ꞃ	U+A782	654	1201
+新增	ladingkuozhan	ꞃ	U+A783	654	1201
+新增	ladingkuozhan	Ꞅ	U+A784	654	1201
+新增	ladingkuozhan	ꞅ	U+A785	654	1201
+新增	ladingkuozhan	Ꞇ	U+A786	654	1201
+新增	ladingkuozhan	ꞇ	U+A787	654	1201
+新增	ladingkuozhan	ꞈ	U+A788	654	1201
+新增	ladingkuozhan	꞉	U+A789	654	1201
+新增	ladingkuozhan	꞊	U+A78A	654	1201
+新增	ladingkuozhan	Ꞌ	U+A78B	654	1201
+新增	ladingkuozhan	ꞌ	U+A78C	654	1201
+新增	ladingkuozhan	Ɥ	U+A78D	654	1201
+新增	ladingkuozhan	ꞎ	U+A78E	654	1201
+新增	ladingkuozhan	ꞏ	U+A78F	654	1201
+新增	ladingkuozhan	Ꞑ	U+A790	654	1201
+新增	ladingkuozhan	ꞑ	U+A791	654	1201
+新增	ladingkuozhan	Ꞓ	U+A792	654	1201
+新增	ladingkuozhan	ꞓ	U+A793	654	1201
+新增	ladingkuozhan	ꞔ	U+A794	654	1201
+新增	ladingkuozhan	ꞕ	U+A795	654	1201
+新增	ladingkuozhan	Ꞗ	U+A796	654	1201
+新增	ladingkuozhan	ꞗ	U+A797	654	1201
+新增	ladingkuozhan	Ꞙ	U+A798	654	1201
+新增	ladingkuozhan	ꞙ	U+A799	654	1201
+新增	ladingkuozhan	Ꞛ	U+A79A	654	1201
+新增	ladingkuozhan	ꞛ	U+A79B	654	1201
+新增	ladingkuozhan	Ꞝ	U+A79C	654	1201
+新增	ladingkuozhan	ꞝ	U+A79D	654	1201
+新增	ladingkuozhan	Ꞟ	U+A79E	654	1201
+新增	ladingkuozhan	ꞟ	U+A79F	654	1201
+新增	ladingkuozhan	Ꞡ	U+A7A0	654	1201
+新增	ladingkuozhan	ꞡ	U+A7A1	654	1201
+新增	ladingkuozhan	Ꞣ	U+A7A2	654	1201
+新增	ladingkuozhan	ꞣ	U+A7A3	654	1201
+新增	ladingkuozhan	Ꞥ	U+A7A4	654	1201
+新增	ladingkuozhan	ꞥ	U+A7A5	654	1201
+新增	ladingkuozhan	Ꞧ	U+A7A6	654	1201
+新增	ladingkuozhan	ꞧ	U+A7A7	654	1201
+新增	ladingkuozhan	Ꞩ	U+A7A8	654	1201
+新增	ladingkuozhan	ꞩ	U+A7A9	654	1201
+新增	ladingkuozhan	Ɦ	U+A7AA	654	1201
+新增	ladingkuozhan	Ɜ	U+A7AB	654	1201
+新增	ladingkuozhan	Ɡ	U+A7AC	654	1201
+新增	ladingkuozhan	Ɬ	U+A7AD	654	1201
+新增	ladingkuozhan	Ɪ	U+A7AE	654	1201
+新增	ladingkuozhan	ꞯ	U+A7AF	654	1201
+新增	ladingkuozhan	Ʞ	U+A7B0	654	1201
+新增	ladingkuozhan	Ʇ	U+A7B1	654	1201
+新增	ladingkuozhan	Ʝ	U+A7B2	654	1201
+新增	ladingkuozhan	Ꭓ	U+A7B3	654	1201
+新增	ladingkuozhan	Ꞵ	U+A7B4	654	1201
+新增	ladingkuozhan	ꞵ	U+A7B5	654	1201
+新增	ladingkuozhan	Ꞷ	U+A7B6	654	1201
+新增	ladingkuozhan	ꞷ	U+A7B7	654	1201
+新增	ladingkuozhan	Ꞹ	U+A7B8	654	1201
+新增	ladingkuozhan	ꞹ	U+A7B9	654	1201
+新增	ladingkuozhan	Ꞻ	U+A7BA	654	1201
+新增	ladingkuozhan	ꞻ	U+A7BB	654	1201
+新增	ladingkuozhan	Ꞽ	U+A7BC	654	1201
+新增	ladingkuozhan	ꞽ	U+A7BD	654	1201
+新增	ladingkuozhan	Ꞿ	U+A7BE	654	1201
+新增	ladingkuozhan	ꞿ	U+A7BF	654	1201
+新增	ladingkuozhan	Ꟁ	U+A7C0	654	1201
+新增	ladingkuozhan	ꟁ	U+A7C1	654	1201
+新增	ladingkuozhan	Ꟃ	U+A7C2	654	1201
+新增	ladingkuozhan	ꟃ	U+A7C3	654	1201
+新增	ladingkuozhan	Ꞔ	U+A7C4	654	1201
+新增	ladingkuozhan	Ʂ	U+A7C5	654	1201
+新增	ladingkuozhan	Ᶎ	U+A7C6	654	1201
+新增	ladingkuozhan	Ꟈ	U+A7C7	654	1201
+新增	ladingkuozhan	ꟈ	U+A7C8	654	1201
+新增	ladingkuozhan	Ꟊ	U+A7C9	654	1201
+新增	ladingkuozhan	ꟊ	U+A7CA	654	1201
+新增	ladingkuozhan	Ɤ	U+A7CB	654	1201
+新增	ladingkuozhan	Ꟍ	U+A7CC	654	1201
+新增	ladingkuozhan	ꟍ	U+A7CD	654	1201
+新增	ladingkuozhan	꟎	U+A7CE	654	1201
+新增	ladingkuozhan	꟏	U+A7CF	654	1201
+新增	ladingkuozhan	Ꟑ	U+A7D0	654	1201
+新增	ladingkuozhan	ꟑ	U+A7D1	654	1201
+新增	ladingkuozhan	꟒	U+A7D2	654	1201
+新增	ladingkuozhan	ꟓ	U+A7D3	654	1201
+新增	ladingkuozhan	꟔	U+A7D4	654	1201
+新增	ladingkuozhan	ꟕ	U+A7D5	654	1201
+新增	ladingkuozhan	Ꟗ	U+A7D6	654	1201
+新增	ladingkuozhan	ꟗ	U+A7D7	654	1201
+新增	ladingkuozhan	Ꟙ	U+A7D8	654	1201
+新增	ladingkuozhan	ꟙ	U+A7D9	654	1201
+新增	ladingkuozhan	Ꟛ	U+A7DA	654	1201
+新增	ladingkuozhan	ꟛ	U+A7DB	654	1201
+新增	ladingkuozhan	Ƛ	U+A7DC	654	1201
+新增	ladingkuozhan	꟝	U+A7DD	654	1201
+新增	ladingkuozhan	꟢	U+A7E2	654	1201
+新增	ladingkuozhan	꟱	U+A7F1	654	1201
+新增	ladingkuozhan	ꟲ	U+A7F2	654	1201
+新增	ladingkuozhan	ꟳ	U+A7F3	654	1201
+新增	ladingkuozhan	ꟴ	U+A7F4	654	1201
+新增	ladingkuozhan	Ꟶ	U+A7F5	654	1201
+新增	ladingkuozhan	ꟶ	U+A7F6	654	1201
+新增	ladingkuozhan	ꟷ	U+A7F7	654	1201
+新增	ladingkuozhan	ꟸ	U+A7F8	654	1201
+新增	ladingkuozhan	ꟹ	U+A7F9	654	1201
+新增	ladingkuozhan	ꟺ	U+A7FA	654	1201
+新增	ladingkuozhan	ꟻ	U+A7FB	654	1201
+新增	ladingkuozhan	ꟼ	U+A7FC	654	1201
+新增	ladingkuozhan	ꟽ	U+A7FD	654	1201
+新增	ladingkuozhan	ꟾ	U+A7FE	654	1201
+新增	ladingkuozhan	ꟿ	U+A7FF	654	1201
+新增	ladingkuozhan	ꬰ	U+AB30	654	1201
+新增	ladingkuozhan	ꬱ	U+AB31	654	1201
+新增	ladingkuozhan	ꬲ	U+AB32	654	1201
+新增	ladingkuozhan	ꬳ	U+AB33	654	1201
+新增	ladingkuozhan	ꬴ	U+AB34	654	1201
+新增	ladingkuozhan	ꬵ	U+AB35	654	1201
+新增	ladingkuozhan	ꬶ	U+AB36	654	1201
+新增	ladingkuozhan	ꬷ	U+AB37	654	1201
+新增	ladingkuozhan	ꬸ	U+AB38	654	1201
+新增	ladingkuozhan	ꬹ	U+AB39	654	1201
+新增	ladingkuozhan	ꬺ	U+AB3A	654	1201
+新增	ladingkuozhan	ꬻ	U+AB3B	654	1201
+新增	ladingkuozhan	ꬼ	U+AB3C	654	1201
+新增	ladingkuozhan	ꬽ	U+AB3D	654	1201
+新增	ladingkuozhan	ꬾ	U+AB3E	654	1201
+新增	ladingkuozhan	ꬿ	U+AB3F	654	1201
+新增	ladingkuozhan	ꭀ	U+AB40	654	1201
+新增	ladingkuozhan	ꭁ	U+AB41	654	1201
+新增	ladingkuozhan	ꭂ	U+AB42	654	1201
+新增	ladingkuozhan	ꭃ	U+AB43	654	1201
+新增	ladingkuozhan	ꭄ	U+AB44	654	1201
+新增	ladingkuozhan	ꭅ	U+AB45	654	1201
+新增	ladingkuozhan	ꭆ	U+AB46	654	1201
+新增	ladingkuozhan	ꭇ	U+AB47	654	1201
+新增	ladingkuozhan	ꭈ	U+AB48	654	1201
+新增	ladingkuozhan	ꭉ	U+AB49	654	1201
+新增	ladingkuozhan	ꭊ	U+AB4A	654	1201
+新增	ladingkuozhan	ꭋ	U+AB4B	654	1201
+新增	ladingkuozhan	ꭌ	U+AB4C	654	1201
+新增	ladingkuozhan	ꭍ	U+AB4D	654	1201
+新增	ladingkuozhan	ꭎ	U+AB4E	654	1201
+新增	ladingkuozhan	ꭏ	U+AB4F	654	1201
+新增	ladingkuozhan	ꭐ	U+AB50	654	1201
+新增	ladingkuozhan	ꭑ	U+AB51	654	1201
+新增	ladingkuozhan	ꭒ	U+AB52	654	1201
+新增	ladingkuozhan	ꭓ	U+AB53	654	1201
+新增	ladingkuozhan	ꭔ	U+AB54	654	1201
+新增	ladingkuozhan	ꭕ	U+AB55	654	1201
+新增	ladingkuozhan	ꭖ	U+AB56	654	1201
+新增	ladingkuozhan	ꭗ	U+AB57	654	1201
+新增	ladingkuozhan	ꭘ	U+AB58	654	1201
+新增	ladingkuozhan	ꭙ	U+AB59	654	1201
+新增	ladingkuozhan	ꭚ	U+AB5A	654	1201
+新增	ladingkuozhan	꭛	U+AB5B	654	1201
+新增	ladingkuozhan	ꭜ	U+AB5C	654	1201
+新增	ladingkuozhan	ꭝ	U+AB5D	654	1201
+新增	ladingkuozhan	ꭞ	U+AB5E	654	1201
+新增	ladingkuozhan	ꭟ	U+AB5F	654	1201
+新增	ladingkuozhan	ꭠ	U+AB60	654	1201
+新增	ladingkuozhan	ꭡ	U+AB61	654	1201
+新增	ladingkuozhan	ꭢ	U+AB62	654	1201
+新增	ladingkuozhan	ꭣ	U+AB63	654	1201
+新增	ladingkuozhan	ꭤ	U+AB64	654	1201
+新增	ladingkuozhan	ꭥ	U+AB65	654	1201
+新增	ladingkuozhan	ꭦ	U+AB66	654	1201
+新增	ladingkuozhan	ꭧ	U+AB67	654	1201
+新增	ladingkuozhan	ꭨ	U+AB68	654	1201
+新增	ladingkuozhan	ꭩ	U+AB69	654	1201
+新增	ladingkuozhan	꭪	U+AB6A	654	1201
+新增	ladingkuozhan	꭫	U+AB6B	654	1201
+新增	ladingkuozhan	꭬	U+AB6C	654	1201
+新增	ladingkuozhan	꭭	U+AB6D	654	1201
+新增	ladingkuozhan	𐞀	U+10780	654	1201
+新增	ladingkuozhan	𐞁	U+10781	654	1201
+新增	ladingkuozhan	𐞂	U+10782	654	1201
+新增	ladingkuozhan	𐞃	U+10783	654	1201
+新增	ladingkuozhan	𐞄	U+10784	654	1201
+新增	ladingkuozhan	𐞅	U+10785	654	1201
+新增	ladingkuozhan	𐞇	U+10787	654	1201
+新增	ladingkuozhan	𐞈	U+10788	654	1201
+新增	ladingkuozhan	𐞉	U+10789	654	1201
+新增	ladingkuozhan	𐞊	U+1078A	654	1201
+新增	ladingkuozhan	𐞋	U+1078B	654	1201
+新增	ladingkuozhan	𐞌	U+1078C	654	1201
+新增	ladingkuozhan	𐞍	U+1078D	654	1201
+新增	ladingkuozhan	𐞎	U+1078E	654	1201
+新增	ladingkuozhan	𐞏	U+1078F	654	1201
+新增	ladingkuozhan	𐞐	U+10790	654	1201
+新增	ladingkuozhan	𐞑	U+10791	654	1201
+新增	ladingkuozhan	𐞒	U+10792	654	1201
+新增	ladingkuozhan	𐞓	U+10793	654	1201
+新增	ladingkuozhan	𐞔	U+10794	654	1201
+新增	ladingkuozhan	𐞕	U+10795	654	1201
+新增	ladingkuozhan	𐞖	U+10796	654	1201
+新增	ladingkuozhan	𐞗	U+10797	654	1201
+新增	ladingkuozhan	𐞘	U+10798	654	1201
+新增	ladingkuozhan	𐞙	U+10799	654	1201
+新增	ladingkuozhan	𐞚	U+1079A	654	1201
+新增	ladingkuozhan	𐞛	U+1079B	654	1201
+新增	ladingkuozhan	𐞜	U+1079C	654	1201
+新增	ladingkuozhan	𐞝	U+1079D	654	1201
+新增	ladingkuozhan	𐞞	U+1079E	654	1201
+新增	ladingkuozhan	𐞟	U+1079F	654	1201
+新增	ladingkuozhan	𐞠	U+107A0	654	1201
+新增	ladingkuozhan	𐞡	U+107A1	654	1201
+新增	ladingkuozhan	𐞢	U+107A2	654	1201
+新增	ladingkuozhan	𐞣	U+107A3	654	1201
+新增	ladingkuozhan	𐞤	U+107A4	654	1201
+新增	ladingkuozhan	𐞦	U+107A6	654	1201
+新增	ladingkuozhan	𐞧	U+107A7	654	1201
+新增	ladingkuozhan	𐞨	U+107A8	654	1201
+新增	ladingkuozhan	𐞩	U+107A9	654	1201
+新增	ladingkuozhan	𐞪	U+107AA	654	1201
+新增	ladingkuozhan	𐞫	U+107AB	654	1201
+新增	ladingkuozhan	𐞬	U+107AC	654	1201
+新增	ladingkuozhan	𐞭	U+107AD	654	1201
+新增	ladingkuozhan	𐞮	U+107AE	654	1201
+新增	ladingkuozhan	𐞯	U+107AF	654	1201
+新增	ladingkuozhan	𐞰	U+107B0	654	1201
+新增	ladingkuozhan	𐞲	U+107B2	654	1201
+新增	ladingkuozhan	𐞳	U+107B3	654	1201
+新增	ladingkuozhan	𐞴	U+107B4	654	1201
+新增	ladingkuozhan	𐞵	U+107B5	654	1201
+新增	ladingkuozhan	𐞶	U+107B6	654	1201
+新增	ladingkuozhan	𐞷	U+107B7	654	1201
+新增	ladingkuozhan	𐞸	U+107B8	654	1201
+新增	ladingkuozhan	𐞹	U+107B9	654	1201
+新增	ladingkuozhan	𐞺	U+107BA	654	1201
+新增	ladingkuozhan	𐞻	U+107BB	654	1201
+新增	ladingkuozhan	𐞼	U+107BC	654	1201
+新增	ladingkuozhan	𐞽	U+107BD	654	1201
+新增	ladingkuozhan	𐞾	U+107BE	654	1201
+新增	ladingkuozhan	𐞿	U+107BF	654	1201
+新增	ladingkuozhan	𝼀	U+1DF00	654	1201
+新增	ladingkuozhan	𝼁	U+1DF01	654	1201
+新增	ladingkuozhan	𝼂	U+1DF02	654	1201
+新增	ladingkuozhan	𝼃	U+1DF03	654	1201
+新增	ladingkuozhan	𝼄	U+1DF04	654	1201
+新增	ladingkuozhan	𝼅	U+1DF05	654	1201
+新增	ladingkuozhan	𝼆	U+1DF06	654	1201
+新增	ladingkuozhan	𝼇	U+1DF07	654	1201
+新增	ladingkuozhan	𝼈	U+1DF08	654	1201
+新增	ladingkuozhan	𝼉	U+1DF09	654	1201
+新增	ladingkuozhan	𝼊	U+1DF0A	654	1201
+新增	ladingkuozhan	𝼋	U+1DF0B	654	1201
+新增	ladingkuozhan	𝼌	U+1DF0C	654	1201
+新增	ladingkuozhan	𝼍	U+1DF0D	654	1201
+新增	ladingkuozhan	𝼎	U+1DF0E	654	1201
+新增	ladingkuozhan	𝼏	U+1DF0F	654	1201
+新增	ladingkuozhan	𝼐	U+1DF10	654	1201
+新增	ladingkuozhan	𝼑	U+1DF11	654	1201
+新增	ladingkuozhan	𝼒	U+1DF12	654	1201
+新增	ladingkuozhan	𝼓	U+1DF13	654	1201
+新增	ladingkuozhan	𝼔	U+1DF14	654	1201
+新增	ladingkuozhan	𝼕	U+1DF15	654	1201
+新增	ladingkuozhan	𝼖	U+1DF16	654	1201
+新增	ladingkuozhan	𝼗	U+1DF17	654	1201
+新增	ladingkuozhan	𝼘	U+1DF18	654	1201
+新增	ladingkuozhan	𝼙	U+1DF19	654	1201
+新增	ladingkuozhan	𝼚	U+1DF1A	654	1201
+新增	ladingkuozhan	𝼛	U+1DF1B	654	1201
+新增	ladingkuozhan	𝼜	U+1DF1C	654	1201
+新增	ladingkuozhan	𝼝	U+1DF1D	654	1201
+新增	ladingkuozhan	𝼞	U+1DF1E	654	1201
+新增	ladingkuozhan	𝼟	U+1DF1F	654	1201
+新增	ladingkuozhan	𝼠	U+1DF20	654	1201
+新增	ladingkuozhan	𝼡	U+1DF21	654	1201
+新增	ladingkuozhan	𝼢	U+1DF22	654	1201
+新增	ladingkuozhan	𝼣	U+1DF23	654	1201
+新增	ladingkuozhan	𝼤	U+1DF24	654	1201
+新增	ladingkuozhan	𝼥	U+1DF25	654	1201
+新增	ladingkuozhan	𝼦	U+1DF26	654	1201
+新增	ladingkuozhan	𝼧	U+1DF27	654	1201
+新增	ladingkuozhan	𝼨	U+1DF28	654	1201
+新增	ladingkuozhan	𝼩	U+1DF29	654	1201
+新增	ladingkuozhan	𝼪	U+1DF2A	654	1201
+新增	ladingkuozhan	𝼫	U+1DF2B	654	1201
+新增	ladingkuozhan	𝼬	U+1DF2C	654	1201
+新增	ladingkuozhan	𝼭	U+1DF2D	654	1201
+新增	ladingkuozhan	𝼮	U+1DF2E	654	1201
+新增	ladingkuozhan	𝼯	U+1DF2F	654	1201
+新增	ladingkuozhan	𝼰	U+1DF30	654	1201
+新增	ladingkuozhan	𝼱	U+1DF31	654	1201
+新增	ladingkuozhan	𝼲	U+1DF32	654	1201
+新增	ladingkuozhan	𝼳	U+1DF33	654	1201
+新增	ladingkuozhan	𝼴	U+1DF34	654	1201
+新增	ladingkuozhan	𝼵	U+1DF35	654	1201
+新增	ladingkuozhan	𝼶	U+1DF36	654	1201
+新增	ladingkuozhan	𝼷	U+1DF37	654	1201
+新增	ladingkuozhan	𝼸	U+1DF38	654	1201
+新增	ladingkuozhan	𝼹	U+1DF39	654	1201
+新增	ladingkuozhan	𝼺	U+1DF3A	654	1201
+新增	ladingkuozhan	𝼻	U+1DF3B	654	1201
+新增	ladingkuozhan	𝼼	U+1DF3C	654	1201
+新增	ladingkuozhan	𝼽	U+1DF3D	654	1201
+新增	ladingkuozhan	𝼾	U+1DF3E	654	1201
+新增	ladingkuozhan	𝼿	U+1DF3F	654	1201
+新增	ladingkuozhan	𝽀	U+1DF40	654	1201
+新增	ladingkuozhan	𝽁	U+1DF41	654	1201
+新增	ladingkuozhan	𝽂	U+1DF42	654	1201
+新增	ladingkuozhan	𝽃	U+1DF43	654	1201
+新增	ladingkuozhan	𝽄	U+1DF44	654	1201
+新增	ladingkuozhan	𝽅	U+1DF45	654	1201
+新增	ladingkuozhan	𝽆	U+1DF46	654	1201
+新增	ladingkuozhan	𝽇	U+1DF47	654	1201
+新增	ladingkuozhan	𝽈	U+1DF48	654	1201
+新增	ladingkuozhan	𝽉	U+1DF49	654	1201
+新增	ladingkuozhan	𝽊	U+1DF4A	654	1201
+新增	ladingkuozhan	𝽋	U+1DF4B	654	1201
+新增	ladingkuozhan	𝽌	U+1DF4C	654	1201
+新增	ladingkuozhan	𝽍	U+1DF4D	654	1201
+新增	ladingkuozhan	𝽎	U+1DF4E	654	1201
+新增	ladingkuozhan	𝽏	U+1DF4F	654	1201
+新增	ladingkuozhan	𝽐	U+1DF50	654	1201
+新增	ladingkuozhan	𝽑	U+1DF51	654	1201
+新增	ladingkuozhan	𝽒	U+1DF52	654	1201
+新增	ladingkuozhan	𝽓	U+1DF53	654	1201
+新增	ladingkuozhan	𝽔	U+1DF54	654	1201
+新增	ladingkuozhan	𝽕	U+1DF55	654	1201
+新增	ladingkuozhan	𝽖	U+1DF56	654	1201
+新增	ladingkuozhan	𝽗	U+1DF57	654	1201
+新增	ladingkuozhan	𝽘	U+1DF58	654	1201
+新增	ladingkuozhan	𝽙	U+1DF59	654	1201
+新增	ladingkuozhan	𝽚	U+1DF5A	654	1201
+新增	ladingkuozhan	𝽛	U+1DF5B	654	1201
+新增	ladingkuozhan	𝽜	U+1DF5C	654	1201
+新增	ladingkuozhan	𝽝	U+1DF5D	654	1201
+新增	ladingkuozhan	𝽞	U+1DF5E	654	1201
+新增	ladingkuozhan	𝽟	U+1DF5F	654	1201
+新增	ladingkuozhan	𝽠	U+1DF60	654	1201
+新增	ladingkuozhan	𝽡	U+1DF61	654	1201
+新增	ladingkuozhan	𝽢	U+1DF62	654	1201
+新增	ladingkuozhan	𝽣	U+1DF63	654	1201
+新增	ladingkuozhan	𝽤	U+1DF64	654	1201
+新增	ladingkuozhan	𝽥	U+1DF65	654	1201
+新增	ladingkuozhan	𝽦	U+1DF66	654	1201
+新增	ladingkuozhan	𝽧	U+1DF67	654	1201
+新增	ladingkuozhan	𝽨	U+1DF68	654	1201
+新增	ladingkuozhan	𝽩	U+1DF69	654	1201
+新增	ladingkuozhan	𝽪	U+1DF6A	654	1201
+新增	ladingkuozhan	𝽫	U+1DF6B	654	1201
+新增	ladingkuozhan	𝽬	U+1DF6C	654	1201
+新增	ladingkuozhan	𝽭	U+1DF6D	654	1201
+新增	ladingkuozhan	𝽮	U+1DF6E	654	1201
+新增	ladingkuozhan	𝽯	U+1DF6F	654	1201
+新增	ladingkuozhan	𝽰	U+1DF70	654	1201
+新增	ladingkuozhan	𝽱	U+1DF71	654	1201
+新增	ladingkuozhan	𝽲	U+1DF72	654	1201
+新增	ladingkuozhan	𝽳	U+1DF73	654	1201
+新增	ladingkuozhan	𝽴	U+1DF74	654	1201
+新增	ladingkuozhan	𝽵	U+1DF75	654	1201
+新增	ladingkuozhan	𝽶	U+1DF76	654	1201
+新增	ladingkuozhan	𝽷	U+1DF77	654	1201
+新增	ladingkuozhan	𝽸	U+1DF78	654	1201
+新增	ladingkuozhan	𝽹	U+1DF79	654	1201
+新增	ladingkuozhan	𝽺	U+1DF7A	654	1201
+新增	ladingkuozhan	𝽻	U+1DF7B	654	1201
+新增	ladingkuozhan	𝽼	U+1DF7C	654	1201
+新增	ladingkuozhan	𝽽	U+1DF7D	654	1201
+新增	ladingkuozhan	𝽾	U+1DF7E	654	1201
+新增	ladingkuozhan	𝽿	U+1DF7F	654	1201
+新增	ladingkuozhan	𝾀	U+1DF80	654	1201
+新增	ladingkuozhan	𝾁	U+1DF81	654	1201
+新增	ladingkuozhan	𝾐	U+1DF90	654	1201
+新增	ladingkuozhan	𝾑	U+1DF91	654	1201
+新增	ladingkuozhan	𝾒	U+1DF92	654	1201
+新增	ladingkuozhan	𝾓	U+1DF93	654	1201
+新增	ladingkuozhan	𝾔	U+1DF94	654	1201
+新增	ladingkuozhan	𝾕	U+1DF95	654	1201
+新增	ladingkuozhan	𝾖	U+1DF96	654	1201
+新增	ladingkuozhan	𝿍	U+1DFCD	654	1201
+新增	ladingkuozhan	𝿎	U+1DFCE	654	1201
+新增	ladingkuozhan	𝿏	U+1DFCF	654	1201
+新增	ladingkuozhan	𝿐	U+1DFD0	654	1201
+新增	ladingkuozhan	𝿑	U+1DFD1	654	1201
+新增	ladingkuozhan	𝿒	U+1DFD2	654	1201
+新增	ladingkuozhan	𝿓	U+1DFD3	654	1201
+新增	ladingkuozhan	𝿔	U+1DFD4	654	1201
+新增	ladingkuozhan	𝿕	U+1DFD5	654	1201
+新增	ladingkuozhan	𝿖	U+1DFD6	654	1201
+新增	ladingkuozhan	𝿗	U+1DFD7	654	1201
+新增	ladingkuozhan	𝿘	U+1DFD8	654	1201
+新增	ladingkuozhan	𝿙	U+1DFD9	654	1201
+新增	ladingkuozhan	𝿚	U+1DFDA	654	1201
+新增	ladingkuozhan	𝿛	U+1DFDB	654	1201
+新增	ladingkuozhan	𝿜	U+1DFDC	654	1201
+新增	ladingkuozhan	𝿝	U+1DFDD	654	1201
+新增	ladingkuozhan	𝿞	U+1DFDE	654	1201
+新增	ladingkuozhan	𝿟	U+1DFDF	654	1201
+新增	ladingkuozhan	𝿠	U+1DFE0	654	1201
+新增	ladingkuozhan	𝿡	U+1DFE1	654	1201
+新增	ladingkuozhan	𝿢	U+1DFE2	654	1201
+新增	ladingkuozhan	𝿣	U+1DFE3	654	1201
+新增	ladingkuozhan	𝿤	U+1DFE4	654	1201
+新增	ladingkuozhan	𝿥	U+1DFE5	654	1201
+新增	ladingkuozhan	𝿦	U+1DFE6	654	1201
+新增	ladingkuozhan	𝿧	U+1DFE7	654	1201
+新增	ladingkuozhan	𝿨	U+1DFE8	654	1201
+新增	ladingkuozhan	𝿩	U+1DFE9	654	1201
+新增	ladingkuozhan	𝿪	U+1DFEA	654	1201
+新增	ladingkuozhan	𝿫	U+1DFEB	654	1201
+新增	ladingkuozhan	𝿬	U+1DFEC	654	1201
+新增	ladingkuozhan	𝿭	U+1DFED	654	1201
+新增	ladingkuozhan	𝿮	U+1DFEE	654	1201
+新增	ladingkuozhan	𝿯	U+1DFEF	654	1201
+新增	ladingkuozhan	𝿰	U+1DFF0	654	1201
+新增	ladingkuozhan	𝿱	U+1DFF1	654	1201
+新增	ladingkuozhan	𝿲	U+1DFF2	654	1201
+新增	ladingkuozhan	𝿳	U+1DFF3	654	1201
+新增	ladingkuozhan	𝿴	U+1DFF4	654	1201
+新增	ladingkuozhan	𝿵	U+1DFF5	654	1201
+新增	ladingkuozhan	𝿶	U+1DFF6	654	1201
+新增	ladingkuozhan	𝿷	U+1DFF7	654	1201
+新增	ladingkuozhan	𝿸	U+1DFF8	654	1201
+新增	ladingkuozhan	𝿹	U+1DFF9	654	1201
+新增	ladingkuozhan	𝿺	U+1DFFA	654	1201
+新增	ladingkuozhan	𝿻	U+1DFFB	654	1201
+新增	ladingkuozhan	𝿼	U+1DFFC	654	1201
+新增	ladingkuozhan	𝿽	U+1DFFD	654	1201
+新增	ladingkuozhan	𝿾	U+1DFFE	654	1201
+新增	ladingkuozhan	𝿿	U+1DFFF	654	1201
 新增	ladingkuozhanc	ⱽ	U+2C7D	0	32
 新增	ladingkuozhanc	ⱼ	U+2C7C	0	32
 新增	ladingkuozhanc	Ⱡ	U+2C60	0	32
@@ -2344,36 +3159,1077 @@
 新增	ladingkuozhanc	ⱻ	U+2C7B	0	32
 新增	ladingkuozhanc	Ȿ	U+2C7E	0	32
 新增	ladingkuozhanc	Ɀ	U+2C7F	0	32
-新增	ladingkuozhanzimu	Ⱡ	U+2C60	654	684
-新增	ladingkuozhanzimu	ⱡ	U+2C61	654	684
-新增	ladingkuozhanzimu	Ɫ	U+2C62	654	684
-新增	ladingkuozhanzimu	Ᵽ	U+2C63	654	684
-新增	ladingkuozhanzimu	Ɽ	U+2C64	654	684
-新增	ladingkuozhanzimu	ⱥ	U+2C65	654	684
-新增	ladingkuozhanzimu	ⱦ	U+2C66	654	684
-新增	ladingkuozhanzimu	Ⱨ	U+2C67	654	684
-新增	ladingkuozhanzimu	ⱨ	U+2C68	654	684
-新增	ladingkuozhanzimu	Ⱪ	U+2C69	654	684
-新增	ladingkuozhanzimu	ⱪ	U+2C6A	654	684
-新增	ladingkuozhanzimu	Ⱬ	U+2C6B	654	684
-新增	ladingkuozhanzimu	ⱬ	U+2C6C	654	684
-新增	ladingkuozhanzimu	Ɑ	U+2C6D	654	684
-新增	ladingkuozhanzimu	Ɱ	U+2C6E	654	684
-新增	ladingkuozhanzimu	Ɐ	U+2C6F	654	684
-新增	ladingkuozhanzimu	Ɒ	U+2C70	654	684
-新增	ladingkuozhanzimu	ⱱ	U+2C71	654	684
-新增	ladingkuozhanzimu	Ⱳ	U+2C72	654	684
-新增	ladingkuozhanzimu	ⱳ	U+2C73	654	684
-新增	ladingkuozhanzimu	ⱴ	U+2C74	654	684
-新增	ladingkuozhanzimu	Ⱶ	U+2C75	654	684
-新增	ladingkuozhanzimu	ⱶ	U+2C76	654	684
-新增	ladingkuozhanzimu	ⱷ	U+2C77	654	684
-新增	ladingkuozhanzimu	ⱸ	U+2C78	654	684
-新增	ladingkuozhanzimu	ⱹ	U+2C79	654	684
-新增	ladingkuozhanzimu	ⱺ	U+2C7A	654	684
-新增	ladingkuozhanzimu	ⱻ	U+2C7B	654	684
-新增	ladingkuozhanzimu	Ȿ	U+2C7E	654	684
-新增	ladingkuozhanzimu	Ɀ	U+2C7F	654	684
+新增	ladingkuozhand	꜠	U+A720	0	206
+新增	ladingkuozhand	꜡	U+A721	0	206
+新增	ladingkuozhand	Ꜣ	U+A722	0	206
+新增	ladingkuozhand	ꜣ	U+A723	0	206
+新增	ladingkuozhand	Ꜥ	U+A724	0	206
+新增	ladingkuozhand	ꜥ	U+A725	0	206
+新增	ladingkuozhand	Ꜧ	U+A726	0	206
+新增	ladingkuozhand	ꜧ	U+A727	0	206
+新增	ladingkuozhand	Ꜩ	U+A728	0	206
+新增	ladingkuozhand	ꜩ	U+A729	0	206
+新增	ladingkuozhand	Ꜫ	U+A72A	0	206
+新增	ladingkuozhand	ꜫ	U+A72B	0	206
+新增	ladingkuozhand	Ꜭ	U+A72C	0	206
+新增	ladingkuozhand	ꜭ	U+A72D	0	206
+新增	ladingkuozhand	Ꜯ	U+A72E	0	206
+新增	ladingkuozhand	ꜯ	U+A72F	0	206
+新增	ladingkuozhand	ꜰ	U+A730	0	206
+新增	ladingkuozhand	ꜱ	U+A731	0	206
+新增	ladingkuozhand	Ꜳ	U+A732	0	206
+新增	ladingkuozhand	ꜳ	U+A733	0	206
+新增	ladingkuozhand	Ꜵ	U+A734	0	206
+新增	ladingkuozhand	ꜵ	U+A735	0	206
+新增	ladingkuozhand	Ꜷ	U+A736	0	206
+新增	ladingkuozhand	ꜷ	U+A737	0	206
+新增	ladingkuozhand	Ꜹ	U+A738	0	206
+新增	ladingkuozhand	ꜹ	U+A739	0	206
+新增	ladingkuozhand	Ꜻ	U+A73A	0	206
+新增	ladingkuozhand	ꜻ	U+A73B	0	206
+新增	ladingkuozhand	Ꜽ	U+A73C	0	206
+新增	ladingkuozhand	ꜽ	U+A73D	0	206
+新增	ladingkuozhand	Ꜿ	U+A73E	0	206
+新增	ladingkuozhand	ꜿ	U+A73F	0	206
+新增	ladingkuozhand	Ꝁ	U+A740	0	206
+新增	ladingkuozhand	ꝁ	U+A741	0	206
+新增	ladingkuozhand	Ꝃ	U+A742	0	206
+新增	ladingkuozhand	ꝃ	U+A743	0	206
+新增	ladingkuozhand	Ꝅ	U+A744	0	206
+新增	ladingkuozhand	ꝅ	U+A745	0	206
+新增	ladingkuozhand	Ꝇ	U+A746	0	206
+新增	ladingkuozhand	ꝇ	U+A747	0	206
+新增	ladingkuozhand	Ꝉ	U+A748	0	206
+新增	ladingkuozhand	ꝉ	U+A749	0	206
+新增	ladingkuozhand	Ꝋ	U+A74A	0	206
+新增	ladingkuozhand	ꝋ	U+A74B	0	206
+新增	ladingkuozhand	Ꝍ	U+A74C	0	206
+新增	ladingkuozhand	ꝍ	U+A74D	0	206
+新增	ladingkuozhand	Ꝏ	U+A74E	0	206
+新增	ladingkuozhand	ꝏ	U+A74F	0	206
+新增	ladingkuozhand	Ꝑ	U+A750	0	206
+新增	ladingkuozhand	ꝑ	U+A751	0	206
+新增	ladingkuozhand	Ꝓ	U+A752	0	206
+新增	ladingkuozhand	ꝓ	U+A753	0	206
+新增	ladingkuozhand	Ꝕ	U+A754	0	206
+新增	ladingkuozhand	ꝕ	U+A755	0	206
+新增	ladingkuozhand	Ꝗ	U+A756	0	206
+新增	ladingkuozhand	ꝗ	U+A757	0	206
+新增	ladingkuozhand	Ꝙ	U+A758	0	206
+新增	ladingkuozhand	ꝙ	U+A759	0	206
+新增	ladingkuozhand	Ꝛ	U+A75A	0	206
+新增	ladingkuozhand	ꝛ	U+A75B	0	206
+新增	ladingkuozhand	Ꝝ	U+A75C	0	206
+新增	ladingkuozhand	ꝝ	U+A75D	0	206
+新增	ladingkuozhand	Ꝟ	U+A75E	0	206
+新增	ladingkuozhand	ꝟ	U+A75F	0	206
+新增	ladingkuozhand	Ꝡ	U+A760	0	206
+新增	ladingkuozhand	ꝡ	U+A761	0	206
+新增	ladingkuozhand	Ꝣ	U+A762	0	206
+新增	ladingkuozhand	ꝣ	U+A763	0	206
+新增	ladingkuozhand	Ꝥ	U+A764	0	206
+新增	ladingkuozhand	ꝥ	U+A765	0	206
+新增	ladingkuozhand	Ꝧ	U+A766	0	206
+新增	ladingkuozhand	ꝧ	U+A767	0	206
+新增	ladingkuozhand	Ꝩ	U+A768	0	206
+新增	ladingkuozhand	ꝩ	U+A769	0	206
+新增	ladingkuozhand	Ꝫ	U+A76A	0	206
+新增	ladingkuozhand	ꝫ	U+A76B	0	206
+新增	ladingkuozhand	Ꝭ	U+A76C	0	206
+新增	ladingkuozhand	ꝭ	U+A76D	0	206
+新增	ladingkuozhand	Ꝯ	U+A76E	0	206
+新增	ladingkuozhand	ꝯ	U+A76F	0	206
+新增	ladingkuozhand	ꝰ	U+A770	0	206
+新增	ladingkuozhand	ꝱ	U+A771	0	206
+新增	ladingkuozhand	ꝲ	U+A772	0	206
+新增	ladingkuozhand	ꝳ	U+A773	0	206
+新增	ladingkuozhand	ꝴ	U+A774	0	206
+新增	ladingkuozhand	ꝵ	U+A775	0	206
+新增	ladingkuozhand	ꝶ	U+A776	0	206
+新增	ladingkuozhand	ꝷ	U+A777	0	206
+新增	ladingkuozhand	ꝸ	U+A778	0	206
+新增	ladingkuozhand	Ꝺ	U+A779	0	206
+新增	ladingkuozhand	ꝺ	U+A77A	0	206
+新增	ladingkuozhand	Ꝼ	U+A77B	0	206
+新增	ladingkuozhand	ꝼ	U+A77C	0	206
+新增	ladingkuozhand	Ᵹ	U+A77D	0	206
+新增	ladingkuozhand	Ꝿ	U+A77E	0	206
+新增	ladingkuozhand	ꝿ	U+A77F	0	206
+新增	ladingkuozhand	Ꞁ	U+A780	0	206
+新增	ladingkuozhand	ꞁ	U+A781	0	206
+新增	ladingkuozhand	Ꞃ	U+A782	0	206
+新增	ladingkuozhand	ꞃ	U+A783	0	206
+新增	ladingkuozhand	Ꞅ	U+A784	0	206
+新增	ladingkuozhand	ꞅ	U+A785	0	206
+新增	ladingkuozhand	Ꞇ	U+A786	0	206
+新增	ladingkuozhand	ꞇ	U+A787	0	206
+新增	ladingkuozhand	ꞈ	U+A788	0	206
+新增	ladingkuozhand	꞉	U+A789	0	206
+新增	ladingkuozhand	꞊	U+A78A	0	206
+新增	ladingkuozhand	Ꞌ	U+A78B	0	206
+新增	ladingkuozhand	ꞌ	U+A78C	0	206
+新增	ladingkuozhand	Ɥ	U+A78D	0	206
+新增	ladingkuozhand	ꞎ	U+A78E	0	206
+新增	ladingkuozhand	ꞏ	U+A78F	0	206
+新增	ladingkuozhand	Ꞑ	U+A790	0	206
+新增	ladingkuozhand	ꞑ	U+A791	0	206
+新增	ladingkuozhand	Ꞓ	U+A792	0	206
+新增	ladingkuozhand	ꞓ	U+A793	0	206
+新增	ladingkuozhand	ꞔ	U+A794	0	206
+新增	ladingkuozhand	ꞕ	U+A795	0	206
+新增	ladingkuozhand	Ꞗ	U+A796	0	206
+新增	ladingkuozhand	ꞗ	U+A797	0	206
+新增	ladingkuozhand	Ꞙ	U+A798	0	206
+新增	ladingkuozhand	ꞙ	U+A799	0	206
+新增	ladingkuozhand	Ꞛ	U+A79A	0	206
+新增	ladingkuozhand	ꞛ	U+A79B	0	206
+新增	ladingkuozhand	Ꞝ	U+A79C	0	206
+新增	ladingkuozhand	ꞝ	U+A79D	0	206
+新增	ladingkuozhand	Ꞟ	U+A79E	0	206
+新增	ladingkuozhand	ꞟ	U+A79F	0	206
+新增	ladingkuozhand	Ꞡ	U+A7A0	0	206
+新增	ladingkuozhand	ꞡ	U+A7A1	0	206
+新增	ladingkuozhand	Ꞣ	U+A7A2	0	206
+新增	ladingkuozhand	ꞣ	U+A7A3	0	206
+新增	ladingkuozhand	Ꞥ	U+A7A4	0	206
+新增	ladingkuozhand	ꞥ	U+A7A5	0	206
+新增	ladingkuozhand	Ꞧ	U+A7A6	0	206
+新增	ladingkuozhand	ꞧ	U+A7A7	0	206
+新增	ladingkuozhand	Ꞩ	U+A7A8	0	206
+新增	ladingkuozhand	ꞩ	U+A7A9	0	206
+新增	ladingkuozhand	Ɦ	U+A7AA	0	206
+新增	ladingkuozhand	Ɜ	U+A7AB	0	206
+新增	ladingkuozhand	Ɡ	U+A7AC	0	206
+新增	ladingkuozhand	Ɬ	U+A7AD	0	206
+新增	ladingkuozhand	Ɪ	U+A7AE	0	206
+新增	ladingkuozhand	ꞯ	U+A7AF	0	206
+新增	ladingkuozhand	Ʞ	U+A7B0	0	206
+新增	ladingkuozhand	Ʇ	U+A7B1	0	206
+新增	ladingkuozhand	Ʝ	U+A7B2	0	206
+新增	ladingkuozhand	Ꭓ	U+A7B3	0	206
+新增	ladingkuozhand	Ꞵ	U+A7B4	0	206
+新增	ladingkuozhand	ꞵ	U+A7B5	0	206
+新增	ladingkuozhand	Ꞷ	U+A7B6	0	206
+新增	ladingkuozhand	ꞷ	U+A7B7	0	206
+新增	ladingkuozhand	Ꞹ	U+A7B8	0	206
+新增	ladingkuozhand	ꞹ	U+A7B9	0	206
+新增	ladingkuozhand	Ꞻ	U+A7BA	0	206
+新增	ladingkuozhand	ꞻ	U+A7BB	0	206
+新增	ladingkuozhand	Ꞽ	U+A7BC	0	206
+新增	ladingkuozhand	ꞽ	U+A7BD	0	206
+新增	ladingkuozhand	Ꞿ	U+A7BE	0	206
+新增	ladingkuozhand	ꞿ	U+A7BF	0	206
+新增	ladingkuozhand	Ꟁ	U+A7C0	0	206
+新增	ladingkuozhand	ꟁ	U+A7C1	0	206
+新增	ladingkuozhand	Ꟃ	U+A7C2	0	206
+新增	ladingkuozhand	ꟃ	U+A7C3	0	206
+新增	ladingkuozhand	Ꞔ	U+A7C4	0	206
+新增	ladingkuozhand	Ʂ	U+A7C5	0	206
+新增	ladingkuozhand	Ᶎ	U+A7C6	0	206
+新增	ladingkuozhand	Ꟈ	U+A7C7	0	206
+新增	ladingkuozhand	ꟈ	U+A7C8	0	206
+新增	ladingkuozhand	Ꟊ	U+A7C9	0	206
+新增	ladingkuozhand	ꟊ	U+A7CA	0	206
+新增	ladingkuozhand	Ɤ	U+A7CB	0	206
+新增	ladingkuozhand	Ꟍ	U+A7CC	0	206
+新增	ladingkuozhand	ꟍ	U+A7CD	0	206
+新增	ladingkuozhand	꟎	U+A7CE	0	206
+新增	ladingkuozhand	꟏	U+A7CF	0	206
+新增	ladingkuozhand	Ꟑ	U+A7D0	0	206
+新增	ladingkuozhand	ꟑ	U+A7D1	0	206
+新增	ladingkuozhand	꟒	U+A7D2	0	206
+新增	ladingkuozhand	ꟓ	U+A7D3	0	206
+新增	ladingkuozhand	꟔	U+A7D4	0	206
+新增	ladingkuozhand	ꟕ	U+A7D5	0	206
+新增	ladingkuozhand	Ꟗ	U+A7D6	0	206
+新增	ladingkuozhand	ꟗ	U+A7D7	0	206
+新增	ladingkuozhand	Ꟙ	U+A7D8	0	206
+新增	ladingkuozhand	ꟙ	U+A7D9	0	206
+新增	ladingkuozhand	Ꟛ	U+A7DA	0	206
+新增	ladingkuozhand	ꟛ	U+A7DB	0	206
+新增	ladingkuozhand	Ƛ	U+A7DC	0	206
+新增	ladingkuozhand	꟝	U+A7DD	0	206
+新增	ladingkuozhand	꟢	U+A7E2	0	206
+新增	ladingkuozhand	꟱	U+A7F1	0	206
+新增	ladingkuozhand	ꟲ	U+A7F2	0	206
+新增	ladingkuozhand	ꟳ	U+A7F3	0	206
+新增	ladingkuozhand	ꟴ	U+A7F4	0	206
+新增	ladingkuozhand	Ꟶ	U+A7F5	0	206
+新增	ladingkuozhand	ꟶ	U+A7F6	0	206
+新增	ladingkuozhand	ꟷ	U+A7F7	0	206
+新增	ladingkuozhand	ꟸ	U+A7F8	0	206
+新增	ladingkuozhand	ꟹ	U+A7F9	0	206
+新增	ladingkuozhand	ꟺ	U+A7FA	0	206
+新增	ladingkuozhand	ꟻ	U+A7FB	0	206
+新增	ladingkuozhand	ꟼ	U+A7FC	0	206
+新增	ladingkuozhand	ꟽ	U+A7FD	0	206
+新增	ladingkuozhand	ꟾ	U+A7FE	0	206
+新增	ladingkuozhand	ꟿ	U+A7FF	0	206
+新增	ladingkuozhane	ꬰ	U+AB30	0	62
+新增	ladingkuozhane	ꬱ	U+AB31	0	62
+新增	ladingkuozhane	ꬲ	U+AB32	0	62
+新增	ladingkuozhane	ꬳ	U+AB33	0	62
+新增	ladingkuozhane	ꬴ	U+AB34	0	62
+新增	ladingkuozhane	ꬵ	U+AB35	0	62
+新增	ladingkuozhane	ꬶ	U+AB36	0	62
+新增	ladingkuozhane	ꬷ	U+AB37	0	62
+新增	ladingkuozhane	ꬸ	U+AB38	0	62
+新增	ladingkuozhane	ꬹ	U+AB39	0	62
+新增	ladingkuozhane	ꬺ	U+AB3A	0	62
+新增	ladingkuozhane	ꬻ	U+AB3B	0	62
+新增	ladingkuozhane	ꬼ	U+AB3C	0	62
+新增	ladingkuozhane	ꬽ	U+AB3D	0	62
+新增	ladingkuozhane	ꬾ	U+AB3E	0	62
+新增	ladingkuozhane	ꬿ	U+AB3F	0	62
+新增	ladingkuozhane	ꭀ	U+AB40	0	62
+新增	ladingkuozhane	ꭁ	U+AB41	0	62
+新增	ladingkuozhane	ꭂ	U+AB42	0	62
+新增	ladingkuozhane	ꭃ	U+AB43	0	62
+新增	ladingkuozhane	ꭄ	U+AB44	0	62
+新增	ladingkuozhane	ꭅ	U+AB45	0	62
+新增	ladingkuozhane	ꭆ	U+AB46	0	62
+新增	ladingkuozhane	ꭇ	U+AB47	0	62
+新增	ladingkuozhane	ꭈ	U+AB48	0	62
+新增	ladingkuozhane	ꭉ	U+AB49	0	62
+新增	ladingkuozhane	ꭊ	U+AB4A	0	62
+新增	ladingkuozhane	ꭋ	U+AB4B	0	62
+新增	ladingkuozhane	ꭌ	U+AB4C	0	62
+新增	ladingkuozhane	ꭍ	U+AB4D	0	62
+新增	ladingkuozhane	ꭎ	U+AB4E	0	62
+新增	ladingkuozhane	ꭏ	U+AB4F	0	62
+新增	ladingkuozhane	ꭐ	U+AB50	0	62
+新增	ladingkuozhane	ꭑ	U+AB51	0	62
+新增	ladingkuozhane	ꭒ	U+AB52	0	62
+新增	ladingkuozhane	ꭓ	U+AB53	0	62
+新增	ladingkuozhane	ꭔ	U+AB54	0	62
+新增	ladingkuozhane	ꭕ	U+AB55	0	62
+新增	ladingkuozhane	ꭖ	U+AB56	0	62
+新增	ladingkuozhane	ꭗ	U+AB57	0	62
+新增	ladingkuozhane	ꭘ	U+AB58	0	62
+新增	ladingkuozhane	ꭙ	U+AB59	0	62
+新增	ladingkuozhane	ꭚ	U+AB5A	0	62
+新增	ladingkuozhane	꭛	U+AB5B	0	62
+新增	ladingkuozhane	ꭜ	U+AB5C	0	62
+新增	ladingkuozhane	ꭝ	U+AB5D	0	62
+新增	ladingkuozhane	ꭞ	U+AB5E	0	62
+新增	ladingkuozhane	ꭟ	U+AB5F	0	62
+新增	ladingkuozhane	ꭠ	U+AB60	0	62
+新增	ladingkuozhane	ꭡ	U+AB61	0	62
+新增	ladingkuozhane	ꭢ	U+AB62	0	62
+新增	ladingkuozhane	ꭣ	U+AB63	0	62
+新增	ladingkuozhane	ꭤ	U+AB64	0	62
+新增	ladingkuozhane	ꭥ	U+AB65	0	62
+新增	ladingkuozhane	ꭦ	U+AB66	0	62
+新增	ladingkuozhane	ꭧ	U+AB67	0	62
+新增	ladingkuozhane	ꭨ	U+AB68	0	62
+新增	ladingkuozhane	ꭩ	U+AB69	0	62
+新增	ladingkuozhane	꭪	U+AB6A	0	62
+新增	ladingkuozhane	꭫	U+AB6B	0	62
+新增	ladingkuozhane	꭬	U+AB6C	0	62
+新增	ladingkuozhane	꭭	U+AB6D	0	62
+新增	ladingkuozhanf	𐞥	U+107A5	0	62
+新增	ladingkuozhanf	𐞀	U+10780	0	62
+新增	ladingkuozhanf	𐞁	U+10781	0	62
+新增	ladingkuozhanf	𐞂	U+10782	0	62
+新增	ladingkuozhanf	𐞃	U+10783	0	62
+新增	ladingkuozhanf	𐞄	U+10784	0	62
+新增	ladingkuozhanf	𐞅	U+10785	0	62
+新增	ladingkuozhanf	𐞇	U+10787	0	62
+新增	ladingkuozhanf	𐞈	U+10788	0	62
+新增	ladingkuozhanf	𐞉	U+10789	0	62
+新增	ladingkuozhanf	𐞊	U+1078A	0	62
+新增	ladingkuozhanf	𐞋	U+1078B	0	62
+新增	ladingkuozhanf	𐞌	U+1078C	0	62
+新增	ladingkuozhanf	𐞍	U+1078D	0	62
+新增	ladingkuozhanf	𐞎	U+1078E	0	62
+新增	ladingkuozhanf	𐞏	U+1078F	0	62
+新增	ladingkuozhanf	𐞐	U+10790	0	62
+新增	ladingkuozhanf	𐞑	U+10791	0	62
+新增	ladingkuozhanf	𐞒	U+10792	0	62
+新增	ladingkuozhanf	𐞓	U+10793	0	62
+新增	ladingkuozhanf	𐞔	U+10794	0	62
+新增	ladingkuozhanf	𐞕	U+10795	0	62
+新增	ladingkuozhanf	𐞖	U+10796	0	62
+新增	ladingkuozhanf	𐞗	U+10797	0	62
+新增	ladingkuozhanf	𐞘	U+10798	0	62
+新增	ladingkuozhanf	𐞙	U+10799	0	62
+新增	ladingkuozhanf	𐞚	U+1079A	0	62
+新增	ladingkuozhanf	𐞛	U+1079B	0	62
+新增	ladingkuozhanf	𐞜	U+1079C	0	62
+新增	ladingkuozhanf	𐞝	U+1079D	0	62
+新增	ladingkuozhanf	𐞞	U+1079E	0	62
+新增	ladingkuozhanf	𐞟	U+1079F	0	62
+新增	ladingkuozhanf	𐞠	U+107A0	0	62
+新增	ladingkuozhanf	𐞡	U+107A1	0	62
+新增	ladingkuozhanf	𐞢	U+107A2	0	62
+新增	ladingkuozhanf	𐞣	U+107A3	0	62
+新增	ladingkuozhanf	𐞤	U+107A4	0	62
+新增	ladingkuozhanf	𐞦	U+107A6	0	62
+新增	ladingkuozhanf	𐞧	U+107A7	0	62
+新增	ladingkuozhanf	𐞨	U+107A8	0	62
+新增	ladingkuozhanf	𐞩	U+107A9	0	62
+新增	ladingkuozhanf	𐞪	U+107AA	0	62
+新增	ladingkuozhanf	𐞫	U+107AB	0	62
+新增	ladingkuozhanf	𐞬	U+107AC	0	62
+新增	ladingkuozhanf	𐞭	U+107AD	0	62
+新增	ladingkuozhanf	𐞮	U+107AE	0	62
+新增	ladingkuozhanf	𐞯	U+107AF	0	62
+新增	ladingkuozhanf	𐞰	U+107B0	0	62
+新增	ladingkuozhanf	𐞲	U+107B2	0	62
+新增	ladingkuozhanf	𐞳	U+107B3	0	62
+新增	ladingkuozhanf	𐞴	U+107B4	0	62
+新增	ladingkuozhanf	𐞵	U+107B5	0	62
+新增	ladingkuozhanf	𐞶	U+107B6	0	62
+新增	ladingkuozhanf	𐞷	U+107B7	0	62
+新增	ladingkuozhanf	𐞸	U+107B8	0	62
+新增	ladingkuozhanf	𐞹	U+107B9	0	62
+新增	ladingkuozhanf	𐞺	U+107BA	0	62
+新增	ladingkuozhanf	𐞻	U+107BB	0	62
+新增	ladingkuozhanf	𐞼	U+107BC	0	62
+新增	ladingkuozhanf	𐞽	U+107BD	0	62
+新增	ladingkuozhanf	𐞾	U+107BE	0	62
+新增	ladingkuozhanf	𐞿	U+107BF	0	62
+新增	ladingkuozhang	𝼀	U+1DF00	0	188
+新增	ladingkuozhang	𝼁	U+1DF01	0	188
+新增	ladingkuozhang	𝼂	U+1DF02	0	188
+新增	ladingkuozhang	𝼃	U+1DF03	0	188
+新增	ladingkuozhang	𝼄	U+1DF04	0	188
+新增	ladingkuozhang	𝼅	U+1DF05	0	188
+新增	ladingkuozhang	𝼆	U+1DF06	0	188
+新增	ladingkuozhang	𝼇	U+1DF07	0	188
+新增	ladingkuozhang	𝼈	U+1DF08	0	188
+新增	ladingkuozhang	𝼉	U+1DF09	0	188
+新增	ladingkuozhang	𝼊	U+1DF0A	0	188
+新增	ladingkuozhang	𝼋	U+1DF0B	0	188
+新增	ladingkuozhang	𝼌	U+1DF0C	0	188
+新增	ladingkuozhang	𝼍	U+1DF0D	0	188
+新增	ladingkuozhang	𝼎	U+1DF0E	0	188
+新增	ladingkuozhang	𝼏	U+1DF0F	0	188
+新增	ladingkuozhang	𝼐	U+1DF10	0	188
+新增	ladingkuozhang	𝼑	U+1DF11	0	188
+新增	ladingkuozhang	𝼒	U+1DF12	0	188
+新增	ladingkuozhang	𝼓	U+1DF13	0	188
+新增	ladingkuozhang	𝼔	U+1DF14	0	188
+新增	ladingkuozhang	𝼕	U+1DF15	0	188
+新增	ladingkuozhang	𝼖	U+1DF16	0	188
+新增	ladingkuozhang	𝼗	U+1DF17	0	188
+新增	ladingkuozhang	𝼘	U+1DF18	0	188
+新增	ladingkuozhang	𝼙	U+1DF19	0	188
+新增	ladingkuozhang	𝼚	U+1DF1A	0	188
+新增	ladingkuozhang	𝼛	U+1DF1B	0	188
+新增	ladingkuozhang	𝼜	U+1DF1C	0	188
+新增	ladingkuozhang	𝼝	U+1DF1D	0	188
+新增	ladingkuozhang	𝼞	U+1DF1E	0	188
+新增	ladingkuozhang	𝼟	U+1DF1F	0	188
+新增	ladingkuozhang	𝼠	U+1DF20	0	188
+新增	ladingkuozhang	𝼡	U+1DF21	0	188
+新增	ladingkuozhang	𝼢	U+1DF22	0	188
+新增	ladingkuozhang	𝼣	U+1DF23	0	188
+新增	ladingkuozhang	𝼤	U+1DF24	0	188
+新增	ladingkuozhang	𝼥	U+1DF25	0	188
+新增	ladingkuozhang	𝼦	U+1DF26	0	188
+新增	ladingkuozhang	𝼧	U+1DF27	0	188
+新增	ladingkuozhang	𝼨	U+1DF28	0	188
+新增	ladingkuozhang	𝼩	U+1DF29	0	188
+新增	ladingkuozhang	𝼪	U+1DF2A	0	188
+新增	ladingkuozhang	𝼫	U+1DF2B	0	188
+新增	ladingkuozhang	𝼬	U+1DF2C	0	188
+新增	ladingkuozhang	𝼭	U+1DF2D	0	188
+新增	ladingkuozhang	𝼮	U+1DF2E	0	188
+新增	ladingkuozhang	𝼯	U+1DF2F	0	188
+新增	ladingkuozhang	𝼰	U+1DF30	0	188
+新增	ladingkuozhang	𝼱	U+1DF31	0	188
+新增	ladingkuozhang	𝼲	U+1DF32	0	188
+新增	ladingkuozhang	𝼳	U+1DF33	0	188
+新增	ladingkuozhang	𝼴	U+1DF34	0	188
+新增	ladingkuozhang	𝼵	U+1DF35	0	188
+新增	ladingkuozhang	𝼶	U+1DF36	0	188
+新增	ladingkuozhang	𝼷	U+1DF37	0	188
+新增	ladingkuozhang	𝼸	U+1DF38	0	188
+新增	ladingkuozhang	𝼹	U+1DF39	0	188
+新增	ladingkuozhang	𝼺	U+1DF3A	0	188
+新增	ladingkuozhang	𝼻	U+1DF3B	0	188
+新增	ladingkuozhang	𝼼	U+1DF3C	0	188
+新增	ladingkuozhang	𝼽	U+1DF3D	0	188
+新增	ladingkuozhang	𝼾	U+1DF3E	0	188
+新增	ladingkuozhang	𝼿	U+1DF3F	0	188
+新增	ladingkuozhang	𝽀	U+1DF40	0	188
+新增	ladingkuozhang	𝽁	U+1DF41	0	188
+新增	ladingkuozhang	𝽂	U+1DF42	0	188
+新增	ladingkuozhang	𝽃	U+1DF43	0	188
+新增	ladingkuozhang	𝽄	U+1DF44	0	188
+新增	ladingkuozhang	𝽅	U+1DF45	0	188
+新增	ladingkuozhang	𝽆	U+1DF46	0	188
+新增	ladingkuozhang	𝽇	U+1DF47	0	188
+新增	ladingkuozhang	𝽈	U+1DF48	0	188
+新增	ladingkuozhang	𝽉	U+1DF49	0	188
+新增	ladingkuozhang	𝽊	U+1DF4A	0	188
+新增	ladingkuozhang	𝽋	U+1DF4B	0	188
+新增	ladingkuozhang	𝽌	U+1DF4C	0	188
+新增	ladingkuozhang	𝽍	U+1DF4D	0	188
+新增	ladingkuozhang	𝽎	U+1DF4E	0	188
+新增	ladingkuozhang	𝽏	U+1DF4F	0	188
+新增	ladingkuozhang	𝽐	U+1DF50	0	188
+新增	ladingkuozhang	𝽑	U+1DF51	0	188
+新增	ladingkuozhang	𝽒	U+1DF52	0	188
+新增	ladingkuozhang	𝽓	U+1DF53	0	188
+新增	ladingkuozhang	𝽔	U+1DF54	0	188
+新增	ladingkuozhang	𝽕	U+1DF55	0	188
+新增	ladingkuozhang	𝽖	U+1DF56	0	188
+新增	ladingkuozhang	𝽗	U+1DF57	0	188
+新增	ladingkuozhang	𝽘	U+1DF58	0	188
+新增	ladingkuozhang	𝽙	U+1DF59	0	188
+新增	ladingkuozhang	𝽚	U+1DF5A	0	188
+新增	ladingkuozhang	𝽛	U+1DF5B	0	188
+新增	ladingkuozhang	𝽜	U+1DF5C	0	188
+新增	ladingkuozhang	𝽝	U+1DF5D	0	188
+新增	ladingkuozhang	𝽞	U+1DF5E	0	188
+新增	ladingkuozhang	𝽟	U+1DF5F	0	188
+新增	ladingkuozhang	𝽠	U+1DF60	0	188
+新增	ladingkuozhang	𝽡	U+1DF61	0	188
+新增	ladingkuozhang	𝽢	U+1DF62	0	188
+新增	ladingkuozhang	𝽣	U+1DF63	0	188
+新增	ladingkuozhang	𝽤	U+1DF64	0	188
+新增	ladingkuozhang	𝽥	U+1DF65	0	188
+新增	ladingkuozhang	𝽦	U+1DF66	0	188
+新增	ladingkuozhang	𝽧	U+1DF67	0	188
+新增	ladingkuozhang	𝽨	U+1DF68	0	188
+新增	ladingkuozhang	𝽩	U+1DF69	0	188
+新增	ladingkuozhang	𝽪	U+1DF6A	0	188
+新增	ladingkuozhang	𝽫	U+1DF6B	0	188
+新增	ladingkuozhang	𝽬	U+1DF6C	0	188
+新增	ladingkuozhang	𝽭	U+1DF6D	0	188
+新增	ladingkuozhang	𝽮	U+1DF6E	0	188
+新增	ladingkuozhang	𝽯	U+1DF6F	0	188
+新增	ladingkuozhang	𝽰	U+1DF70	0	188
+新增	ladingkuozhang	𝽱	U+1DF71	0	188
+新增	ladingkuozhang	𝽲	U+1DF72	0	188
+新增	ladingkuozhang	𝽳	U+1DF73	0	188
+新增	ladingkuozhang	𝽴	U+1DF74	0	188
+新增	ladingkuozhang	𝽵	U+1DF75	0	188
+新增	ladingkuozhang	𝽶	U+1DF76	0	188
+新增	ladingkuozhang	𝽷	U+1DF77	0	188
+新增	ladingkuozhang	𝽸	U+1DF78	0	188
+新增	ladingkuozhang	𝽹	U+1DF79	0	188
+新增	ladingkuozhang	𝽺	U+1DF7A	0	188
+新增	ladingkuozhang	𝽻	U+1DF7B	0	188
+新增	ladingkuozhang	𝽼	U+1DF7C	0	188
+新增	ladingkuozhang	𝽽	U+1DF7D	0	188
+新增	ladingkuozhang	𝽾	U+1DF7E	0	188
+新增	ladingkuozhang	𝽿	U+1DF7F	0	188
+新增	ladingkuozhang	𝾀	U+1DF80	0	188
+新增	ladingkuozhang	𝾁	U+1DF81	0	188
+新增	ladingkuozhang	𝾐	U+1DF90	0	188
+新增	ladingkuozhang	𝾑	U+1DF91	0	188
+新增	ladingkuozhang	𝾒	U+1DF92	0	188
+新增	ladingkuozhang	𝾓	U+1DF93	0	188
+新增	ladingkuozhang	𝾔	U+1DF94	0	188
+新增	ladingkuozhang	𝾕	U+1DF95	0	188
+新增	ladingkuozhang	𝾖	U+1DF96	0	188
+新增	ladingkuozhang	𝿍	U+1DFCD	0	188
+新增	ladingkuozhang	𝿎	U+1DFCE	0	188
+新增	ladingkuozhang	𝿏	U+1DFCF	0	188
+新增	ladingkuozhang	𝿐	U+1DFD0	0	188
+新增	ladingkuozhang	𝿑	U+1DFD1	0	188
+新增	ladingkuozhang	𝿒	U+1DFD2	0	188
+新增	ladingkuozhang	𝿓	U+1DFD3	0	188
+新增	ladingkuozhang	𝿔	U+1DFD4	0	188
+新增	ladingkuozhang	𝿕	U+1DFD5	0	188
+新增	ladingkuozhang	𝿖	U+1DFD6	0	188
+新增	ladingkuozhang	𝿗	U+1DFD7	0	188
+新增	ladingkuozhang	𝿘	U+1DFD8	0	188
+新增	ladingkuozhang	𝿙	U+1DFD9	0	188
+新增	ladingkuozhang	𝿚	U+1DFDA	0	188
+新增	ladingkuozhang	𝿛	U+1DFDB	0	188
+新增	ladingkuozhang	𝿜	U+1DFDC	0	188
+新增	ladingkuozhang	𝿝	U+1DFDD	0	188
+新增	ladingkuozhang	𝿞	U+1DFDE	0	188
+新增	ladingkuozhang	𝿟	U+1DFDF	0	188
+新增	ladingkuozhang	𝿠	U+1DFE0	0	188
+新增	ladingkuozhang	𝿡	U+1DFE1	0	188
+新增	ladingkuozhang	𝿢	U+1DFE2	0	188
+新增	ladingkuozhang	𝿣	U+1DFE3	0	188
+新增	ladingkuozhang	𝿤	U+1DFE4	0	188
+新增	ladingkuozhang	𝿥	U+1DFE5	0	188
+新增	ladingkuozhang	𝿦	U+1DFE6	0	188
+新增	ladingkuozhang	𝿧	U+1DFE7	0	188
+新增	ladingkuozhang	𝿨	U+1DFE8	0	188
+新增	ladingkuozhang	𝿩	U+1DFE9	0	188
+新增	ladingkuozhang	𝿪	U+1DFEA	0	188
+新增	ladingkuozhang	𝿫	U+1DFEB	0	188
+新增	ladingkuozhang	𝿬	U+1DFEC	0	188
+新增	ladingkuozhang	𝿭	U+1DFED	0	188
+新增	ladingkuozhang	𝿮	U+1DFEE	0	188
+新增	ladingkuozhang	𝿯	U+1DFEF	0	188
+新增	ladingkuozhang	𝿰	U+1DFF0	0	188
+新增	ladingkuozhang	𝿱	U+1DFF1	0	188
+新增	ladingkuozhang	𝿲	U+1DFF2	0	188
+新增	ladingkuozhang	𝿳	U+1DFF3	0	188
+新增	ladingkuozhang	𝿴	U+1DFF4	0	188
+新增	ladingkuozhang	𝿵	U+1DFF5	0	188
+新增	ladingkuozhang	𝿶	U+1DFF6	0	188
+新增	ladingkuozhang	𝿷	U+1DFF7	0	188
+新增	ladingkuozhang	𝿸	U+1DFF8	0	188
+新增	ladingkuozhang	𝿹	U+1DFF9	0	188
+新增	ladingkuozhang	𝿺	U+1DFFA	0	188
+新增	ladingkuozhang	𝿻	U+1DFFB	0	188
+新增	ladingkuozhang	𝿼	U+1DFFC	0	188
+新增	ladingkuozhang	𝿽	U+1DFFD	0	188
+新增	ladingkuozhang	𝿾	U+1DFFE	0	188
+新增	ladingkuozhang	𝿿	U+1DFFF	0	188
+新增	ladingkuozhanzimu	Ⱡ	U+2C60	654	1201
+新增	ladingkuozhanzimu	ⱡ	U+2C61	654	1201
+新增	ladingkuozhanzimu	Ɫ	U+2C62	654	1201
+新增	ladingkuozhanzimu	Ᵽ	U+2C63	654	1201
+新增	ladingkuozhanzimu	Ɽ	U+2C64	654	1201
+新增	ladingkuozhanzimu	ⱥ	U+2C65	654	1201
+新增	ladingkuozhanzimu	ⱦ	U+2C66	654	1201
+新增	ladingkuozhanzimu	Ⱨ	U+2C67	654	1201
+新增	ladingkuozhanzimu	ⱨ	U+2C68	654	1201
+新增	ladingkuozhanzimu	Ⱪ	U+2C69	654	1201
+新增	ladingkuozhanzimu	ⱪ	U+2C6A	654	1201
+新增	ladingkuozhanzimu	Ⱬ	U+2C6B	654	1201
+新增	ladingkuozhanzimu	ⱬ	U+2C6C	654	1201
+新增	ladingkuozhanzimu	Ɑ	U+2C6D	654	1201
+新增	ladingkuozhanzimu	Ɱ	U+2C6E	654	1201
+新增	ladingkuozhanzimu	Ɐ	U+2C6F	654	1201
+新增	ladingkuozhanzimu	Ɒ	U+2C70	654	1201
+新增	ladingkuozhanzimu	ⱱ	U+2C71	654	1201
+新增	ladingkuozhanzimu	Ⱳ	U+2C72	654	1201
+新增	ladingkuozhanzimu	ⱳ	U+2C73	654	1201
+新增	ladingkuozhanzimu	ⱴ	U+2C74	654	1201
+新增	ladingkuozhanzimu	Ⱶ	U+2C75	654	1201
+新增	ladingkuozhanzimu	ⱶ	U+2C76	654	1201
+新增	ladingkuozhanzimu	ⱷ	U+2C77	654	1201
+新增	ladingkuozhanzimu	ⱸ	U+2C78	654	1201
+新增	ladingkuozhanzimu	ⱹ	U+2C79	654	1201
+新增	ladingkuozhanzimu	ⱺ	U+2C7A	654	1201
+新增	ladingkuozhanzimu	ⱻ	U+2C7B	654	1201
+新增	ladingkuozhanzimu	Ȿ	U+2C7E	654	1201
+新增	ladingkuozhanzimu	Ɀ	U+2C7F	654	1201
+新增	ladingkuozhanzimu	꜠	U+A720	654	1201
+新增	ladingkuozhanzimu	꜡	U+A721	654	1201
+新增	ladingkuozhanzimu	Ꜣ	U+A722	654	1201
+新增	ladingkuozhanzimu	ꜣ	U+A723	654	1201
+新增	ladingkuozhanzimu	Ꜥ	U+A724	654	1201
+新增	ladingkuozhanzimu	ꜥ	U+A725	654	1201
+新增	ladingkuozhanzimu	Ꜧ	U+A726	654	1201
+新增	ladingkuozhanzimu	ꜧ	U+A727	654	1201
+新增	ladingkuozhanzimu	Ꜩ	U+A728	654	1201
+新增	ladingkuozhanzimu	ꜩ	U+A729	654	1201
+新增	ladingkuozhanzimu	Ꜫ	U+A72A	654	1201
+新增	ladingkuozhanzimu	ꜫ	U+A72B	654	1201
+新增	ladingkuozhanzimu	Ꜭ	U+A72C	654	1201
+新增	ladingkuozhanzimu	ꜭ	U+A72D	654	1201
+新增	ladingkuozhanzimu	Ꜯ	U+A72E	654	1201
+新增	ladingkuozhanzimu	ꜯ	U+A72F	654	1201
+新增	ladingkuozhanzimu	ꜰ	U+A730	654	1201
+新增	ladingkuozhanzimu	ꜱ	U+A731	654	1201
+新增	ladingkuozhanzimu	Ꜳ	U+A732	654	1201
+新增	ladingkuozhanzimu	ꜳ	U+A733	654	1201
+新增	ladingkuozhanzimu	Ꜵ	U+A734	654	1201
+新增	ladingkuozhanzimu	ꜵ	U+A735	654	1201
+新增	ladingkuozhanzimu	Ꜷ	U+A736	654	1201
+新增	ladingkuozhanzimu	ꜷ	U+A737	654	1201
+新增	ladingkuozhanzimu	Ꜹ	U+A738	654	1201
+新增	ladingkuozhanzimu	ꜹ	U+A739	654	1201
+新增	ladingkuozhanzimu	Ꜻ	U+A73A	654	1201
+新增	ladingkuozhanzimu	ꜻ	U+A73B	654	1201
+新增	ladingkuozhanzimu	Ꜽ	U+A73C	654	1201
+新增	ladingkuozhanzimu	ꜽ	U+A73D	654	1201
+新增	ladingkuozhanzimu	Ꜿ	U+A73E	654	1201
+新增	ladingkuozhanzimu	ꜿ	U+A73F	654	1201
+新增	ladingkuozhanzimu	Ꝁ	U+A740	654	1201
+新增	ladingkuozhanzimu	ꝁ	U+A741	654	1201
+新增	ladingkuozhanzimu	Ꝃ	U+A742	654	1201
+新增	ladingkuozhanzimu	ꝃ	U+A743	654	1201
+新增	ladingkuozhanzimu	Ꝅ	U+A744	654	1201
+新增	ladingkuozhanzimu	ꝅ	U+A745	654	1201
+新增	ladingkuozhanzimu	Ꝇ	U+A746	654	1201
+新增	ladingkuozhanzimu	ꝇ	U+A747	654	1201
+新增	ladingkuozhanzimu	Ꝉ	U+A748	654	1201
+新增	ladingkuozhanzimu	ꝉ	U+A749	654	1201
+新增	ladingkuozhanzimu	Ꝋ	U+A74A	654	1201
+新增	ladingkuozhanzimu	ꝋ	U+A74B	654	1201
+新增	ladingkuozhanzimu	Ꝍ	U+A74C	654	1201
+新增	ladingkuozhanzimu	ꝍ	U+A74D	654	1201
+新增	ladingkuozhanzimu	Ꝏ	U+A74E	654	1201
+新增	ladingkuozhanzimu	ꝏ	U+A74F	654	1201
+新增	ladingkuozhanzimu	Ꝑ	U+A750	654	1201
+新增	ladingkuozhanzimu	ꝑ	U+A751	654	1201
+新增	ladingkuozhanzimu	Ꝓ	U+A752	654	1201
+新增	ladingkuozhanzimu	ꝓ	U+A753	654	1201
+新增	ladingkuozhanzimu	Ꝕ	U+A754	654	1201
+新增	ladingkuozhanzimu	ꝕ	U+A755	654	1201
+新增	ladingkuozhanzimu	Ꝗ	U+A756	654	1201
+新增	ladingkuozhanzimu	ꝗ	U+A757	654	1201
+新增	ladingkuozhanzimu	Ꝙ	U+A758	654	1201
+新增	ladingkuozhanzimu	ꝙ	U+A759	654	1201
+新增	ladingkuozhanzimu	Ꝛ	U+A75A	654	1201
+新增	ladingkuozhanzimu	ꝛ	U+A75B	654	1201
+新增	ladingkuozhanzimu	Ꝝ	U+A75C	654	1201
+新增	ladingkuozhanzimu	ꝝ	U+A75D	654	1201
+新增	ladingkuozhanzimu	Ꝟ	U+A75E	654	1201
+新增	ladingkuozhanzimu	ꝟ	U+A75F	654	1201
+新增	ladingkuozhanzimu	Ꝡ	U+A760	654	1201
+新增	ladingkuozhanzimu	ꝡ	U+A761	654	1201
+新增	ladingkuozhanzimu	Ꝣ	U+A762	654	1201
+新增	ladingkuozhanzimu	ꝣ	U+A763	654	1201
+新增	ladingkuozhanzimu	Ꝥ	U+A764	654	1201
+新增	ladingkuozhanzimu	ꝥ	U+A765	654	1201
+新增	ladingkuozhanzimu	Ꝧ	U+A766	654	1201
+新增	ladingkuozhanzimu	ꝧ	U+A767	654	1201
+新增	ladingkuozhanzimu	Ꝩ	U+A768	654	1201
+新增	ladingkuozhanzimu	ꝩ	U+A769	654	1201
+新增	ladingkuozhanzimu	Ꝫ	U+A76A	654	1201
+新增	ladingkuozhanzimu	ꝫ	U+A76B	654	1201
+新增	ladingkuozhanzimu	Ꝭ	U+A76C	654	1201
+新增	ladingkuozhanzimu	ꝭ	U+A76D	654	1201
+新增	ladingkuozhanzimu	Ꝯ	U+A76E	654	1201
+新增	ladingkuozhanzimu	ꝯ	U+A76F	654	1201
+新增	ladingkuozhanzimu	ꝰ	U+A770	654	1201
+新增	ladingkuozhanzimu	ꝱ	U+A771	654	1201
+新增	ladingkuozhanzimu	ꝲ	U+A772	654	1201
+新增	ladingkuozhanzimu	ꝳ	U+A773	654	1201
+新增	ladingkuozhanzimu	ꝴ	U+A774	654	1201
+新增	ladingkuozhanzimu	ꝵ	U+A775	654	1201
+新增	ladingkuozhanzimu	ꝶ	U+A776	654	1201
+新增	ladingkuozhanzimu	ꝷ	U+A777	654	1201
+新增	ladingkuozhanzimu	ꝸ	U+A778	654	1201
+新增	ladingkuozhanzimu	Ꝺ	U+A779	654	1201
+新增	ladingkuozhanzimu	ꝺ	U+A77A	654	1201
+新增	ladingkuozhanzimu	Ꝼ	U+A77B	654	1201
+新增	ladingkuozhanzimu	ꝼ	U+A77C	654	1201
+新增	ladingkuozhanzimu	Ᵹ	U+A77D	654	1201
+新增	ladingkuozhanzimu	Ꝿ	U+A77E	654	1201
+新增	ladingkuozhanzimu	ꝿ	U+A77F	654	1201
+新增	ladingkuozhanzimu	Ꞁ	U+A780	654	1201
+新增	ladingkuozhanzimu	ꞁ	U+A781	654	1201
+新增	ladingkuozhanzimu	Ꞃ	U+A782	654	1201
+新增	ladingkuozhanzimu	ꞃ	U+A783	654	1201
+新增	ladingkuozhanzimu	Ꞅ	U+A784	654	1201
+新增	ladingkuozhanzimu	ꞅ	U+A785	654	1201
+新增	ladingkuozhanzimu	Ꞇ	U+A786	654	1201
+新增	ladingkuozhanzimu	ꞇ	U+A787	654	1201
+新增	ladingkuozhanzimu	ꞈ	U+A788	654	1201
+新增	ladingkuozhanzimu	꞉	U+A789	654	1201
+新增	ladingkuozhanzimu	꞊	U+A78A	654	1201
+新增	ladingkuozhanzimu	Ꞌ	U+A78B	654	1201
+新增	ladingkuozhanzimu	ꞌ	U+A78C	654	1201
+新增	ladingkuozhanzimu	Ɥ	U+A78D	654	1201
+新增	ladingkuozhanzimu	ꞎ	U+A78E	654	1201
+新增	ladingkuozhanzimu	ꞏ	U+A78F	654	1201
+新增	ladingkuozhanzimu	Ꞑ	U+A790	654	1201
+新增	ladingkuozhanzimu	ꞑ	U+A791	654	1201
+新增	ladingkuozhanzimu	Ꞓ	U+A792	654	1201
+新增	ladingkuozhanzimu	ꞓ	U+A793	654	1201
+新增	ladingkuozhanzimu	ꞔ	U+A794	654	1201
+新增	ladingkuozhanzimu	ꞕ	U+A795	654	1201
+新增	ladingkuozhanzimu	Ꞗ	U+A796	654	1201
+新增	ladingkuozhanzimu	ꞗ	U+A797	654	1201
+新增	ladingkuozhanzimu	Ꞙ	U+A798	654	1201
+新增	ladingkuozhanzimu	ꞙ	U+A799	654	1201
+新增	ladingkuozhanzimu	Ꞛ	U+A79A	654	1201
+新增	ladingkuozhanzimu	ꞛ	U+A79B	654	1201
+新增	ladingkuozhanzimu	Ꞝ	U+A79C	654	1201
+新增	ladingkuozhanzimu	ꞝ	U+A79D	654	1201
+新增	ladingkuozhanzimu	Ꞟ	U+A79E	654	1201
+新增	ladingkuozhanzimu	ꞟ	U+A79F	654	1201
+新增	ladingkuozhanzimu	Ꞡ	U+A7A0	654	1201
+新增	ladingkuozhanzimu	ꞡ	U+A7A1	654	1201
+新增	ladingkuozhanzimu	Ꞣ	U+A7A2	654	1201
+新增	ladingkuozhanzimu	ꞣ	U+A7A3	654	1201
+新增	ladingkuozhanzimu	Ꞥ	U+A7A4	654	1201
+新增	ladingkuozhanzimu	ꞥ	U+A7A5	654	1201
+新增	ladingkuozhanzimu	Ꞧ	U+A7A6	654	1201
+新增	ladingkuozhanzimu	ꞧ	U+A7A7	654	1201
+新增	ladingkuozhanzimu	Ꞩ	U+A7A8	654	1201
+新增	ladingkuozhanzimu	ꞩ	U+A7A9	654	1201
+新增	ladingkuozhanzimu	Ɦ	U+A7AA	654	1201
+新增	ladingkuozhanzimu	Ɜ	U+A7AB	654	1201
+新增	ladingkuozhanzimu	Ɡ	U+A7AC	654	1201
+新增	ladingkuozhanzimu	Ɬ	U+A7AD	654	1201
+新增	ladingkuozhanzimu	Ɪ	U+A7AE	654	1201
+新增	ladingkuozhanzimu	ꞯ	U+A7AF	654	1201
+新增	ladingkuozhanzimu	Ʞ	U+A7B0	654	1201
+新增	ladingkuozhanzimu	Ʇ	U+A7B1	654	1201
+新增	ladingkuozhanzimu	Ʝ	U+A7B2	654	1201
+新增	ladingkuozhanzimu	Ꭓ	U+A7B3	654	1201
+新增	ladingkuozhanzimu	Ꞵ	U+A7B4	654	1201
+新增	ladingkuozhanzimu	ꞵ	U+A7B5	654	1201
+新增	ladingkuozhanzimu	Ꞷ	U+A7B6	654	1201
+新增	ladingkuozhanzimu	ꞷ	U+A7B7	654	1201
+新增	ladingkuozhanzimu	Ꞹ	U+A7B8	654	1201
+新增	ladingkuozhanzimu	ꞹ	U+A7B9	654	1201
+新增	ladingkuozhanzimu	Ꞻ	U+A7BA	654	1201
+新增	ladingkuozhanzimu	ꞻ	U+A7BB	654	1201
+新增	ladingkuozhanzimu	Ꞽ	U+A7BC	654	1201
+新增	ladingkuozhanzimu	ꞽ	U+A7BD	654	1201
+新增	ladingkuozhanzimu	Ꞿ	U+A7BE	654	1201
+新增	ladingkuozhanzimu	ꞿ	U+A7BF	654	1201
+新增	ladingkuozhanzimu	Ꟁ	U+A7C0	654	1201
+新增	ladingkuozhanzimu	ꟁ	U+A7C1	654	1201
+新增	ladingkuozhanzimu	Ꟃ	U+A7C2	654	1201
+新增	ladingkuozhanzimu	ꟃ	U+A7C3	654	1201
+新增	ladingkuozhanzimu	Ꞔ	U+A7C4	654	1201
+新增	ladingkuozhanzimu	Ʂ	U+A7C5	654	1201
+新增	ladingkuozhanzimu	Ᶎ	U+A7C6	654	1201
+新增	ladingkuozhanzimu	Ꟈ	U+A7C7	654	1201
+新增	ladingkuozhanzimu	ꟈ	U+A7C8	654	1201
+新增	ladingkuozhanzimu	Ꟊ	U+A7C9	654	1201
+新增	ladingkuozhanzimu	ꟊ	U+A7CA	654	1201
+新增	ladingkuozhanzimu	Ɤ	U+A7CB	654	1201
+新增	ladingkuozhanzimu	Ꟍ	U+A7CC	654	1201
+新增	ladingkuozhanzimu	ꟍ	U+A7CD	654	1201
+新增	ladingkuozhanzimu	꟎	U+A7CE	654	1201
+新增	ladingkuozhanzimu	꟏	U+A7CF	654	1201
+新增	ladingkuozhanzimu	Ꟑ	U+A7D0	654	1201
+新增	ladingkuozhanzimu	ꟑ	U+A7D1	654	1201
+新增	ladingkuozhanzimu	꟒	U+A7D2	654	1201
+新增	ladingkuozhanzimu	ꟓ	U+A7D3	654	1201
+新增	ladingkuozhanzimu	꟔	U+A7D4	654	1201
+新增	ladingkuozhanzimu	ꟕ	U+A7D5	654	1201
+新增	ladingkuozhanzimu	Ꟗ	U+A7D6	654	1201
+新增	ladingkuozhanzimu	ꟗ	U+A7D7	654	1201
+新增	ladingkuozhanzimu	Ꟙ	U+A7D8	654	1201
+新增	ladingkuozhanzimu	ꟙ	U+A7D9	654	1201
+新增	ladingkuozhanzimu	Ꟛ	U+A7DA	654	1201
+新增	ladingkuozhanzimu	ꟛ	U+A7DB	654	1201
+新增	ladingkuozhanzimu	Ƛ	U+A7DC	654	1201
+新增	ladingkuozhanzimu	꟝	U+A7DD	654	1201
+新增	ladingkuozhanzimu	꟢	U+A7E2	654	1201
+新增	ladingkuozhanzimu	꟱	U+A7F1	654	1201
+新增	ladingkuozhanzimu	ꟲ	U+A7F2	654	1201
+新增	ladingkuozhanzimu	ꟳ	U+A7F3	654	1201
+新增	ladingkuozhanzimu	ꟴ	U+A7F4	654	1201
+新增	ladingkuozhanzimu	Ꟶ	U+A7F5	654	1201
+新增	ladingkuozhanzimu	ꟶ	U+A7F6	654	1201
+新增	ladingkuozhanzimu	ꟷ	U+A7F7	654	1201
+新增	ladingkuozhanzimu	ꟸ	U+A7F8	654	1201
+新增	ladingkuozhanzimu	ꟹ	U+A7F9	654	1201
+新增	ladingkuozhanzimu	ꟺ	U+A7FA	654	1201
+新增	ladingkuozhanzimu	ꟻ	U+A7FB	654	1201
+新增	ladingkuozhanzimu	ꟼ	U+A7FC	654	1201
+新增	ladingkuozhanzimu	ꟽ	U+A7FD	654	1201
+新增	ladingkuozhanzimu	ꟾ	U+A7FE	654	1201
+新增	ladingkuozhanzimu	ꟿ	U+A7FF	654	1201
+新增	ladingkuozhanzimu	ꬰ	U+AB30	654	1201
+新增	ladingkuozhanzimu	ꬱ	U+AB31	654	1201
+新增	ladingkuozhanzimu	ꬲ	U+AB32	654	1201
+新增	ladingkuozhanzimu	ꬳ	U+AB33	654	1201
+新增	ladingkuozhanzimu	ꬴ	U+AB34	654	1201
+新增	ladingkuozhanzimu	ꬵ	U+AB35	654	1201
+新增	ladingkuozhanzimu	ꬶ	U+AB36	654	1201
+新增	ladingkuozhanzimu	ꬷ	U+AB37	654	1201
+新增	ladingkuozhanzimu	ꬸ	U+AB38	654	1201
+新增	ladingkuozhanzimu	ꬹ	U+AB39	654	1201
+新增	ladingkuozhanzimu	ꬺ	U+AB3A	654	1201
+新增	ladingkuozhanzimu	ꬻ	U+AB3B	654	1201
+新增	ladingkuozhanzimu	ꬼ	U+AB3C	654	1201
+新增	ladingkuozhanzimu	ꬽ	U+AB3D	654	1201
+新增	ladingkuozhanzimu	ꬾ	U+AB3E	654	1201
+新增	ladingkuozhanzimu	ꬿ	U+AB3F	654	1201
+新增	ladingkuozhanzimu	ꭀ	U+AB40	654	1201
+新增	ladingkuozhanzimu	ꭁ	U+AB41	654	1201
+新增	ladingkuozhanzimu	ꭂ	U+AB42	654	1201
+新增	ladingkuozhanzimu	ꭃ	U+AB43	654	1201
+新增	ladingkuozhanzimu	ꭄ	U+AB44	654	1201
+新增	ladingkuozhanzimu	ꭅ	U+AB45	654	1201
+新增	ladingkuozhanzimu	ꭆ	U+AB46	654	1201
+新增	ladingkuozhanzimu	ꭇ	U+AB47	654	1201
+新增	ladingkuozhanzimu	ꭈ	U+AB48	654	1201
+新增	ladingkuozhanzimu	ꭉ	U+AB49	654	1201
+新增	ladingkuozhanzimu	ꭊ	U+AB4A	654	1201
+新增	ladingkuozhanzimu	ꭋ	U+AB4B	654	1201
+新增	ladingkuozhanzimu	ꭌ	U+AB4C	654	1201
+新增	ladingkuozhanzimu	ꭍ	U+AB4D	654	1201
+新增	ladingkuozhanzimu	ꭎ	U+AB4E	654	1201
+新增	ladingkuozhanzimu	ꭏ	U+AB4F	654	1201
+新增	ladingkuozhanzimu	ꭐ	U+AB50	654	1201
+新增	ladingkuozhanzimu	ꭑ	U+AB51	654	1201
+新增	ladingkuozhanzimu	ꭒ	U+AB52	654	1201
+新增	ladingkuozhanzimu	ꭓ	U+AB53	654	1201
+新增	ladingkuozhanzimu	ꭔ	U+AB54	654	1201
+新增	ladingkuozhanzimu	ꭕ	U+AB55	654	1201
+新增	ladingkuozhanzimu	ꭖ	U+AB56	654	1201
+新增	ladingkuozhanzimu	ꭗ	U+AB57	654	1201
+新增	ladingkuozhanzimu	ꭘ	U+AB58	654	1201
+新增	ladingkuozhanzimu	ꭙ	U+AB59	654	1201
+新增	ladingkuozhanzimu	ꭚ	U+AB5A	654	1201
+新增	ladingkuozhanzimu	꭛	U+AB5B	654	1201
+新增	ladingkuozhanzimu	ꭜ	U+AB5C	654	1201
+新增	ladingkuozhanzimu	ꭝ	U+AB5D	654	1201
+新增	ladingkuozhanzimu	ꭞ	U+AB5E	654	1201
+新增	ladingkuozhanzimu	ꭟ	U+AB5F	654	1201
+新增	ladingkuozhanzimu	ꭠ	U+AB60	654	1201
+新增	ladingkuozhanzimu	ꭡ	U+AB61	654	1201
+新增	ladingkuozhanzimu	ꭢ	U+AB62	654	1201
+新增	ladingkuozhanzimu	ꭣ	U+AB63	654	1201
+新增	ladingkuozhanzimu	ꭤ	U+AB64	654	1201
+新增	ladingkuozhanzimu	ꭥ	U+AB65	654	1201
+新增	ladingkuozhanzimu	ꭦ	U+AB66	654	1201
+新增	ladingkuozhanzimu	ꭧ	U+AB67	654	1201
+新增	ladingkuozhanzimu	ꭨ	U+AB68	654	1201
+新增	ladingkuozhanzimu	ꭩ	U+AB69	654	1201
+新增	ladingkuozhanzimu	꭪	U+AB6A	654	1201
+新增	ladingkuozhanzimu	꭫	U+AB6B	654	1201
+新增	ladingkuozhanzimu	꭬	U+AB6C	654	1201
+新增	ladingkuozhanzimu	꭭	U+AB6D	654	1201
+新增	ladingkuozhanzimu	𐞀	U+10780	654	1201
+新增	ladingkuozhanzimu	𐞁	U+10781	654	1201
+新增	ladingkuozhanzimu	𐞂	U+10782	654	1201
+新增	ladingkuozhanzimu	𐞃	U+10783	654	1201
+新增	ladingkuozhanzimu	𐞄	U+10784	654	1201
+新增	ladingkuozhanzimu	𐞅	U+10785	654	1201
+新增	ladingkuozhanzimu	𐞇	U+10787	654	1201
+新增	ladingkuozhanzimu	𐞈	U+10788	654	1201
+新增	ladingkuozhanzimu	𐞉	U+10789	654	1201
+新增	ladingkuozhanzimu	𐞊	U+1078A	654	1201
+新增	ladingkuozhanzimu	𐞋	U+1078B	654	1201
+新增	ladingkuozhanzimu	𐞌	U+1078C	654	1201
+新增	ladingkuozhanzimu	𐞍	U+1078D	654	1201
+新增	ladingkuozhanzimu	𐞎	U+1078E	654	1201
+新增	ladingkuozhanzimu	𐞏	U+1078F	654	1201
+新增	ladingkuozhanzimu	𐞐	U+10790	654	1201
+新增	ladingkuozhanzimu	𐞑	U+10791	654	1201
+新增	ladingkuozhanzimu	𐞒	U+10792	654	1201
+新增	ladingkuozhanzimu	𐞓	U+10793	654	1201
+新增	ladingkuozhanzimu	𐞔	U+10794	654	1201
+新增	ladingkuozhanzimu	𐞕	U+10795	654	1201
+新增	ladingkuozhanzimu	𐞖	U+10796	654	1201
+新增	ladingkuozhanzimu	𐞗	U+10797	654	1201
+新增	ladingkuozhanzimu	𐞘	U+10798	654	1201
+新增	ladingkuozhanzimu	𐞙	U+10799	654	1201
+新增	ladingkuozhanzimu	𐞚	U+1079A	654	1201
+新增	ladingkuozhanzimu	𐞛	U+1079B	654	1201
+新增	ladingkuozhanzimu	𐞜	U+1079C	654	1201
+新增	ladingkuozhanzimu	𐞝	U+1079D	654	1201
+新增	ladingkuozhanzimu	𐞞	U+1079E	654	1201
+新增	ladingkuozhanzimu	𐞟	U+1079F	654	1201
+新增	ladingkuozhanzimu	𐞠	U+107A0	654	1201
+新增	ladingkuozhanzimu	𐞡	U+107A1	654	1201
+新增	ladingkuozhanzimu	𐞢	U+107A2	654	1201
+新增	ladingkuozhanzimu	𐞣	U+107A3	654	1201
+新增	ladingkuozhanzimu	𐞤	U+107A4	654	1201
+新增	ladingkuozhanzimu	𐞦	U+107A6	654	1201
+新增	ladingkuozhanzimu	𐞧	U+107A7	654	1201
+新增	ladingkuozhanzimu	𐞨	U+107A8	654	1201
+新增	ladingkuozhanzimu	𐞩	U+107A9	654	1201
+新增	ladingkuozhanzimu	𐞪	U+107AA	654	1201
+新增	ladingkuozhanzimu	𐞫	U+107AB	654	1201
+新增	ladingkuozhanzimu	𐞬	U+107AC	654	1201
+新增	ladingkuozhanzimu	𐞭	U+107AD	654	1201
+新增	ladingkuozhanzimu	𐞮	U+107AE	654	1201
+新增	ladingkuozhanzimu	𐞯	U+107AF	654	1201
+新增	ladingkuozhanzimu	𐞰	U+107B0	654	1201
+新增	ladingkuozhanzimu	𐞲	U+107B2	654	1201
+新增	ladingkuozhanzimu	𐞳	U+107B3	654	1201
+新增	ladingkuozhanzimu	𐞴	U+107B4	654	1201
+新增	ladingkuozhanzimu	𐞵	U+107B5	654	1201
+新增	ladingkuozhanzimu	𐞶	U+107B6	654	1201
+新增	ladingkuozhanzimu	𐞷	U+107B7	654	1201
+新增	ladingkuozhanzimu	𐞸	U+107B8	654	1201
+新增	ladingkuozhanzimu	𐞹	U+107B9	654	1201
+新增	ladingkuozhanzimu	𐞺	U+107BA	654	1201
+新增	ladingkuozhanzimu	𐞻	U+107BB	654	1201
+新增	ladingkuozhanzimu	𐞼	U+107BC	654	1201
+新增	ladingkuozhanzimu	𐞽	U+107BD	654	1201
+新增	ladingkuozhanzimu	𐞾	U+107BE	654	1201
+新增	ladingkuozhanzimu	𐞿	U+107BF	654	1201
+新增	ladingkuozhanzimu	𝼀	U+1DF00	654	1201
+新增	ladingkuozhanzimu	𝼁	U+1DF01	654	1201
+新增	ladingkuozhanzimu	𝼂	U+1DF02	654	1201
+新增	ladingkuozhanzimu	𝼃	U+1DF03	654	1201
+新增	ladingkuozhanzimu	𝼄	U+1DF04	654	1201
+新增	ladingkuozhanzimu	𝼅	U+1DF05	654	1201
+新增	ladingkuozhanzimu	𝼆	U+1DF06	654	1201
+新增	ladingkuozhanzimu	𝼇	U+1DF07	654	1201
+新增	ladingkuozhanzimu	𝼈	U+1DF08	654	1201
+新增	ladingkuozhanzimu	𝼉	U+1DF09	654	1201
+新增	ladingkuozhanzimu	𝼊	U+1DF0A	654	1201
+新增	ladingkuozhanzimu	𝼋	U+1DF0B	654	1201
+新增	ladingkuozhanzimu	𝼌	U+1DF0C	654	1201
+新增	ladingkuozhanzimu	𝼍	U+1DF0D	654	1201
+新增	ladingkuozhanzimu	𝼎	U+1DF0E	654	1201
+新增	ladingkuozhanzimu	𝼏	U+1DF0F	654	1201
+新增	ladingkuozhanzimu	𝼐	U+1DF10	654	1201
+新增	ladingkuozhanzimu	𝼑	U+1DF11	654	1201
+新增	ladingkuozhanzimu	𝼒	U+1DF12	654	1201
+新增	ladingkuozhanzimu	𝼓	U+1DF13	654	1201
+新增	ladingkuozhanzimu	𝼔	U+1DF14	654	1201
+新增	ladingkuozhanzimu	𝼕	U+1DF15	654	1201
+新增	ladingkuozhanzimu	𝼖	U+1DF16	654	1201
+新增	ladingkuozhanzimu	𝼗	U+1DF17	654	1201
+新增	ladingkuozhanzimu	𝼘	U+1DF18	654	1201
+新增	ladingkuozhanzimu	𝼙	U+1DF19	654	1201
+新增	ladingkuozhanzimu	𝼚	U+1DF1A	654	1201
+新增	ladingkuozhanzimu	𝼛	U+1DF1B	654	1201
+新增	ladingkuozhanzimu	𝼜	U+1DF1C	654	1201
+新增	ladingkuozhanzimu	𝼝	U+1DF1D	654	1201
+新增	ladingkuozhanzimu	𝼞	U+1DF1E	654	1201
+新增	ladingkuozhanzimu	𝼟	U+1DF1F	654	1201
+新增	ladingkuozhanzimu	𝼠	U+1DF20	654	1201
+新增	ladingkuozhanzimu	𝼡	U+1DF21	654	1201
+新增	ladingkuozhanzimu	𝼢	U+1DF22	654	1201
+新增	ladingkuozhanzimu	𝼣	U+1DF23	654	1201
+新增	ladingkuozhanzimu	𝼤	U+1DF24	654	1201
+新增	ladingkuozhanzimu	𝼥	U+1DF25	654	1201
+新增	ladingkuozhanzimu	𝼦	U+1DF26	654	1201
+新增	ladingkuozhanzimu	𝼧	U+1DF27	654	1201
+新增	ladingkuozhanzimu	𝼨	U+1DF28	654	1201
+新增	ladingkuozhanzimu	𝼩	U+1DF29	654	1201
+新增	ladingkuozhanzimu	𝼪	U+1DF2A	654	1201
+新增	ladingkuozhanzimu	𝼫	U+1DF2B	654	1201
+新增	ladingkuozhanzimu	𝼬	U+1DF2C	654	1201
+新增	ladingkuozhanzimu	𝼭	U+1DF2D	654	1201
+新增	ladingkuozhanzimu	𝼮	U+1DF2E	654	1201
+新增	ladingkuozhanzimu	𝼯	U+1DF2F	654	1201
+新增	ladingkuozhanzimu	𝼰	U+1DF30	654	1201
+新增	ladingkuozhanzimu	𝼱	U+1DF31	654	1201
+新增	ladingkuozhanzimu	𝼲	U+1DF32	654	1201
+新增	ladingkuozhanzimu	𝼳	U+1DF33	654	1201
+新增	ladingkuozhanzimu	𝼴	U+1DF34	654	1201
+新增	ladingkuozhanzimu	𝼵	U+1DF35	654	1201
+新增	ladingkuozhanzimu	𝼶	U+1DF36	654	1201
+新增	ladingkuozhanzimu	𝼷	U+1DF37	654	1201
+新增	ladingkuozhanzimu	𝼸	U+1DF38	654	1201
+新增	ladingkuozhanzimu	𝼹	U+1DF39	654	1201
+新增	ladingkuozhanzimu	𝼺	U+1DF3A	654	1201
+新增	ladingkuozhanzimu	𝼻	U+1DF3B	654	1201
+新增	ladingkuozhanzimu	𝼼	U+1DF3C	654	1201
+新增	ladingkuozhanzimu	𝼽	U+1DF3D	654	1201
+新增	ladingkuozhanzimu	𝼾	U+1DF3E	654	1201
+新增	ladingkuozhanzimu	𝼿	U+1DF3F	654	1201
+新增	ladingkuozhanzimu	𝽀	U+1DF40	654	1201
+新增	ladingkuozhanzimu	𝽁	U+1DF41	654	1201
+新增	ladingkuozhanzimu	𝽂	U+1DF42	654	1201
+新增	ladingkuozhanzimu	𝽃	U+1DF43	654	1201
+新增	ladingkuozhanzimu	𝽄	U+1DF44	654	1201
+新增	ladingkuozhanzimu	𝽅	U+1DF45	654	1201
+新增	ladingkuozhanzimu	𝽆	U+1DF46	654	1201
+新增	ladingkuozhanzimu	𝽇	U+1DF47	654	1201
+新增	ladingkuozhanzimu	𝽈	U+1DF48	654	1201
+新增	ladingkuozhanzimu	𝽉	U+1DF49	654	1201
+新增	ladingkuozhanzimu	𝽊	U+1DF4A	654	1201
+新增	ladingkuozhanzimu	𝽋	U+1DF4B	654	1201
+新增	ladingkuozhanzimu	𝽌	U+1DF4C	654	1201
+新增	ladingkuozhanzimu	𝽍	U+1DF4D	654	1201
+新增	ladingkuozhanzimu	𝽎	U+1DF4E	654	1201
+新增	ladingkuozhanzimu	𝽏	U+1DF4F	654	1201
+新增	ladingkuozhanzimu	𝽐	U+1DF50	654	1201
+新增	ladingkuozhanzimu	𝽑	U+1DF51	654	1201
+新增	ladingkuozhanzimu	𝽒	U+1DF52	654	1201
+新增	ladingkuozhanzimu	𝽓	U+1DF53	654	1201
+新增	ladingkuozhanzimu	𝽔	U+1DF54	654	1201
+新增	ladingkuozhanzimu	𝽕	U+1DF55	654	1201
+新增	ladingkuozhanzimu	𝽖	U+1DF56	654	1201
+新增	ladingkuozhanzimu	𝽗	U+1DF57	654	1201
+新增	ladingkuozhanzimu	𝽘	U+1DF58	654	1201
+新增	ladingkuozhanzimu	𝽙	U+1DF59	654	1201
+新增	ladingkuozhanzimu	𝽚	U+1DF5A	654	1201
+新增	ladingkuozhanzimu	𝽛	U+1DF5B	654	1201
+新增	ladingkuozhanzimu	𝽜	U+1DF5C	654	1201
+新增	ladingkuozhanzimu	𝽝	U+1DF5D	654	1201
+新增	ladingkuozhanzimu	𝽞	U+1DF5E	654	1201
+新增	ladingkuozhanzimu	𝽟	U+1DF5F	654	1201
+新增	ladingkuozhanzimu	𝽠	U+1DF60	654	1201
+新增	ladingkuozhanzimu	𝽡	U+1DF61	654	1201
+新增	ladingkuozhanzimu	𝽢	U+1DF62	654	1201
+新增	ladingkuozhanzimu	𝽣	U+1DF63	654	1201
+新增	ladingkuozhanzimu	𝽤	U+1DF64	654	1201
+新增	ladingkuozhanzimu	𝽥	U+1DF65	654	1201
+新增	ladingkuozhanzimu	𝽦	U+1DF66	654	1201
+新增	ladingkuozhanzimu	𝽧	U+1DF67	654	1201
+新增	ladingkuozhanzimu	𝽨	U+1DF68	654	1201
+新增	ladingkuozhanzimu	𝽩	U+1DF69	654	1201
+新增	ladingkuozhanzimu	𝽪	U+1DF6A	654	1201
+新增	ladingkuozhanzimu	𝽫	U+1DF6B	654	1201
+新增	ladingkuozhanzimu	𝽬	U+1DF6C	654	1201
+新增	ladingkuozhanzimu	𝽭	U+1DF6D	654	1201
+新增	ladingkuozhanzimu	𝽮	U+1DF6E	654	1201
+新增	ladingkuozhanzimu	𝽯	U+1DF6F	654	1201
+新增	ladingkuozhanzimu	𝽰	U+1DF70	654	1201
+新增	ladingkuozhanzimu	𝽱	U+1DF71	654	1201
+新增	ladingkuozhanzimu	𝽲	U+1DF72	654	1201
+新增	ladingkuozhanzimu	𝽳	U+1DF73	654	1201
+新增	ladingkuozhanzimu	𝽴	U+1DF74	654	1201
+新增	ladingkuozhanzimu	𝽵	U+1DF75	654	1201
+新增	ladingkuozhanzimu	𝽶	U+1DF76	654	1201
+新增	ladingkuozhanzimu	𝽷	U+1DF77	654	1201
+新增	ladingkuozhanzimu	𝽸	U+1DF78	654	1201
+新增	ladingkuozhanzimu	𝽹	U+1DF79	654	1201
+新增	ladingkuozhanzimu	𝽺	U+1DF7A	654	1201
+新增	ladingkuozhanzimu	𝽻	U+1DF7B	654	1201
+新增	ladingkuozhanzimu	𝽼	U+1DF7C	654	1201
+新增	ladingkuozhanzimu	𝽽	U+1DF7D	654	1201
+新增	ladingkuozhanzimu	𝽾	U+1DF7E	654	1201
+新增	ladingkuozhanzimu	𝽿	U+1DF7F	654	1201
+新增	ladingkuozhanzimu	𝾀	U+1DF80	654	1201
+新增	ladingkuozhanzimu	𝾁	U+1DF81	654	1201
+新增	ladingkuozhanzimu	𝾐	U+1DF90	654	1201
+新增	ladingkuozhanzimu	𝾑	U+1DF91	654	1201
+新增	ladingkuozhanzimu	𝾒	U+1DF92	654	1201
+新增	ladingkuozhanzimu	𝾓	U+1DF93	654	1201
+新增	ladingkuozhanzimu	𝾔	U+1DF94	654	1201
+新增	ladingkuozhanzimu	𝾕	U+1DF95	654	1201
+新增	ladingkuozhanzimu	𝾖	U+1DF96	654	1201
+新增	ladingkuozhanzimu	𝿍	U+1DFCD	654	1201
+新增	ladingkuozhanzimu	𝿎	U+1DFCE	654	1201
+新增	ladingkuozhanzimu	𝿏	U+1DFCF	654	1201
+新增	ladingkuozhanzimu	𝿐	U+1DFD0	654	1201
+新增	ladingkuozhanzimu	𝿑	U+1DFD1	654	1201
+新增	ladingkuozhanzimu	𝿒	U+1DFD2	654	1201
+新增	ladingkuozhanzimu	𝿓	U+1DFD3	654	1201
+新增	ladingkuozhanzimu	𝿔	U+1DFD4	654	1201
+新增	ladingkuozhanzimu	𝿕	U+1DFD5	654	1201
+新增	ladingkuozhanzimu	𝿖	U+1DFD6	654	1201
+新增	ladingkuozhanzimu	𝿗	U+1DFD7	654	1201
+新增	ladingkuozhanzimu	𝿘	U+1DFD8	654	1201
+新增	ladingkuozhanzimu	𝿙	U+1DFD9	654	1201
+新增	ladingkuozhanzimu	𝿚	U+1DFDA	654	1201
+新增	ladingkuozhanzimu	𝿛	U+1DFDB	654	1201
+新增	ladingkuozhanzimu	𝿜	U+1DFDC	654	1201
+新增	ladingkuozhanzimu	𝿝	U+1DFDD	654	1201
+新增	ladingkuozhanzimu	𝿞	U+1DFDE	654	1201
+新增	ladingkuozhanzimu	𝿟	U+1DFDF	654	1201
+新增	ladingkuozhanzimu	𝿠	U+1DFE0	654	1201
+新增	ladingkuozhanzimu	𝿡	U+1DFE1	654	1201
+新增	ladingkuozhanzimu	𝿢	U+1DFE2	654	1201
+新增	ladingkuozhanzimu	𝿣	U+1DFE3	654	1201
+新增	ladingkuozhanzimu	𝿤	U+1DFE4	654	1201
+新增	ladingkuozhanzimu	𝿥	U+1DFE5	654	1201
+新增	ladingkuozhanzimu	𝿦	U+1DFE6	654	1201
+新增	ladingkuozhanzimu	𝿧	U+1DFE7	654	1201
+新增	ladingkuozhanzimu	𝿨	U+1DFE8	654	1201
+新增	ladingkuozhanzimu	𝿩	U+1DFE9	654	1201
+新增	ladingkuozhanzimu	𝿪	U+1DFEA	654	1201
+新增	ladingkuozhanzimu	𝿫	U+1DFEB	654	1201
+新增	ladingkuozhanzimu	𝿬	U+1DFEC	654	1201
+新增	ladingkuozhanzimu	𝿭	U+1DFED	654	1201
+新增	ladingkuozhanzimu	𝿮	U+1DFEE	654	1201
+新增	ladingkuozhanzimu	𝿯	U+1DFEF	654	1201
+新增	ladingkuozhanzimu	𝿰	U+1DFF0	654	1201
+新增	ladingkuozhanzimu	𝿱	U+1DFF1	654	1201
+新增	ladingkuozhanzimu	𝿲	U+1DFF2	654	1201
+新增	ladingkuozhanzimu	𝿳	U+1DFF3	654	1201
+新增	ladingkuozhanzimu	𝿴	U+1DFF4	654	1201
+新增	ladingkuozhanzimu	𝿵	U+1DFF5	654	1201
+新增	ladingkuozhanzimu	𝿶	U+1DFF6	654	1201
+新增	ladingkuozhanzimu	𝿷	U+1DFF7	654	1201
+新增	ladingkuozhanzimu	𝿸	U+1DFF8	654	1201
+新增	ladingkuozhanzimu	𝿹	U+1DFF9	654	1201
+新增	ladingkuozhanzimu	𝿺	U+1DFFA	654	1201
+新增	ladingkuozhanzimu	𝿻	U+1DFFB	654	1201
+新增	ladingkuozhanzimu	𝿼	U+1DFFC	654	1201
+新增	ladingkuozhanzimu	𝿽	U+1DFFD	654	1201
+新增	ladingkuozhanzimu	𝿾	U+1DFFE	654	1201
+新增	ladingkuozhanzimu	𝿿	U+1DFFF	654	1201
+新增	ladingxiabiaoxiaoxiegama	𝿐	U+1DFD0	0	1
+新增	ladingxiaoxiebeita	ꞵ	U+A7B5	0	1
+新增	ladingxiaoxielamuda	ꟛ	U+A7DB	0	1
+新增	ladingxiaoxieoumiga	ꞷ	U+A7B7	0	1
+新增	ladingxiaoxiexi	ꭓ	U+AB53	0	1
+新增	lccdjq	𝼏	U+1DF0F	0	1
 新增	lday	ᴥ	U+1D25	0	1
 新增	ldkzc	ⱽ	U+2C7D	0	32
 新增	ldkzc	ⱼ	U+2C7C	0	32
@@ -2407,36 +4263,1072 @@
 新增	ldkzc	ⱻ	U+2C7B	0	32
 新增	ldkzc	Ȿ	U+2C7E	0	32
 新增	ldkzc	Ɀ	U+2C7F	0	32
-新增	ldkzzm	Ⱡ	U+2C60	654	684
-新增	ldkzzm	ⱡ	U+2C61	654	684
-新增	ldkzzm	Ɫ	U+2C62	654	684
-新增	ldkzzm	Ᵽ	U+2C63	654	684
-新增	ldkzzm	Ɽ	U+2C64	654	684
-新增	ldkzzm	ⱥ	U+2C65	654	684
-新增	ldkzzm	ⱦ	U+2C66	654	684
-新增	ldkzzm	Ⱨ	U+2C67	654	684
-新增	ldkzzm	ⱨ	U+2C68	654	684
-新增	ldkzzm	Ⱪ	U+2C69	654	684
-新增	ldkzzm	ⱪ	U+2C6A	654	684
-新增	ldkzzm	Ⱬ	U+2C6B	654	684
-新增	ldkzzm	ⱬ	U+2C6C	654	684
-新增	ldkzzm	Ɑ	U+2C6D	654	684
-新增	ldkzzm	Ɱ	U+2C6E	654	684
-新增	ldkzzm	Ɐ	U+2C6F	654	684
-新增	ldkzzm	Ɒ	U+2C70	654	684
-新增	ldkzzm	ⱱ	U+2C71	654	684
-新增	ldkzzm	Ⱳ	U+2C72	654	684
-新增	ldkzzm	ⱳ	U+2C73	654	684
-新增	ldkzzm	ⱴ	U+2C74	654	684
-新增	ldkzzm	Ⱶ	U+2C75	654	684
-新增	ldkzzm	ⱶ	U+2C76	654	684
-新增	ldkzzm	ⱷ	U+2C77	654	684
-新增	ldkzzm	ⱸ	U+2C78	654	684
-新增	ldkzzm	ⱹ	U+2C79	654	684
-新增	ldkzzm	ⱺ	U+2C7A	654	684
-新增	ldkzzm	ⱻ	U+2C7B	654	684
-新增	ldkzzm	Ȿ	U+2C7E	654	684
-新增	ldkzzm	Ɀ	U+2C7F	654	684
+新增	ldkzd	꜠	U+A720	0	206
+新增	ldkzd	꜡	U+A721	0	206
+新增	ldkzd	Ꜣ	U+A722	0	206
+新增	ldkzd	ꜣ	U+A723	0	206
+新增	ldkzd	Ꜥ	U+A724	0	206
+新增	ldkzd	ꜥ	U+A725	0	206
+新增	ldkzd	Ꜧ	U+A726	0	206
+新增	ldkzd	ꜧ	U+A727	0	206
+新增	ldkzd	Ꜩ	U+A728	0	206
+新增	ldkzd	ꜩ	U+A729	0	206
+新增	ldkzd	Ꜫ	U+A72A	0	206
+新增	ldkzd	ꜫ	U+A72B	0	206
+新增	ldkzd	Ꜭ	U+A72C	0	206
+新增	ldkzd	ꜭ	U+A72D	0	206
+新增	ldkzd	Ꜯ	U+A72E	0	206
+新增	ldkzd	ꜯ	U+A72F	0	206
+新增	ldkzd	ꜰ	U+A730	0	206
+新增	ldkzd	ꜱ	U+A731	0	206
+新增	ldkzd	Ꜳ	U+A732	0	206
+新增	ldkzd	ꜳ	U+A733	0	206
+新增	ldkzd	Ꜵ	U+A734	0	206
+新增	ldkzd	ꜵ	U+A735	0	206
+新增	ldkzd	Ꜷ	U+A736	0	206
+新增	ldkzd	ꜷ	U+A737	0	206
+新增	ldkzd	Ꜹ	U+A738	0	206
+新增	ldkzd	ꜹ	U+A739	0	206
+新增	ldkzd	Ꜻ	U+A73A	0	206
+新增	ldkzd	ꜻ	U+A73B	0	206
+新增	ldkzd	Ꜽ	U+A73C	0	206
+新增	ldkzd	ꜽ	U+A73D	0	206
+新增	ldkzd	Ꜿ	U+A73E	0	206
+新增	ldkzd	ꜿ	U+A73F	0	206
+新增	ldkzd	Ꝁ	U+A740	0	206
+新增	ldkzd	ꝁ	U+A741	0	206
+新增	ldkzd	Ꝃ	U+A742	0	206
+新增	ldkzd	ꝃ	U+A743	0	206
+新增	ldkzd	Ꝅ	U+A744	0	206
+新增	ldkzd	ꝅ	U+A745	0	206
+新增	ldkzd	Ꝇ	U+A746	0	206
+新增	ldkzd	ꝇ	U+A747	0	206
+新增	ldkzd	Ꝉ	U+A748	0	206
+新增	ldkzd	ꝉ	U+A749	0	206
+新增	ldkzd	Ꝋ	U+A74A	0	206
+新增	ldkzd	ꝋ	U+A74B	0	206
+新增	ldkzd	Ꝍ	U+A74C	0	206
+新增	ldkzd	ꝍ	U+A74D	0	206
+新增	ldkzd	Ꝏ	U+A74E	0	206
+新增	ldkzd	ꝏ	U+A74F	0	206
+新增	ldkzd	Ꝑ	U+A750	0	206
+新增	ldkzd	ꝑ	U+A751	0	206
+新增	ldkzd	Ꝓ	U+A752	0	206
+新增	ldkzd	ꝓ	U+A753	0	206
+新增	ldkzd	Ꝕ	U+A754	0	206
+新增	ldkzd	ꝕ	U+A755	0	206
+新增	ldkzd	Ꝗ	U+A756	0	206
+新增	ldkzd	ꝗ	U+A757	0	206
+新增	ldkzd	Ꝙ	U+A758	0	206
+新增	ldkzd	ꝙ	U+A759	0	206
+新增	ldkzd	Ꝛ	U+A75A	0	206
+新增	ldkzd	ꝛ	U+A75B	0	206
+新增	ldkzd	Ꝝ	U+A75C	0	206
+新增	ldkzd	ꝝ	U+A75D	0	206
+新增	ldkzd	Ꝟ	U+A75E	0	206
+新增	ldkzd	ꝟ	U+A75F	0	206
+新增	ldkzd	Ꝡ	U+A760	0	206
+新增	ldkzd	ꝡ	U+A761	0	206
+新增	ldkzd	Ꝣ	U+A762	0	206
+新增	ldkzd	ꝣ	U+A763	0	206
+新增	ldkzd	Ꝥ	U+A764	0	206
+新增	ldkzd	ꝥ	U+A765	0	206
+新增	ldkzd	Ꝧ	U+A766	0	206
+新增	ldkzd	ꝧ	U+A767	0	206
+新增	ldkzd	Ꝩ	U+A768	0	206
+新增	ldkzd	ꝩ	U+A769	0	206
+新增	ldkzd	Ꝫ	U+A76A	0	206
+新增	ldkzd	ꝫ	U+A76B	0	206
+新增	ldkzd	Ꝭ	U+A76C	0	206
+新增	ldkzd	ꝭ	U+A76D	0	206
+新增	ldkzd	Ꝯ	U+A76E	0	206
+新增	ldkzd	ꝯ	U+A76F	0	206
+新增	ldkzd	ꝰ	U+A770	0	206
+新增	ldkzd	ꝱ	U+A771	0	206
+新增	ldkzd	ꝲ	U+A772	0	206
+新增	ldkzd	ꝳ	U+A773	0	206
+新增	ldkzd	ꝴ	U+A774	0	206
+新增	ldkzd	ꝵ	U+A775	0	206
+新增	ldkzd	ꝶ	U+A776	0	206
+新增	ldkzd	ꝷ	U+A777	0	206
+新增	ldkzd	ꝸ	U+A778	0	206
+新增	ldkzd	Ꝺ	U+A779	0	206
+新增	ldkzd	ꝺ	U+A77A	0	206
+新增	ldkzd	Ꝼ	U+A77B	0	206
+新增	ldkzd	ꝼ	U+A77C	0	206
+新增	ldkzd	Ᵹ	U+A77D	0	206
+新增	ldkzd	Ꝿ	U+A77E	0	206
+新增	ldkzd	ꝿ	U+A77F	0	206
+新增	ldkzd	Ꞁ	U+A780	0	206
+新增	ldkzd	ꞁ	U+A781	0	206
+新增	ldkzd	Ꞃ	U+A782	0	206
+新增	ldkzd	ꞃ	U+A783	0	206
+新增	ldkzd	Ꞅ	U+A784	0	206
+新增	ldkzd	ꞅ	U+A785	0	206
+新增	ldkzd	Ꞇ	U+A786	0	206
+新增	ldkzd	ꞇ	U+A787	0	206
+新增	ldkzd	ꞈ	U+A788	0	206
+新增	ldkzd	꞉	U+A789	0	206
+新增	ldkzd	꞊	U+A78A	0	206
+新增	ldkzd	Ꞌ	U+A78B	0	206
+新增	ldkzd	ꞌ	U+A78C	0	206
+新增	ldkzd	Ɥ	U+A78D	0	206
+新增	ldkzd	ꞎ	U+A78E	0	206
+新增	ldkzd	ꞏ	U+A78F	0	206
+新增	ldkzd	Ꞑ	U+A790	0	206
+新增	ldkzd	ꞑ	U+A791	0	206
+新增	ldkzd	Ꞓ	U+A792	0	206
+新增	ldkzd	ꞓ	U+A793	0	206
+新增	ldkzd	ꞔ	U+A794	0	206
+新增	ldkzd	ꞕ	U+A795	0	206
+新增	ldkzd	Ꞗ	U+A796	0	206
+新增	ldkzd	ꞗ	U+A797	0	206
+新增	ldkzd	Ꞙ	U+A798	0	206
+新增	ldkzd	ꞙ	U+A799	0	206
+新增	ldkzd	Ꞛ	U+A79A	0	206
+新增	ldkzd	ꞛ	U+A79B	0	206
+新增	ldkzd	Ꞝ	U+A79C	0	206
+新增	ldkzd	ꞝ	U+A79D	0	206
+新增	ldkzd	Ꞟ	U+A79E	0	206
+新增	ldkzd	ꞟ	U+A79F	0	206
+新增	ldkzd	Ꞡ	U+A7A0	0	206
+新增	ldkzd	ꞡ	U+A7A1	0	206
+新增	ldkzd	Ꞣ	U+A7A2	0	206
+新增	ldkzd	ꞣ	U+A7A3	0	206
+新增	ldkzd	Ꞥ	U+A7A4	0	206
+新增	ldkzd	ꞥ	U+A7A5	0	206
+新增	ldkzd	Ꞧ	U+A7A6	0	206
+新增	ldkzd	ꞧ	U+A7A7	0	206
+新增	ldkzd	Ꞩ	U+A7A8	0	206
+新增	ldkzd	ꞩ	U+A7A9	0	206
+新增	ldkzd	Ɦ	U+A7AA	0	206
+新增	ldkzd	Ɜ	U+A7AB	0	206
+新增	ldkzd	Ɡ	U+A7AC	0	206
+新增	ldkzd	Ɬ	U+A7AD	0	206
+新增	ldkzd	Ɪ	U+A7AE	0	206
+新增	ldkzd	ꞯ	U+A7AF	0	206
+新增	ldkzd	Ʞ	U+A7B0	0	206
+新增	ldkzd	Ʇ	U+A7B1	0	206
+新增	ldkzd	Ʝ	U+A7B2	0	206
+新增	ldkzd	Ꭓ	U+A7B3	0	206
+新增	ldkzd	Ꞵ	U+A7B4	0	206
+新增	ldkzd	ꞵ	U+A7B5	0	206
+新增	ldkzd	Ꞷ	U+A7B6	0	206
+新增	ldkzd	ꞷ	U+A7B7	0	206
+新增	ldkzd	Ꞹ	U+A7B8	0	206
+新增	ldkzd	ꞹ	U+A7B9	0	206
+新增	ldkzd	Ꞻ	U+A7BA	0	206
+新增	ldkzd	ꞻ	U+A7BB	0	206
+新增	ldkzd	Ꞽ	U+A7BC	0	206
+新增	ldkzd	ꞽ	U+A7BD	0	206
+新增	ldkzd	Ꞿ	U+A7BE	0	206
+新增	ldkzd	ꞿ	U+A7BF	0	206
+新增	ldkzd	Ꟁ	U+A7C0	0	206
+新增	ldkzd	ꟁ	U+A7C1	0	206
+新增	ldkzd	Ꟃ	U+A7C2	0	206
+新增	ldkzd	ꟃ	U+A7C3	0	206
+新增	ldkzd	Ꞔ	U+A7C4	0	206
+新增	ldkzd	Ʂ	U+A7C5	0	206
+新增	ldkzd	Ᶎ	U+A7C6	0	206
+新增	ldkzd	Ꟈ	U+A7C7	0	206
+新增	ldkzd	ꟈ	U+A7C8	0	206
+新增	ldkzd	Ꟊ	U+A7C9	0	206
+新增	ldkzd	ꟊ	U+A7CA	0	206
+新增	ldkzd	Ɤ	U+A7CB	0	206
+新增	ldkzd	Ꟍ	U+A7CC	0	206
+新增	ldkzd	ꟍ	U+A7CD	0	206
+新增	ldkzd	꟎	U+A7CE	0	206
+新增	ldkzd	꟏	U+A7CF	0	206
+新增	ldkzd	Ꟑ	U+A7D0	0	206
+新增	ldkzd	ꟑ	U+A7D1	0	206
+新增	ldkzd	꟒	U+A7D2	0	206
+新增	ldkzd	ꟓ	U+A7D3	0	206
+新增	ldkzd	꟔	U+A7D4	0	206
+新增	ldkzd	ꟕ	U+A7D5	0	206
+新增	ldkzd	Ꟗ	U+A7D6	0	206
+新增	ldkzd	ꟗ	U+A7D7	0	206
+新增	ldkzd	Ꟙ	U+A7D8	0	206
+新增	ldkzd	ꟙ	U+A7D9	0	206
+新增	ldkzd	Ꟛ	U+A7DA	0	206
+新增	ldkzd	ꟛ	U+A7DB	0	206
+新增	ldkzd	Ƛ	U+A7DC	0	206
+新增	ldkzd	꟝	U+A7DD	0	206
+新增	ldkzd	꟢	U+A7E2	0	206
+新增	ldkzd	꟱	U+A7F1	0	206
+新增	ldkzd	ꟲ	U+A7F2	0	206
+新增	ldkzd	ꟳ	U+A7F3	0	206
+新增	ldkzd	ꟴ	U+A7F4	0	206
+新增	ldkzd	Ꟶ	U+A7F5	0	206
+新增	ldkzd	ꟶ	U+A7F6	0	206
+新增	ldkzd	ꟷ	U+A7F7	0	206
+新增	ldkzd	ꟸ	U+A7F8	0	206
+新增	ldkzd	ꟹ	U+A7F9	0	206
+新增	ldkzd	ꟺ	U+A7FA	0	206
+新增	ldkzd	ꟻ	U+A7FB	0	206
+新增	ldkzd	ꟼ	U+A7FC	0	206
+新增	ldkzd	ꟽ	U+A7FD	0	206
+新增	ldkzd	ꟾ	U+A7FE	0	206
+新增	ldkzd	ꟿ	U+A7FF	0	206
+新增	ldkze	ꬰ	U+AB30	0	62
+新增	ldkze	ꬱ	U+AB31	0	62
+新增	ldkze	ꬲ	U+AB32	0	62
+新增	ldkze	ꬳ	U+AB33	0	62
+新增	ldkze	ꬴ	U+AB34	0	62
+新增	ldkze	ꬵ	U+AB35	0	62
+新增	ldkze	ꬶ	U+AB36	0	62
+新增	ldkze	ꬷ	U+AB37	0	62
+新增	ldkze	ꬸ	U+AB38	0	62
+新增	ldkze	ꬹ	U+AB39	0	62
+新增	ldkze	ꬺ	U+AB3A	0	62
+新增	ldkze	ꬻ	U+AB3B	0	62
+新增	ldkze	ꬼ	U+AB3C	0	62
+新增	ldkze	ꬽ	U+AB3D	0	62
+新增	ldkze	ꬾ	U+AB3E	0	62
+新增	ldkze	ꬿ	U+AB3F	0	62
+新增	ldkze	ꭀ	U+AB40	0	62
+新增	ldkze	ꭁ	U+AB41	0	62
+新增	ldkze	ꭂ	U+AB42	0	62
+新增	ldkze	ꭃ	U+AB43	0	62
+新增	ldkze	ꭄ	U+AB44	0	62
+新增	ldkze	ꭅ	U+AB45	0	62
+新增	ldkze	ꭆ	U+AB46	0	62
+新增	ldkze	ꭇ	U+AB47	0	62
+新增	ldkze	ꭈ	U+AB48	0	62
+新增	ldkze	ꭉ	U+AB49	0	62
+新增	ldkze	ꭊ	U+AB4A	0	62
+新增	ldkze	ꭋ	U+AB4B	0	62
+新增	ldkze	ꭌ	U+AB4C	0	62
+新增	ldkze	ꭍ	U+AB4D	0	62
+新增	ldkze	ꭎ	U+AB4E	0	62
+新增	ldkze	ꭏ	U+AB4F	0	62
+新增	ldkze	ꭐ	U+AB50	0	62
+新增	ldkze	ꭑ	U+AB51	0	62
+新增	ldkze	ꭒ	U+AB52	0	62
+新增	ldkze	ꭓ	U+AB53	0	62
+新增	ldkze	ꭔ	U+AB54	0	62
+新增	ldkze	ꭕ	U+AB55	0	62
+新增	ldkze	ꭖ	U+AB56	0	62
+新增	ldkze	ꭗ	U+AB57	0	62
+新增	ldkze	ꭘ	U+AB58	0	62
+新增	ldkze	ꭙ	U+AB59	0	62
+新增	ldkze	ꭚ	U+AB5A	0	62
+新增	ldkze	꭛	U+AB5B	0	62
+新增	ldkze	ꭜ	U+AB5C	0	62
+新增	ldkze	ꭝ	U+AB5D	0	62
+新增	ldkze	ꭞ	U+AB5E	0	62
+新增	ldkze	ꭟ	U+AB5F	0	62
+新增	ldkze	ꭠ	U+AB60	0	62
+新增	ldkze	ꭡ	U+AB61	0	62
+新增	ldkze	ꭢ	U+AB62	0	62
+新增	ldkze	ꭣ	U+AB63	0	62
+新增	ldkze	ꭤ	U+AB64	0	62
+新增	ldkze	ꭥ	U+AB65	0	62
+新增	ldkze	ꭦ	U+AB66	0	62
+新增	ldkze	ꭧ	U+AB67	0	62
+新增	ldkze	ꭨ	U+AB68	0	62
+新增	ldkze	ꭩ	U+AB69	0	62
+新增	ldkze	꭪	U+AB6A	0	62
+新增	ldkze	꭫	U+AB6B	0	62
+新增	ldkze	꭬	U+AB6C	0	62
+新增	ldkze	꭭	U+AB6D	0	62
+新增	ldkzf	𐞥	U+107A5	0	62
+新增	ldkzf	𐞀	U+10780	0	62
+新增	ldkzf	𐞁	U+10781	0	62
+新增	ldkzf	𐞂	U+10782	0	62
+新增	ldkzf	𐞃	U+10783	0	62
+新增	ldkzf	𐞄	U+10784	0	62
+新增	ldkzf	𐞅	U+10785	0	62
+新增	ldkzf	𐞇	U+10787	0	62
+新增	ldkzf	𐞈	U+10788	0	62
+新增	ldkzf	𐞉	U+10789	0	62
+新增	ldkzf	𐞊	U+1078A	0	62
+新增	ldkzf	𐞋	U+1078B	0	62
+新增	ldkzf	𐞌	U+1078C	0	62
+新增	ldkzf	𐞍	U+1078D	0	62
+新增	ldkzf	𐞎	U+1078E	0	62
+新增	ldkzf	𐞏	U+1078F	0	62
+新增	ldkzf	𐞐	U+10790	0	62
+新增	ldkzf	𐞑	U+10791	0	62
+新增	ldkzf	𐞒	U+10792	0	62
+新增	ldkzf	𐞓	U+10793	0	62
+新增	ldkzf	𐞔	U+10794	0	62
+新增	ldkzf	𐞕	U+10795	0	62
+新增	ldkzf	𐞖	U+10796	0	62
+新增	ldkzf	𐞗	U+10797	0	62
+新增	ldkzf	𐞘	U+10798	0	62
+新增	ldkzf	𐞙	U+10799	0	62
+新增	ldkzf	𐞚	U+1079A	0	62
+新增	ldkzf	𐞛	U+1079B	0	62
+新增	ldkzf	𐞜	U+1079C	0	62
+新增	ldkzf	𐞝	U+1079D	0	62
+新增	ldkzf	𐞞	U+1079E	0	62
+新增	ldkzf	𐞟	U+1079F	0	62
+新增	ldkzf	𐞠	U+107A0	0	62
+新增	ldkzf	𐞡	U+107A1	0	62
+新增	ldkzf	𐞢	U+107A2	0	62
+新增	ldkzf	𐞣	U+107A3	0	62
+新增	ldkzf	𐞤	U+107A4	0	62
+新增	ldkzf	𐞦	U+107A6	0	62
+新增	ldkzf	𐞧	U+107A7	0	62
+新增	ldkzf	𐞨	U+107A8	0	62
+新增	ldkzf	𐞩	U+107A9	0	62
+新增	ldkzf	𐞪	U+107AA	0	62
+新增	ldkzf	𐞫	U+107AB	0	62
+新增	ldkzf	𐞬	U+107AC	0	62
+新增	ldkzf	𐞭	U+107AD	0	62
+新增	ldkzf	𐞮	U+107AE	0	62
+新增	ldkzf	𐞯	U+107AF	0	62
+新增	ldkzf	𐞰	U+107B0	0	62
+新增	ldkzf	𐞲	U+107B2	0	62
+新增	ldkzf	𐞳	U+107B3	0	62
+新增	ldkzf	𐞴	U+107B4	0	62
+新增	ldkzf	𐞵	U+107B5	0	62
+新增	ldkzf	𐞶	U+107B6	0	62
+新增	ldkzf	𐞷	U+107B7	0	62
+新增	ldkzf	𐞸	U+107B8	0	62
+新增	ldkzf	𐞹	U+107B9	0	62
+新增	ldkzf	𐞺	U+107BA	0	62
+新增	ldkzf	𐞻	U+107BB	0	62
+新增	ldkzf	𐞼	U+107BC	0	62
+新增	ldkzf	𐞽	U+107BD	0	62
+新增	ldkzf	𐞾	U+107BE	0	62
+新增	ldkzf	𐞿	U+107BF	0	62
+新增	ldkzg	𝼀	U+1DF00	0	188
+新增	ldkzg	𝼁	U+1DF01	0	188
+新增	ldkzg	𝼂	U+1DF02	0	188
+新增	ldkzg	𝼃	U+1DF03	0	188
+新增	ldkzg	𝼄	U+1DF04	0	188
+新增	ldkzg	𝼅	U+1DF05	0	188
+新增	ldkzg	𝼆	U+1DF06	0	188
+新增	ldkzg	𝼇	U+1DF07	0	188
+新增	ldkzg	𝼈	U+1DF08	0	188
+新增	ldkzg	𝼉	U+1DF09	0	188
+新增	ldkzg	𝼊	U+1DF0A	0	188
+新增	ldkzg	𝼋	U+1DF0B	0	188
+新增	ldkzg	𝼌	U+1DF0C	0	188
+新增	ldkzg	𝼍	U+1DF0D	0	188
+新增	ldkzg	𝼎	U+1DF0E	0	188
+新增	ldkzg	𝼏	U+1DF0F	0	188
+新增	ldkzg	𝼐	U+1DF10	0	188
+新增	ldkzg	𝼑	U+1DF11	0	188
+新增	ldkzg	𝼒	U+1DF12	0	188
+新增	ldkzg	𝼓	U+1DF13	0	188
+新增	ldkzg	𝼔	U+1DF14	0	188
+新增	ldkzg	𝼕	U+1DF15	0	188
+新增	ldkzg	𝼖	U+1DF16	0	188
+新增	ldkzg	𝼗	U+1DF17	0	188
+新增	ldkzg	𝼘	U+1DF18	0	188
+新增	ldkzg	𝼙	U+1DF19	0	188
+新增	ldkzg	𝼚	U+1DF1A	0	188
+新增	ldkzg	𝼛	U+1DF1B	0	188
+新增	ldkzg	𝼜	U+1DF1C	0	188
+新增	ldkzg	𝼝	U+1DF1D	0	188
+新增	ldkzg	𝼞	U+1DF1E	0	188
+新增	ldkzg	𝼟	U+1DF1F	0	188
+新增	ldkzg	𝼠	U+1DF20	0	188
+新增	ldkzg	𝼡	U+1DF21	0	188
+新增	ldkzg	𝼢	U+1DF22	0	188
+新增	ldkzg	𝼣	U+1DF23	0	188
+新增	ldkzg	𝼤	U+1DF24	0	188
+新增	ldkzg	𝼥	U+1DF25	0	188
+新增	ldkzg	𝼦	U+1DF26	0	188
+新增	ldkzg	𝼧	U+1DF27	0	188
+新增	ldkzg	𝼨	U+1DF28	0	188
+新增	ldkzg	𝼩	U+1DF29	0	188
+新增	ldkzg	𝼪	U+1DF2A	0	188
+新增	ldkzg	𝼫	U+1DF2B	0	188
+新增	ldkzg	𝼬	U+1DF2C	0	188
+新增	ldkzg	𝼭	U+1DF2D	0	188
+新增	ldkzg	𝼮	U+1DF2E	0	188
+新增	ldkzg	𝼯	U+1DF2F	0	188
+新增	ldkzg	𝼰	U+1DF30	0	188
+新增	ldkzg	𝼱	U+1DF31	0	188
+新增	ldkzg	𝼲	U+1DF32	0	188
+新增	ldkzg	𝼳	U+1DF33	0	188
+新增	ldkzg	𝼴	U+1DF34	0	188
+新增	ldkzg	𝼵	U+1DF35	0	188
+新增	ldkzg	𝼶	U+1DF36	0	188
+新增	ldkzg	𝼷	U+1DF37	0	188
+新增	ldkzg	𝼸	U+1DF38	0	188
+新增	ldkzg	𝼹	U+1DF39	0	188
+新增	ldkzg	𝼺	U+1DF3A	0	188
+新增	ldkzg	𝼻	U+1DF3B	0	188
+新增	ldkzg	𝼼	U+1DF3C	0	188
+新增	ldkzg	𝼽	U+1DF3D	0	188
+新增	ldkzg	𝼾	U+1DF3E	0	188
+新增	ldkzg	𝼿	U+1DF3F	0	188
+新增	ldkzg	𝽀	U+1DF40	0	188
+新增	ldkzg	𝽁	U+1DF41	0	188
+新增	ldkzg	𝽂	U+1DF42	0	188
+新增	ldkzg	𝽃	U+1DF43	0	188
+新增	ldkzg	𝽄	U+1DF44	0	188
+新增	ldkzg	𝽅	U+1DF45	0	188
+新增	ldkzg	𝽆	U+1DF46	0	188
+新增	ldkzg	𝽇	U+1DF47	0	188
+新增	ldkzg	𝽈	U+1DF48	0	188
+新增	ldkzg	𝽉	U+1DF49	0	188
+新增	ldkzg	𝽊	U+1DF4A	0	188
+新增	ldkzg	𝽋	U+1DF4B	0	188
+新增	ldkzg	𝽌	U+1DF4C	0	188
+新增	ldkzg	𝽍	U+1DF4D	0	188
+新增	ldkzg	𝽎	U+1DF4E	0	188
+新增	ldkzg	𝽏	U+1DF4F	0	188
+新增	ldkzg	𝽐	U+1DF50	0	188
+新增	ldkzg	𝽑	U+1DF51	0	188
+新增	ldkzg	𝽒	U+1DF52	0	188
+新增	ldkzg	𝽓	U+1DF53	0	188
+新增	ldkzg	𝽔	U+1DF54	0	188
+新增	ldkzg	𝽕	U+1DF55	0	188
+新增	ldkzg	𝽖	U+1DF56	0	188
+新增	ldkzg	𝽗	U+1DF57	0	188
+新增	ldkzg	𝽘	U+1DF58	0	188
+新增	ldkzg	𝽙	U+1DF59	0	188
+新增	ldkzg	𝽚	U+1DF5A	0	188
+新增	ldkzg	𝽛	U+1DF5B	0	188
+新增	ldkzg	𝽜	U+1DF5C	0	188
+新增	ldkzg	𝽝	U+1DF5D	0	188
+新增	ldkzg	𝽞	U+1DF5E	0	188
+新增	ldkzg	𝽟	U+1DF5F	0	188
+新增	ldkzg	𝽠	U+1DF60	0	188
+新增	ldkzg	𝽡	U+1DF61	0	188
+新增	ldkzg	𝽢	U+1DF62	0	188
+新增	ldkzg	𝽣	U+1DF63	0	188
+新增	ldkzg	𝽤	U+1DF64	0	188
+新增	ldkzg	𝽥	U+1DF65	0	188
+新增	ldkzg	𝽦	U+1DF66	0	188
+新增	ldkzg	𝽧	U+1DF67	0	188
+新增	ldkzg	𝽨	U+1DF68	0	188
+新增	ldkzg	𝽩	U+1DF69	0	188
+新增	ldkzg	𝽪	U+1DF6A	0	188
+新增	ldkzg	𝽫	U+1DF6B	0	188
+新增	ldkzg	𝽬	U+1DF6C	0	188
+新增	ldkzg	𝽭	U+1DF6D	0	188
+新增	ldkzg	𝽮	U+1DF6E	0	188
+新增	ldkzg	𝽯	U+1DF6F	0	188
+新增	ldkzg	𝽰	U+1DF70	0	188
+新增	ldkzg	𝽱	U+1DF71	0	188
+新增	ldkzg	𝽲	U+1DF72	0	188
+新增	ldkzg	𝽳	U+1DF73	0	188
+新增	ldkzg	𝽴	U+1DF74	0	188
+新增	ldkzg	𝽵	U+1DF75	0	188
+新增	ldkzg	𝽶	U+1DF76	0	188
+新增	ldkzg	𝽷	U+1DF77	0	188
+新增	ldkzg	𝽸	U+1DF78	0	188
+新增	ldkzg	𝽹	U+1DF79	0	188
+新增	ldkzg	𝽺	U+1DF7A	0	188
+新增	ldkzg	𝽻	U+1DF7B	0	188
+新增	ldkzg	𝽼	U+1DF7C	0	188
+新增	ldkzg	𝽽	U+1DF7D	0	188
+新增	ldkzg	𝽾	U+1DF7E	0	188
+新增	ldkzg	𝽿	U+1DF7F	0	188
+新增	ldkzg	𝾀	U+1DF80	0	188
+新增	ldkzg	𝾁	U+1DF81	0	188
+新增	ldkzg	𝾐	U+1DF90	0	188
+新增	ldkzg	𝾑	U+1DF91	0	188
+新增	ldkzg	𝾒	U+1DF92	0	188
+新增	ldkzg	𝾓	U+1DF93	0	188
+新增	ldkzg	𝾔	U+1DF94	0	188
+新增	ldkzg	𝾕	U+1DF95	0	188
+新增	ldkzg	𝾖	U+1DF96	0	188
+新增	ldkzg	𝿍	U+1DFCD	0	188
+新增	ldkzg	𝿎	U+1DFCE	0	188
+新增	ldkzg	𝿏	U+1DFCF	0	188
+新增	ldkzg	𝿐	U+1DFD0	0	188
+新增	ldkzg	𝿑	U+1DFD1	0	188
+新增	ldkzg	𝿒	U+1DFD2	0	188
+新增	ldkzg	𝿓	U+1DFD3	0	188
+新增	ldkzg	𝿔	U+1DFD4	0	188
+新增	ldkzg	𝿕	U+1DFD5	0	188
+新增	ldkzg	𝿖	U+1DFD6	0	188
+新增	ldkzg	𝿗	U+1DFD7	0	188
+新增	ldkzg	𝿘	U+1DFD8	0	188
+新增	ldkzg	𝿙	U+1DFD9	0	188
+新增	ldkzg	𝿚	U+1DFDA	0	188
+新增	ldkzg	𝿛	U+1DFDB	0	188
+新增	ldkzg	𝿜	U+1DFDC	0	188
+新增	ldkzg	𝿝	U+1DFDD	0	188
+新增	ldkzg	𝿞	U+1DFDE	0	188
+新增	ldkzg	𝿟	U+1DFDF	0	188
+新增	ldkzg	𝿠	U+1DFE0	0	188
+新增	ldkzg	𝿡	U+1DFE1	0	188
+新增	ldkzg	𝿢	U+1DFE2	0	188
+新增	ldkzg	𝿣	U+1DFE3	0	188
+新增	ldkzg	𝿤	U+1DFE4	0	188
+新增	ldkzg	𝿥	U+1DFE5	0	188
+新增	ldkzg	𝿦	U+1DFE6	0	188
+新增	ldkzg	𝿧	U+1DFE7	0	188
+新增	ldkzg	𝿨	U+1DFE8	0	188
+新增	ldkzg	𝿩	U+1DFE9	0	188
+新增	ldkzg	𝿪	U+1DFEA	0	188
+新增	ldkzg	𝿫	U+1DFEB	0	188
+新增	ldkzg	𝿬	U+1DFEC	0	188
+新增	ldkzg	𝿭	U+1DFED	0	188
+新增	ldkzg	𝿮	U+1DFEE	0	188
+新增	ldkzg	𝿯	U+1DFEF	0	188
+新增	ldkzg	𝿰	U+1DFF0	0	188
+新增	ldkzg	𝿱	U+1DFF1	0	188
+新增	ldkzg	𝿲	U+1DFF2	0	188
+新增	ldkzg	𝿳	U+1DFF3	0	188
+新增	ldkzg	𝿴	U+1DFF4	0	188
+新增	ldkzg	𝿵	U+1DFF5	0	188
+新增	ldkzg	𝿶	U+1DFF6	0	188
+新增	ldkzg	𝿷	U+1DFF7	0	188
+新增	ldkzg	𝿸	U+1DFF8	0	188
+新增	ldkzg	𝿹	U+1DFF9	0	188
+新增	ldkzg	𝿺	U+1DFFA	0	188
+新增	ldkzg	𝿻	U+1DFFB	0	188
+新增	ldkzg	𝿼	U+1DFFC	0	188
+新增	ldkzg	𝿽	U+1DFFD	0	188
+新增	ldkzg	𝿾	U+1DFFE	0	188
+新增	ldkzg	𝿿	U+1DFFF	0	188
+新增	ldkzzm	Ⱡ	U+2C60	654	1201
+新增	ldkzzm	ⱡ	U+2C61	654	1201
+新增	ldkzzm	Ɫ	U+2C62	654	1201
+新增	ldkzzm	Ᵽ	U+2C63	654	1201
+新增	ldkzzm	Ɽ	U+2C64	654	1201
+新增	ldkzzm	ⱥ	U+2C65	654	1201
+新增	ldkzzm	ⱦ	U+2C66	654	1201
+新增	ldkzzm	Ⱨ	U+2C67	654	1201
+新增	ldkzzm	ⱨ	U+2C68	654	1201
+新增	ldkzzm	Ⱪ	U+2C69	654	1201
+新增	ldkzzm	ⱪ	U+2C6A	654	1201
+新增	ldkzzm	Ⱬ	U+2C6B	654	1201
+新增	ldkzzm	ⱬ	U+2C6C	654	1201
+新增	ldkzzm	Ɑ	U+2C6D	654	1201
+新增	ldkzzm	Ɱ	U+2C6E	654	1201
+新增	ldkzzm	Ɐ	U+2C6F	654	1201
+新增	ldkzzm	Ɒ	U+2C70	654	1201
+新增	ldkzzm	ⱱ	U+2C71	654	1201
+新增	ldkzzm	Ⱳ	U+2C72	654	1201
+新增	ldkzzm	ⱳ	U+2C73	654	1201
+新增	ldkzzm	ⱴ	U+2C74	654	1201
+新增	ldkzzm	Ⱶ	U+2C75	654	1201
+新增	ldkzzm	ⱶ	U+2C76	654	1201
+新增	ldkzzm	ⱷ	U+2C77	654	1201
+新增	ldkzzm	ⱸ	U+2C78	654	1201
+新增	ldkzzm	ⱹ	U+2C79	654	1201
+新增	ldkzzm	ⱺ	U+2C7A	654	1201
+新增	ldkzzm	ⱻ	U+2C7B	654	1201
+新增	ldkzzm	Ȿ	U+2C7E	654	1201
+新增	ldkzzm	Ɀ	U+2C7F	654	1201
+新增	ldkzzm	꜠	U+A720	654	1201
+新增	ldkzzm	꜡	U+A721	654	1201
+新增	ldkzzm	Ꜣ	U+A722	654	1201
+新增	ldkzzm	ꜣ	U+A723	654	1201
+新增	ldkzzm	Ꜥ	U+A724	654	1201
+新增	ldkzzm	ꜥ	U+A725	654	1201
+新增	ldkzzm	Ꜧ	U+A726	654	1201
+新增	ldkzzm	ꜧ	U+A727	654	1201
+新增	ldkzzm	Ꜩ	U+A728	654	1201
+新增	ldkzzm	ꜩ	U+A729	654	1201
+新增	ldkzzm	Ꜫ	U+A72A	654	1201
+新增	ldkzzm	ꜫ	U+A72B	654	1201
+新增	ldkzzm	Ꜭ	U+A72C	654	1201
+新增	ldkzzm	ꜭ	U+A72D	654	1201
+新增	ldkzzm	Ꜯ	U+A72E	654	1201
+新增	ldkzzm	ꜯ	U+A72F	654	1201
+新增	ldkzzm	ꜰ	U+A730	654	1201
+新增	ldkzzm	ꜱ	U+A731	654	1201
+新增	ldkzzm	Ꜳ	U+A732	654	1201
+新增	ldkzzm	ꜳ	U+A733	654	1201
+新增	ldkzzm	Ꜵ	U+A734	654	1201
+新增	ldkzzm	ꜵ	U+A735	654	1201
+新增	ldkzzm	Ꜷ	U+A736	654	1201
+新增	ldkzzm	ꜷ	U+A737	654	1201
+新增	ldkzzm	Ꜹ	U+A738	654	1201
+新增	ldkzzm	ꜹ	U+A739	654	1201
+新增	ldkzzm	Ꜻ	U+A73A	654	1201
+新增	ldkzzm	ꜻ	U+A73B	654	1201
+新增	ldkzzm	Ꜽ	U+A73C	654	1201
+新增	ldkzzm	ꜽ	U+A73D	654	1201
+新增	ldkzzm	Ꜿ	U+A73E	654	1201
+新增	ldkzzm	ꜿ	U+A73F	654	1201
+新增	ldkzzm	Ꝁ	U+A740	654	1201
+新增	ldkzzm	ꝁ	U+A741	654	1201
+新增	ldkzzm	Ꝃ	U+A742	654	1201
+新增	ldkzzm	ꝃ	U+A743	654	1201
+新增	ldkzzm	Ꝅ	U+A744	654	1201
+新增	ldkzzm	ꝅ	U+A745	654	1201
+新增	ldkzzm	Ꝇ	U+A746	654	1201
+新增	ldkzzm	ꝇ	U+A747	654	1201
+新增	ldkzzm	Ꝉ	U+A748	654	1201
+新增	ldkzzm	ꝉ	U+A749	654	1201
+新增	ldkzzm	Ꝋ	U+A74A	654	1201
+新增	ldkzzm	ꝋ	U+A74B	654	1201
+新增	ldkzzm	Ꝍ	U+A74C	654	1201
+新增	ldkzzm	ꝍ	U+A74D	654	1201
+新增	ldkzzm	Ꝏ	U+A74E	654	1201
+新增	ldkzzm	ꝏ	U+A74F	654	1201
+新增	ldkzzm	Ꝑ	U+A750	654	1201
+新增	ldkzzm	ꝑ	U+A751	654	1201
+新增	ldkzzm	Ꝓ	U+A752	654	1201
+新增	ldkzzm	ꝓ	U+A753	654	1201
+新增	ldkzzm	Ꝕ	U+A754	654	1201
+新增	ldkzzm	ꝕ	U+A755	654	1201
+新增	ldkzzm	Ꝗ	U+A756	654	1201
+新增	ldkzzm	ꝗ	U+A757	654	1201
+新增	ldkzzm	Ꝙ	U+A758	654	1201
+新增	ldkzzm	ꝙ	U+A759	654	1201
+新增	ldkzzm	Ꝛ	U+A75A	654	1201
+新增	ldkzzm	ꝛ	U+A75B	654	1201
+新增	ldkzzm	Ꝝ	U+A75C	654	1201
+新增	ldkzzm	ꝝ	U+A75D	654	1201
+新增	ldkzzm	Ꝟ	U+A75E	654	1201
+新增	ldkzzm	ꝟ	U+A75F	654	1201
+新增	ldkzzm	Ꝡ	U+A760	654	1201
+新增	ldkzzm	ꝡ	U+A761	654	1201
+新增	ldkzzm	Ꝣ	U+A762	654	1201
+新增	ldkzzm	ꝣ	U+A763	654	1201
+新增	ldkzzm	Ꝥ	U+A764	654	1201
+新增	ldkzzm	ꝥ	U+A765	654	1201
+新增	ldkzzm	Ꝧ	U+A766	654	1201
+新增	ldkzzm	ꝧ	U+A767	654	1201
+新增	ldkzzm	Ꝩ	U+A768	654	1201
+新增	ldkzzm	ꝩ	U+A769	654	1201
+新增	ldkzzm	Ꝫ	U+A76A	654	1201
+新增	ldkzzm	ꝫ	U+A76B	654	1201
+新增	ldkzzm	Ꝭ	U+A76C	654	1201
+新增	ldkzzm	ꝭ	U+A76D	654	1201
+新增	ldkzzm	Ꝯ	U+A76E	654	1201
+新增	ldkzzm	ꝯ	U+A76F	654	1201
+新增	ldkzzm	ꝰ	U+A770	654	1201
+新增	ldkzzm	ꝱ	U+A771	654	1201
+新增	ldkzzm	ꝲ	U+A772	654	1201
+新增	ldkzzm	ꝳ	U+A773	654	1201
+新增	ldkzzm	ꝴ	U+A774	654	1201
+新增	ldkzzm	ꝵ	U+A775	654	1201
+新增	ldkzzm	ꝶ	U+A776	654	1201
+新增	ldkzzm	ꝷ	U+A777	654	1201
+新增	ldkzzm	ꝸ	U+A778	654	1201
+新增	ldkzzm	Ꝺ	U+A779	654	1201
+新增	ldkzzm	ꝺ	U+A77A	654	1201
+新增	ldkzzm	Ꝼ	U+A77B	654	1201
+新增	ldkzzm	ꝼ	U+A77C	654	1201
+新增	ldkzzm	Ᵹ	U+A77D	654	1201
+新增	ldkzzm	Ꝿ	U+A77E	654	1201
+新增	ldkzzm	ꝿ	U+A77F	654	1201
+新增	ldkzzm	Ꞁ	U+A780	654	1201
+新增	ldkzzm	ꞁ	U+A781	654	1201
+新增	ldkzzm	Ꞃ	U+A782	654	1201
+新增	ldkzzm	ꞃ	U+A783	654	1201
+新增	ldkzzm	Ꞅ	U+A784	654	1201
+新增	ldkzzm	ꞅ	U+A785	654	1201
+新增	ldkzzm	Ꞇ	U+A786	654	1201
+新增	ldkzzm	ꞇ	U+A787	654	1201
+新增	ldkzzm	ꞈ	U+A788	654	1201
+新增	ldkzzm	꞉	U+A789	654	1201
+新增	ldkzzm	꞊	U+A78A	654	1201
+新增	ldkzzm	Ꞌ	U+A78B	654	1201
+新增	ldkzzm	ꞌ	U+A78C	654	1201
+新增	ldkzzm	Ɥ	U+A78D	654	1201
+新增	ldkzzm	ꞎ	U+A78E	654	1201
+新增	ldkzzm	ꞏ	U+A78F	654	1201
+新增	ldkzzm	Ꞑ	U+A790	654	1201
+新增	ldkzzm	ꞑ	U+A791	654	1201
+新增	ldkzzm	Ꞓ	U+A792	654	1201
+新增	ldkzzm	ꞓ	U+A793	654	1201
+新增	ldkzzm	ꞔ	U+A794	654	1201
+新增	ldkzzm	ꞕ	U+A795	654	1201
+新增	ldkzzm	Ꞗ	U+A796	654	1201
+新增	ldkzzm	ꞗ	U+A797	654	1201
+新增	ldkzzm	Ꞙ	U+A798	654	1201
+新增	ldkzzm	ꞙ	U+A799	654	1201
+新增	ldkzzm	Ꞛ	U+A79A	654	1201
+新增	ldkzzm	ꞛ	U+A79B	654	1201
+新增	ldkzzm	Ꞝ	U+A79C	654	1201
+新增	ldkzzm	ꞝ	U+A79D	654	1201
+新增	ldkzzm	Ꞟ	U+A79E	654	1201
+新增	ldkzzm	ꞟ	U+A79F	654	1201
+新增	ldkzzm	Ꞡ	U+A7A0	654	1201
+新增	ldkzzm	ꞡ	U+A7A1	654	1201
+新增	ldkzzm	Ꞣ	U+A7A2	654	1201
+新增	ldkzzm	ꞣ	U+A7A3	654	1201
+新增	ldkzzm	Ꞥ	U+A7A4	654	1201
+新增	ldkzzm	ꞥ	U+A7A5	654	1201
+新增	ldkzzm	Ꞧ	U+A7A6	654	1201
+新增	ldkzzm	ꞧ	U+A7A7	654	1201
+新增	ldkzzm	Ꞩ	U+A7A8	654	1201
+新增	ldkzzm	ꞩ	U+A7A9	654	1201
+新增	ldkzzm	Ɦ	U+A7AA	654	1201
+新增	ldkzzm	Ɜ	U+A7AB	654	1201
+新增	ldkzzm	Ɡ	U+A7AC	654	1201
+新增	ldkzzm	Ɬ	U+A7AD	654	1201
+新增	ldkzzm	Ɪ	U+A7AE	654	1201
+新增	ldkzzm	ꞯ	U+A7AF	654	1201
+新增	ldkzzm	Ʞ	U+A7B0	654	1201
+新增	ldkzzm	Ʇ	U+A7B1	654	1201
+新增	ldkzzm	Ʝ	U+A7B2	654	1201
+新增	ldkzzm	Ꭓ	U+A7B3	654	1201
+新增	ldkzzm	Ꞵ	U+A7B4	654	1201
+新增	ldkzzm	ꞵ	U+A7B5	654	1201
+新增	ldkzzm	Ꞷ	U+A7B6	654	1201
+新增	ldkzzm	ꞷ	U+A7B7	654	1201
+新增	ldkzzm	Ꞹ	U+A7B8	654	1201
+新增	ldkzzm	ꞹ	U+A7B9	654	1201
+新增	ldkzzm	Ꞻ	U+A7BA	654	1201
+新增	ldkzzm	ꞻ	U+A7BB	654	1201
+新增	ldkzzm	Ꞽ	U+A7BC	654	1201
+新增	ldkzzm	ꞽ	U+A7BD	654	1201
+新增	ldkzzm	Ꞿ	U+A7BE	654	1201
+新增	ldkzzm	ꞿ	U+A7BF	654	1201
+新增	ldkzzm	Ꟁ	U+A7C0	654	1201
+新增	ldkzzm	ꟁ	U+A7C1	654	1201
+新增	ldkzzm	Ꟃ	U+A7C2	654	1201
+新增	ldkzzm	ꟃ	U+A7C3	654	1201
+新增	ldkzzm	Ꞔ	U+A7C4	654	1201
+新增	ldkzzm	Ʂ	U+A7C5	654	1201
+新增	ldkzzm	Ᶎ	U+A7C6	654	1201
+新增	ldkzzm	Ꟈ	U+A7C7	654	1201
+新增	ldkzzm	ꟈ	U+A7C8	654	1201
+新增	ldkzzm	Ꟊ	U+A7C9	654	1201
+新增	ldkzzm	ꟊ	U+A7CA	654	1201
+新增	ldkzzm	Ɤ	U+A7CB	654	1201
+新增	ldkzzm	Ꟍ	U+A7CC	654	1201
+新增	ldkzzm	ꟍ	U+A7CD	654	1201
+新增	ldkzzm	꟎	U+A7CE	654	1201
+新增	ldkzzm	꟏	U+A7CF	654	1201
+新增	ldkzzm	Ꟑ	U+A7D0	654	1201
+新增	ldkzzm	ꟑ	U+A7D1	654	1201
+新增	ldkzzm	꟒	U+A7D2	654	1201
+新增	ldkzzm	ꟓ	U+A7D3	654	1201
+新增	ldkzzm	꟔	U+A7D4	654	1201
+新增	ldkzzm	ꟕ	U+A7D5	654	1201
+新增	ldkzzm	Ꟗ	U+A7D6	654	1201
+新增	ldkzzm	ꟗ	U+A7D7	654	1201
+新增	ldkzzm	Ꟙ	U+A7D8	654	1201
+新增	ldkzzm	ꟙ	U+A7D9	654	1201
+新增	ldkzzm	Ꟛ	U+A7DA	654	1201
+新增	ldkzzm	ꟛ	U+A7DB	654	1201
+新增	ldkzzm	Ƛ	U+A7DC	654	1201
+新增	ldkzzm	꟝	U+A7DD	654	1201
+新增	ldkzzm	꟢	U+A7E2	654	1201
+新增	ldkzzm	꟱	U+A7F1	654	1201
+新增	ldkzzm	ꟲ	U+A7F2	654	1201
+新增	ldkzzm	ꟳ	U+A7F3	654	1201
+新增	ldkzzm	ꟴ	U+A7F4	654	1201
+新增	ldkzzm	Ꟶ	U+A7F5	654	1201
+新增	ldkzzm	ꟶ	U+A7F6	654	1201
+新增	ldkzzm	ꟷ	U+A7F7	654	1201
+新增	ldkzzm	ꟸ	U+A7F8	654	1201
+新增	ldkzzm	ꟹ	U+A7F9	654	1201
+新增	ldkzzm	ꟺ	U+A7FA	654	1201
+新增	ldkzzm	ꟻ	U+A7FB	654	1201
+新增	ldkzzm	ꟼ	U+A7FC	654	1201
+新增	ldkzzm	ꟽ	U+A7FD	654	1201
+新增	ldkzzm	ꟾ	U+A7FE	654	1201
+新增	ldkzzm	ꟿ	U+A7FF	654	1201
+新增	ldkzzm	ꬰ	U+AB30	654	1201
+新增	ldkzzm	ꬱ	U+AB31	654	1201
+新增	ldkzzm	ꬲ	U+AB32	654	1201
+新增	ldkzzm	ꬳ	U+AB33	654	1201
+新增	ldkzzm	ꬴ	U+AB34	654	1201
+新增	ldkzzm	ꬵ	U+AB35	654	1201
+新增	ldkzzm	ꬶ	U+AB36	654	1201
+新增	ldkzzm	ꬷ	U+AB37	654	1201
+新增	ldkzzm	ꬸ	U+AB38	654	1201
+新增	ldkzzm	ꬹ	U+AB39	654	1201
+新增	ldkzzm	ꬺ	U+AB3A	654	1201
+新增	ldkzzm	ꬻ	U+AB3B	654	1201
+新增	ldkzzm	ꬼ	U+AB3C	654	1201
+新增	ldkzzm	ꬽ	U+AB3D	654	1201
+新增	ldkzzm	ꬾ	U+AB3E	654	1201
+新增	ldkzzm	ꬿ	U+AB3F	654	1201
+新增	ldkzzm	ꭀ	U+AB40	654	1201
+新增	ldkzzm	ꭁ	U+AB41	654	1201
+新增	ldkzzm	ꭂ	U+AB42	654	1201
+新增	ldkzzm	ꭃ	U+AB43	654	1201
+新增	ldkzzm	ꭄ	U+AB44	654	1201
+新增	ldkzzm	ꭅ	U+AB45	654	1201
+新增	ldkzzm	ꭆ	U+AB46	654	1201
+新增	ldkzzm	ꭇ	U+AB47	654	1201
+新增	ldkzzm	ꭈ	U+AB48	654	1201
+新增	ldkzzm	ꭉ	U+AB49	654	1201
+新增	ldkzzm	ꭊ	U+AB4A	654	1201
+新增	ldkzzm	ꭋ	U+AB4B	654	1201
+新增	ldkzzm	ꭌ	U+AB4C	654	1201
+新增	ldkzzm	ꭍ	U+AB4D	654	1201
+新增	ldkzzm	ꭎ	U+AB4E	654	1201
+新增	ldkzzm	ꭏ	U+AB4F	654	1201
+新增	ldkzzm	ꭐ	U+AB50	654	1201
+新增	ldkzzm	ꭑ	U+AB51	654	1201
+新增	ldkzzm	ꭒ	U+AB52	654	1201
+新增	ldkzzm	ꭓ	U+AB53	654	1201
+新增	ldkzzm	ꭔ	U+AB54	654	1201
+新增	ldkzzm	ꭕ	U+AB55	654	1201
+新增	ldkzzm	ꭖ	U+AB56	654	1201
+新增	ldkzzm	ꭗ	U+AB57	654	1201
+新增	ldkzzm	ꭘ	U+AB58	654	1201
+新增	ldkzzm	ꭙ	U+AB59	654	1201
+新增	ldkzzm	ꭚ	U+AB5A	654	1201
+新增	ldkzzm	꭛	U+AB5B	654	1201
+新增	ldkzzm	ꭜ	U+AB5C	654	1201
+新增	ldkzzm	ꭝ	U+AB5D	654	1201
+新增	ldkzzm	ꭞ	U+AB5E	654	1201
+新增	ldkzzm	ꭟ	U+AB5F	654	1201
+新增	ldkzzm	ꭠ	U+AB60	654	1201
+新增	ldkzzm	ꭡ	U+AB61	654	1201
+新增	ldkzzm	ꭢ	U+AB62	654	1201
+新增	ldkzzm	ꭣ	U+AB63	654	1201
+新增	ldkzzm	ꭤ	U+AB64	654	1201
+新增	ldkzzm	ꭥ	U+AB65	654	1201
+新增	ldkzzm	ꭦ	U+AB66	654	1201
+新增	ldkzzm	ꭧ	U+AB67	654	1201
+新增	ldkzzm	ꭨ	U+AB68	654	1201
+新增	ldkzzm	ꭩ	U+AB69	654	1201
+新增	ldkzzm	꭪	U+AB6A	654	1201
+新增	ldkzzm	꭫	U+AB6B	654	1201
+新增	ldkzzm	꭬	U+AB6C	654	1201
+新增	ldkzzm	꭭	U+AB6D	654	1201
+新增	ldkzzm	𐞀	U+10780	654	1201
+新增	ldkzzm	𐞁	U+10781	654	1201
+新增	ldkzzm	𐞂	U+10782	654	1201
+新增	ldkzzm	𐞃	U+10783	654	1201
+新增	ldkzzm	𐞄	U+10784	654	1201
+新增	ldkzzm	𐞅	U+10785	654	1201
+新增	ldkzzm	𐞇	U+10787	654	1201
+新增	ldkzzm	𐞈	U+10788	654	1201
+新增	ldkzzm	𐞉	U+10789	654	1201
+新增	ldkzzm	𐞊	U+1078A	654	1201
+新增	ldkzzm	𐞋	U+1078B	654	1201
+新增	ldkzzm	𐞌	U+1078C	654	1201
+新增	ldkzzm	𐞍	U+1078D	654	1201
+新增	ldkzzm	𐞎	U+1078E	654	1201
+新增	ldkzzm	𐞏	U+1078F	654	1201
+新增	ldkzzm	𐞐	U+10790	654	1201
+新增	ldkzzm	𐞑	U+10791	654	1201
+新增	ldkzzm	𐞒	U+10792	654	1201
+新增	ldkzzm	𐞓	U+10793	654	1201
+新增	ldkzzm	𐞔	U+10794	654	1201
+新增	ldkzzm	𐞕	U+10795	654	1201
+新增	ldkzzm	𐞖	U+10796	654	1201
+新增	ldkzzm	𐞗	U+10797	654	1201
+新增	ldkzzm	𐞘	U+10798	654	1201
+新增	ldkzzm	𐞙	U+10799	654	1201
+新增	ldkzzm	𐞚	U+1079A	654	1201
+新增	ldkzzm	𐞛	U+1079B	654	1201
+新增	ldkzzm	𐞜	U+1079C	654	1201
+新增	ldkzzm	𐞝	U+1079D	654	1201
+新增	ldkzzm	𐞞	U+1079E	654	1201
+新增	ldkzzm	𐞟	U+1079F	654	1201
+新增	ldkzzm	𐞠	U+107A0	654	1201
+新增	ldkzzm	𐞡	U+107A1	654	1201
+新增	ldkzzm	𐞢	U+107A2	654	1201
+新增	ldkzzm	𐞣	U+107A3	654	1201
+新增	ldkzzm	𐞤	U+107A4	654	1201
+新增	ldkzzm	𐞦	U+107A6	654	1201
+新增	ldkzzm	𐞧	U+107A7	654	1201
+新增	ldkzzm	𐞨	U+107A8	654	1201
+新增	ldkzzm	𐞩	U+107A9	654	1201
+新增	ldkzzm	𐞪	U+107AA	654	1201
+新增	ldkzzm	𐞫	U+107AB	654	1201
+新增	ldkzzm	𐞬	U+107AC	654	1201
+新增	ldkzzm	𐞭	U+107AD	654	1201
+新增	ldkzzm	𐞮	U+107AE	654	1201
+新增	ldkzzm	𐞯	U+107AF	654	1201
+新增	ldkzzm	𐞰	U+107B0	654	1201
+新增	ldkzzm	𐞲	U+107B2	654	1201
+新增	ldkzzm	𐞳	U+107B3	654	1201
+新增	ldkzzm	𐞴	U+107B4	654	1201
+新增	ldkzzm	𐞵	U+107B5	654	1201
+新增	ldkzzm	𐞶	U+107B6	654	1201
+新增	ldkzzm	𐞷	U+107B7	654	1201
+新增	ldkzzm	𐞸	U+107B8	654	1201
+新增	ldkzzm	𐞹	U+107B9	654	1201
+新增	ldkzzm	𐞺	U+107BA	654	1201
+新增	ldkzzm	𐞻	U+107BB	654	1201
+新增	ldkzzm	𐞼	U+107BC	654	1201
+新增	ldkzzm	𐞽	U+107BD	654	1201
+新增	ldkzzm	𐞾	U+107BE	654	1201
+新增	ldkzzm	𐞿	U+107BF	654	1201
+新增	ldkzzm	𝼀	U+1DF00	654	1201
+新增	ldkzzm	𝼁	U+1DF01	654	1201
+新增	ldkzzm	𝼂	U+1DF02	654	1201
+新增	ldkzzm	𝼃	U+1DF03	654	1201
+新增	ldkzzm	𝼄	U+1DF04	654	1201
+新增	ldkzzm	𝼅	U+1DF05	654	1201
+新增	ldkzzm	𝼆	U+1DF06	654	1201
+新增	ldkzzm	𝼇	U+1DF07	654	1201
+新增	ldkzzm	𝼈	U+1DF08	654	1201
+新增	ldkzzm	𝼉	U+1DF09	654	1201
+新增	ldkzzm	𝼊	U+1DF0A	654	1201
+新增	ldkzzm	𝼋	U+1DF0B	654	1201
+新增	ldkzzm	𝼌	U+1DF0C	654	1201
+新增	ldkzzm	𝼍	U+1DF0D	654	1201
+新增	ldkzzm	𝼎	U+1DF0E	654	1201
+新增	ldkzzm	𝼏	U+1DF0F	654	1201
+新增	ldkzzm	𝼐	U+1DF10	654	1201
+新增	ldkzzm	𝼑	U+1DF11	654	1201
+新增	ldkzzm	𝼒	U+1DF12	654	1201
+新增	ldkzzm	𝼓	U+1DF13	654	1201
+新增	ldkzzm	𝼔	U+1DF14	654	1201
+新增	ldkzzm	𝼕	U+1DF15	654	1201
+新增	ldkzzm	𝼖	U+1DF16	654	1201
+新增	ldkzzm	𝼗	U+1DF17	654	1201
+新增	ldkzzm	𝼘	U+1DF18	654	1201
+新增	ldkzzm	𝼙	U+1DF19	654	1201
+新增	ldkzzm	𝼚	U+1DF1A	654	1201
+新增	ldkzzm	𝼛	U+1DF1B	654	1201
+新增	ldkzzm	𝼜	U+1DF1C	654	1201
+新增	ldkzzm	𝼝	U+1DF1D	654	1201
+新增	ldkzzm	𝼞	U+1DF1E	654	1201
+新增	ldkzzm	𝼟	U+1DF1F	654	1201
+新增	ldkzzm	𝼠	U+1DF20	654	1201
+新增	ldkzzm	𝼡	U+1DF21	654	1201
+新增	ldkzzm	𝼢	U+1DF22	654	1201
+新增	ldkzzm	𝼣	U+1DF23	654	1201
+新增	ldkzzm	𝼤	U+1DF24	654	1201
+新增	ldkzzm	𝼥	U+1DF25	654	1201
+新增	ldkzzm	𝼦	U+1DF26	654	1201
+新增	ldkzzm	𝼧	U+1DF27	654	1201
+新增	ldkzzm	𝼨	U+1DF28	654	1201
+新增	ldkzzm	𝼩	U+1DF29	654	1201
+新增	ldkzzm	𝼪	U+1DF2A	654	1201
+新增	ldkzzm	𝼫	U+1DF2B	654	1201
+新增	ldkzzm	𝼬	U+1DF2C	654	1201
+新增	ldkzzm	𝼭	U+1DF2D	654	1201
+新增	ldkzzm	𝼮	U+1DF2E	654	1201
+新增	ldkzzm	𝼯	U+1DF2F	654	1201
+新增	ldkzzm	𝼰	U+1DF30	654	1201
+新增	ldkzzm	𝼱	U+1DF31	654	1201
+新增	ldkzzm	𝼲	U+1DF32	654	1201
+新增	ldkzzm	𝼳	U+1DF33	654	1201
+新增	ldkzzm	𝼴	U+1DF34	654	1201
+新增	ldkzzm	𝼵	U+1DF35	654	1201
+新增	ldkzzm	𝼶	U+1DF36	654	1201
+新增	ldkzzm	𝼷	U+1DF37	654	1201
+新增	ldkzzm	𝼸	U+1DF38	654	1201
+新增	ldkzzm	𝼹	U+1DF39	654	1201
+新增	ldkzzm	𝼺	U+1DF3A	654	1201
+新增	ldkzzm	𝼻	U+1DF3B	654	1201
+新增	ldkzzm	𝼼	U+1DF3C	654	1201
+新增	ldkzzm	𝼽	U+1DF3D	654	1201
+新增	ldkzzm	𝼾	U+1DF3E	654	1201
+新增	ldkzzm	𝼿	U+1DF3F	654	1201
+新增	ldkzzm	𝽀	U+1DF40	654	1201
+新增	ldkzzm	𝽁	U+1DF41	654	1201
+新增	ldkzzm	𝽂	U+1DF42	654	1201
+新增	ldkzzm	𝽃	U+1DF43	654	1201
+新增	ldkzzm	𝽄	U+1DF44	654	1201
+新增	ldkzzm	𝽅	U+1DF45	654	1201
+新增	ldkzzm	𝽆	U+1DF46	654	1201
+新增	ldkzzm	𝽇	U+1DF47	654	1201
+新增	ldkzzm	𝽈	U+1DF48	654	1201
+新增	ldkzzm	𝽉	U+1DF49	654	1201
+新增	ldkzzm	𝽊	U+1DF4A	654	1201
+新增	ldkzzm	𝽋	U+1DF4B	654	1201
+新增	ldkzzm	𝽌	U+1DF4C	654	1201
+新增	ldkzzm	𝽍	U+1DF4D	654	1201
+新增	ldkzzm	𝽎	U+1DF4E	654	1201
+新增	ldkzzm	𝽏	U+1DF4F	654	1201
+新增	ldkzzm	𝽐	U+1DF50	654	1201
+新增	ldkzzm	𝽑	U+1DF51	654	1201
+新增	ldkzzm	𝽒	U+1DF52	654	1201
+新增	ldkzzm	𝽓	U+1DF53	654	1201
+新增	ldkzzm	𝽔	U+1DF54	654	1201
+新增	ldkzzm	𝽕	U+1DF55	654	1201
+新增	ldkzzm	𝽖	U+1DF56	654	1201
+新增	ldkzzm	𝽗	U+1DF57	654	1201
+新增	ldkzzm	𝽘	U+1DF58	654	1201
+新增	ldkzzm	𝽙	U+1DF59	654	1201
+新增	ldkzzm	𝽚	U+1DF5A	654	1201
+新增	ldkzzm	𝽛	U+1DF5B	654	1201
+新增	ldkzzm	𝽜	U+1DF5C	654	1201
+新增	ldkzzm	𝽝	U+1DF5D	654	1201
+新增	ldkzzm	𝽞	U+1DF5E	654	1201
+新增	ldkzzm	𝽟	U+1DF5F	654	1201
+新增	ldkzzm	𝽠	U+1DF60	654	1201
+新增	ldkzzm	𝽡	U+1DF61	654	1201
+新增	ldkzzm	𝽢	U+1DF62	654	1201
+新增	ldkzzm	𝽣	U+1DF63	654	1201
+新增	ldkzzm	𝽤	U+1DF64	654	1201
+新增	ldkzzm	𝽥	U+1DF65	654	1201
+新增	ldkzzm	𝽦	U+1DF66	654	1201
+新增	ldkzzm	𝽧	U+1DF67	654	1201
+新增	ldkzzm	𝽨	U+1DF68	654	1201
+新增	ldkzzm	𝽩	U+1DF69	654	1201
+新增	ldkzzm	𝽪	U+1DF6A	654	1201
+新增	ldkzzm	𝽫	U+1DF6B	654	1201
+新增	ldkzzm	𝽬	U+1DF6C	654	1201
+新增	ldkzzm	𝽭	U+1DF6D	654	1201
+新增	ldkzzm	𝽮	U+1DF6E	654	1201
+新增	ldkzzm	𝽯	U+1DF6F	654	1201
+新增	ldkzzm	𝽰	U+1DF70	654	1201
+新增	ldkzzm	𝽱	U+1DF71	654	1201
+新增	ldkzzm	𝽲	U+1DF72	654	1201
+新增	ldkzzm	𝽳	U+1DF73	654	1201
+新增	ldkzzm	𝽴	U+1DF74	654	1201
+新增	ldkzzm	𝽵	U+1DF75	654	1201
+新增	ldkzzm	𝽶	U+1DF76	654	1201
+新增	ldkzzm	𝽷	U+1DF77	654	1201
+新增	ldkzzm	𝽸	U+1DF78	654	1201
+新增	ldkzzm	𝽹	U+1DF79	654	1201
+新增	ldkzzm	𝽺	U+1DF7A	654	1201
+新增	ldkzzm	𝽻	U+1DF7B	654	1201
+新增	ldkzzm	𝽼	U+1DF7C	654	1201
+新增	ldkzzm	𝽽	U+1DF7D	654	1201
+新增	ldkzzm	𝽾	U+1DF7E	654	1201
+新增	ldkzzm	𝽿	U+1DF7F	654	1201
+新增	ldkzzm	𝾀	U+1DF80	654	1201
+新增	ldkzzm	𝾁	U+1DF81	654	1201
+新增	ldkzzm	𝾐	U+1DF90	654	1201
+新增	ldkzzm	𝾑	U+1DF91	654	1201
+新增	ldkzzm	𝾒	U+1DF92	654	1201
+新增	ldkzzm	𝾓	U+1DF93	654	1201
+新增	ldkzzm	𝾔	U+1DF94	654	1201
+新增	ldkzzm	𝾕	U+1DF95	654	1201
+新增	ldkzzm	𝾖	U+1DF96	654	1201
+新增	ldkzzm	𝿍	U+1DFCD	654	1201
+新增	ldkzzm	𝿎	U+1DFCE	654	1201
+新增	ldkzzm	𝿏	U+1DFCF	654	1201
+新增	ldkzzm	𝿐	U+1DFD0	654	1201
+新增	ldkzzm	𝿑	U+1DFD1	654	1201
+新增	ldkzzm	𝿒	U+1DFD2	654	1201
+新增	ldkzzm	𝿓	U+1DFD3	654	1201
+新增	ldkzzm	𝿔	U+1DFD4	654	1201
+新增	ldkzzm	𝿕	U+1DFD5	654	1201
+新增	ldkzzm	𝿖	U+1DFD6	654	1201
+新增	ldkzzm	𝿗	U+1DFD7	654	1201
+新增	ldkzzm	𝿘	U+1DFD8	654	1201
+新增	ldkzzm	𝿙	U+1DFD9	654	1201
+新增	ldkzzm	𝿚	U+1DFDA	654	1201
+新增	ldkzzm	𝿛	U+1DFDB	654	1201
+新增	ldkzzm	𝿜	U+1DFDC	654	1201
+新增	ldkzzm	𝿝	U+1DFDD	654	1201
+新增	ldkzzm	𝿞	U+1DFDE	654	1201
+新增	ldkzzm	𝿟	U+1DFDF	654	1201
+新增	ldkzzm	𝿠	U+1DFE0	654	1201
+新增	ldkzzm	𝿡	U+1DFE1	654	1201
+新增	ldkzzm	𝿢	U+1DFE2	654	1201
+新增	ldkzzm	𝿣	U+1DFE3	654	1201
+新增	ldkzzm	𝿤	U+1DFE4	654	1201
+新增	ldkzzm	𝿥	U+1DFE5	654	1201
+新增	ldkzzm	𝿦	U+1DFE6	654	1201
+新增	ldkzzm	𝿧	U+1DFE7	654	1201
+新增	ldkzzm	𝿨	U+1DFE8	654	1201
+新增	ldkzzm	𝿩	U+1DFE9	654	1201
+新增	ldkzzm	𝿪	U+1DFEA	654	1201
+新增	ldkzzm	𝿫	U+1DFEB	654	1201
+新增	ldkzzm	𝿬	U+1DFEC	654	1201
+新增	ldkzzm	𝿭	U+1DFED	654	1201
+新增	ldkzzm	𝿮	U+1DFEE	654	1201
+新增	ldkzzm	𝿯	U+1DFEF	654	1201
+新增	ldkzzm	𝿰	U+1DFF0	654	1201
+新增	ldkzzm	𝿱	U+1DFF1	654	1201
+新增	ldkzzm	𝿲	U+1DFF2	654	1201
+新增	ldkzzm	𝿳	U+1DFF3	654	1201
+新增	ldkzzm	𝿴	U+1DFF4	654	1201
+新增	ldkzzm	𝿵	U+1DFF5	654	1201
+新增	ldkzzm	𝿶	U+1DFF6	654	1201
+新增	ldkzzm	𝿷	U+1DFF7	654	1201
+新增	ldkzzm	𝿸	U+1DFF8	654	1201
+新增	ldkzzm	𝿹	U+1DFF9	654	1201
+新增	ldkzzm	𝿺	U+1DFFA	654	1201
+新增	ldkzzm	𝿻	U+1DFFB	654	1201
+新增	ldkzzm	𝿼	U+1DFFC	654	1201
+新增	ldkzzm	𝿽	U+1DFFD	654	1201
+新增	ldkzzm	𝿾	U+1DFFE	654	1201
+新增	ldkzzm	𝿿	U+1DFFF	654	1201
+新增	ldxbxxgm	𝿐	U+1DFD0	0	1
 新增	lffm	dm³	U+0064 U+006D U+00B3	0	1
 新增	lfhmzh	mm³	U+006D U+006D U+00B3	0	1
 新增	lflmzh	cm³	U+0063 U+006D U+00B3	0	1
@@ -3391,6 +6283,10 @@
 新增	shangliansecayin	d͡ʐ	U+0064 U+0361 U+0290	0	11
 新增	shangsdz	˨˩˦	U+02E8 U+02E9 U+02E6	0	1
 新增	shangshengdiaozhi	˨˩˦	U+02E8 U+02E9 U+02E6	0	1
+新增	shangyidaotanhao	ꜞ	U+A71E	0	1
+新增	shangyishangjiantou	ꜛ	U+A71B	0	1
+新增	shangyitanhao	ꜝ	U+A71D	0	1
+新增	shangyixiajiantou	ꜜ	U+A71C	0	1
 新增	shansanh	⼺	U+2F3A	0	1
 新增	shengluehaotanwenhao	……！？	U+2026 U+2026 U+FF01 U+FF1F	0	1
 新增	shenglvehaotanwenhao	……！？	U+2026 U+2026 U+FF01 U+FF1F	0	1
@@ -3559,106 +6455,132 @@
 新增	shujusulv	GB/s	U+0047 U+0042 U+002F U+0073	0	6
 新增	shupailiudianshengluehao	︙︙	U+FE19 U+FE19	0	1
 新增	shupailiudianshenglvehao	︙︙	U+FE19 U+FE19	0	1
-新增	shuxue	x²	U+0078 U+00B2	743	843
-新增	shuxue	x³	U+0078 U+00B3	743	843
-新增	shuxue	xⁿ	U+0078 U+207F	743	843
-新增	shuxue	x⁻¹	U+0078 U+207B U+00B9	743	843
-新增	shuxue	y²	U+0079 U+00B2	743	843
-新增	shuxue	y³	U+0079 U+00B3	743	843
-新增	shuxue	yⁿ	U+0079 U+207F	743	843
-新增	shuxue	y⁻¹	U+0079 U+207B U+00B9	743	843
-新增	shuxue	z²	U+007A U+00B2	743	843
-新增	shuxue	z³	U+007A U+00B3	743	843
-新增	shuxue	zⁿ	U+007A U+207F	743	843
-新增	shuxue	z⁻¹	U+007A U+207B U+00B9	743	843
-新增	shuxue	a²	U+0061 U+00B2	743	843
-新增	shuxue	a³	U+0061 U+00B3	743	843
-新增	shuxue	aⁿ	U+0061 U+207F	743	843
-新增	shuxue	a⁻¹	U+0061 U+207B U+00B9	743	843
-新增	shuxue	b²	U+0062 U+00B2	743	843
-新增	shuxue	b³	U+0062 U+00B3	743	843
-新增	shuxue	bⁿ	U+0062 U+207F	743	843
-新增	shuxue	b⁻¹	U+0062 U+207B U+00B9	743	843
-新增	shuxue	n²	U+006E U+00B2	743	843
-新增	shuxue	n³	U+006E U+00B3	743	843
-新增	shuxue	nⁿ	U+006E U+207F	743	843
-新增	shuxue	n⁻¹	U+006E U+207B U+00B9	743	843
-新增	shuxue	t²	U+0074 U+00B2	743	843
-新增	shuxue	t³	U+0074 U+00B3	743	843
-新增	shuxue	tⁿ	U+0074 U+207F	743	843
-新增	shuxue	t⁻¹	U+0074 U+207B U+00B9	743	843
-新增	shuxue	10¹	U+0031 U+0030 U+00B9	743	843
-新增	shuxue	10⁻¹	U+0031 U+0030 U+207B U+00B9	743	843
-新增	shuxue	10²	U+0031 U+0030 U+00B2	743	843
-新增	shuxue	10⁻²	U+0031 U+0030 U+207B U+00B2	743	843
-新增	shuxue	10³	U+0031 U+0030 U+00B3	743	843
-新增	shuxue	10⁻³	U+0031 U+0030 U+207B U+00B3	743	843
-新增	shuxue	10⁴	U+0031 U+0030 U+2074	743	843
-新增	shuxue	10⁻⁴	U+0031 U+0030 U+207B U+2074	743	843
-新增	shuxue	10⁵	U+0031 U+0030 U+2075	743	843
-新增	shuxue	10⁻⁵	U+0031 U+0030 U+207B U+2075	743	843
-新增	shuxue	10⁶	U+0031 U+0030 U+2076	743	843
-新增	shuxue	10⁻⁶	U+0031 U+0030 U+207B U+2076	743	843
-新增	shuxue	10⁷	U+0031 U+0030 U+2077	743	843
-新增	shuxue	10⁻⁷	U+0031 U+0030 U+207B U+2077	743	843
-新增	shuxue	10⁸	U+0031 U+0030 U+2078	743	843
-新增	shuxue	10⁻⁸	U+0031 U+0030 U+207B U+2078	743	843
-新增	shuxue	10⁹	U+0031 U+0030 U+2079	743	843
-新增	shuxue	10⁻⁹	U+0031 U+0030 U+207B U+2079	743	843
-新增	shuxue	10¹⁰	U+0031 U+0030 U+00B9 U+2070	743	843
-新增	shuxue	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	743	843
-新增	shuxue	10¹²	U+0031 U+0030 U+00B9 U+00B2	743	843
-新增	shuxue	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	743	843
-新增	shuxue	10¹⁵	U+0031 U+0030 U+00B9 U+2075	743	843
-新增	shuxue	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	743	843
-新增	shuxue	10¹⁸	U+0031 U+0030 U+00B9 U+2078	743	843
-新增	shuxue	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	743	843
-新增	shuxue	×10¹	U+00D7 U+0031 U+0030 U+00B9	743	843
-新增	shuxue	×10⁻¹	U+00D7 U+0031 U+0030 U+207B U+00B9	743	843
-新增	shuxue	×10²	U+00D7 U+0031 U+0030 U+00B2	743	843
-新增	shuxue	×10⁻²	U+00D7 U+0031 U+0030 U+207B U+00B2	743	843
-新增	shuxue	×10³	U+00D7 U+0031 U+0030 U+00B3	743	843
-新增	shuxue	×10⁻³	U+00D7 U+0031 U+0030 U+207B U+00B3	743	843
-新增	shuxue	×10⁴	U+00D7 U+0031 U+0030 U+2074	743	843
-新增	shuxue	×10⁻⁴	U+00D7 U+0031 U+0030 U+207B U+2074	743	843
-新增	shuxue	×10⁵	U+00D7 U+0031 U+0030 U+2075	743	843
-新增	shuxue	×10⁻⁵	U+00D7 U+0031 U+0030 U+207B U+2075	743	843
-新增	shuxue	×10⁶	U+00D7 U+0031 U+0030 U+2076	743	843
-新增	shuxue	×10⁻⁶	U+00D7 U+0031 U+0030 U+207B U+2076	743	843
-新增	shuxue	×10⁷	U+00D7 U+0031 U+0030 U+2077	743	843
-新增	shuxue	×10⁻⁷	U+00D7 U+0031 U+0030 U+207B U+2077	743	843
-新增	shuxue	×10⁸	U+00D7 U+0031 U+0030 U+2078	743	843
-新增	shuxue	×10⁻⁸	U+00D7 U+0031 U+0030 U+207B U+2078	743	843
-新增	shuxue	×10⁹	U+00D7 U+0031 U+0030 U+2079	743	843
-新增	shuxue	×10⁻⁹	U+00D7 U+0031 U+0030 U+207B U+2079	743	843
-新增	shuxue	×10¹⁰	U+00D7 U+0031 U+0030 U+00B9 U+2070	743	843
-新增	shuxue	×10⁻¹⁰	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2070	743	843
-新增	shuxue	10¹¹	U+0031 U+0030 U+00B9 U+00B9	743	843
-新增	shuxue	×10¹¹	U+00D7 U+0031 U+0030 U+00B9 U+00B9	743	843
-新增	shuxue	10⁻¹¹	U+0031 U+0030 U+207B U+00B9 U+00B9	743	843
-新增	shuxue	×10⁻¹¹	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B9	743	843
-新增	shuxue	×10¹²	U+00D7 U+0031 U+0030 U+00B9 U+00B2	743	843
-新增	shuxue	×10⁻¹²	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B2	743	843
-新增	shuxue	10¹³	U+0031 U+0030 U+00B9 U+00B3	743	843
-新增	shuxue	×10¹³	U+00D7 U+0031 U+0030 U+00B9 U+00B3	743	843
-新增	shuxue	10⁻¹³	U+0031 U+0030 U+207B U+00B9 U+00B3	743	843
-新增	shuxue	×10⁻¹³	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B3	743	843
-新增	shuxue	10¹⁴	U+0031 U+0030 U+00B9 U+2074	743	843
-新增	shuxue	×10¹⁴	U+00D7 U+0031 U+0030 U+00B9 U+2074	743	843
-新增	shuxue	10⁻¹⁴	U+0031 U+0030 U+207B U+00B9 U+2074	743	843
-新增	shuxue	×10⁻¹⁴	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2074	743	843
-新增	shuxue	×10¹⁵	U+00D7 U+0031 U+0030 U+00B9 U+2075	743	843
-新增	shuxue	×10⁻¹⁵	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2075	743	843
-新增	shuxue	10¹⁶	U+0031 U+0030 U+00B9 U+2076	743	843
-新增	shuxue	×10¹⁶	U+00D7 U+0031 U+0030 U+00B9 U+2076	743	843
-新增	shuxue	10⁻¹⁶	U+0031 U+0030 U+207B U+00B9 U+2076	743	843
-新增	shuxue	×10⁻¹⁶	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2076	743	843
-新增	shuxue	10¹⁷	U+0031 U+0030 U+00B9 U+2077	743	843
-新增	shuxue	×10¹⁷	U+00D7 U+0031 U+0030 U+00B9 U+2077	743	843
-新增	shuxue	10⁻¹⁷	U+0031 U+0030 U+207B U+00B9 U+2077	743	843
-新增	shuxue	×10⁻¹⁷	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2077	743	843
-新增	shuxue	×10¹⁸	U+00D7 U+0031 U+0030 U+00B9 U+2078	743	843
-新增	shuxue	×10⁻¹⁸	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2078	743	843
+新增	shuxue	x²	U+0078 U+00B2	743	869
+新增	shuxue	x³	U+0078 U+00B3	743	869
+新增	shuxue	xⁿ	U+0078 U+207F	743	869
+新增	shuxue	x⁻¹	U+0078 U+207B U+00B9	743	869
+新增	shuxue	y²	U+0079 U+00B2	743	869
+新增	shuxue	y³	U+0079 U+00B3	743	869
+新增	shuxue	yⁿ	U+0079 U+207F	743	869
+新增	shuxue	y⁻¹	U+0079 U+207B U+00B9	743	869
+新增	shuxue	z²	U+007A U+00B2	743	869
+新增	shuxue	z³	U+007A U+00B3	743	869
+新增	shuxue	zⁿ	U+007A U+207F	743	869
+新增	shuxue	z⁻¹	U+007A U+207B U+00B9	743	869
+新增	shuxue	a²	U+0061 U+00B2	743	869
+新增	shuxue	a³	U+0061 U+00B3	743	869
+新增	shuxue	aⁿ	U+0061 U+207F	743	869
+新增	shuxue	a⁻¹	U+0061 U+207B U+00B9	743	869
+新增	shuxue	b²	U+0062 U+00B2	743	869
+新增	shuxue	b³	U+0062 U+00B3	743	869
+新增	shuxue	bⁿ	U+0062 U+207F	743	869
+新增	shuxue	b⁻¹	U+0062 U+207B U+00B9	743	869
+新增	shuxue	n²	U+006E U+00B2	743	869
+新增	shuxue	n³	U+006E U+00B3	743	869
+新增	shuxue	nⁿ	U+006E U+207F	743	869
+新增	shuxue	n⁻¹	U+006E U+207B U+00B9	743	869
+新增	shuxue	t²	U+0074 U+00B2	743	869
+新增	shuxue	t³	U+0074 U+00B3	743	869
+新增	shuxue	tⁿ	U+0074 U+207F	743	869
+新增	shuxue	t⁻¹	U+0074 U+207B U+00B9	743	869
+新增	shuxue	10¹	U+0031 U+0030 U+00B9	743	869
+新增	shuxue	10⁻¹	U+0031 U+0030 U+207B U+00B9	743	869
+新增	shuxue	10²	U+0031 U+0030 U+00B2	743	869
+新增	shuxue	10⁻²	U+0031 U+0030 U+207B U+00B2	743	869
+新增	shuxue	10³	U+0031 U+0030 U+00B3	743	869
+新增	shuxue	10⁻³	U+0031 U+0030 U+207B U+00B3	743	869
+新增	shuxue	10⁴	U+0031 U+0030 U+2074	743	869
+新增	shuxue	10⁻⁴	U+0031 U+0030 U+207B U+2074	743	869
+新增	shuxue	10⁵	U+0031 U+0030 U+2075	743	869
+新增	shuxue	10⁻⁵	U+0031 U+0030 U+207B U+2075	743	869
+新增	shuxue	10⁶	U+0031 U+0030 U+2076	743	869
+新增	shuxue	10⁻⁶	U+0031 U+0030 U+207B U+2076	743	869
+新增	shuxue	10⁷	U+0031 U+0030 U+2077	743	869
+新增	shuxue	10⁻⁷	U+0031 U+0030 U+207B U+2077	743	869
+新增	shuxue	10⁸	U+0031 U+0030 U+2078	743	869
+新增	shuxue	10⁻⁸	U+0031 U+0030 U+207B U+2078	743	869
+新增	shuxue	10⁹	U+0031 U+0030 U+2079	743	869
+新增	shuxue	10⁻⁹	U+0031 U+0030 U+207B U+2079	743	869
+新增	shuxue	10¹⁰	U+0031 U+0030 U+00B9 U+2070	743	869
+新增	shuxue	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	743	869
+新增	shuxue	10¹²	U+0031 U+0030 U+00B9 U+00B2	743	869
+新增	shuxue	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	743	869
+新增	shuxue	10¹⁵	U+0031 U+0030 U+00B9 U+2075	743	869
+新增	shuxue	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	743	869
+新增	shuxue	10¹⁸	U+0031 U+0030 U+00B9 U+2078	743	869
+新增	shuxue	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	743	869
+新增	shuxue	×10¹	U+00D7 U+0031 U+0030 U+00B9	743	869
+新增	shuxue	×10⁻¹	U+00D7 U+0031 U+0030 U+207B U+00B9	743	869
+新增	shuxue	×10²	U+00D7 U+0031 U+0030 U+00B2	743	869
+新增	shuxue	×10⁻²	U+00D7 U+0031 U+0030 U+207B U+00B2	743	869
+新增	shuxue	×10³	U+00D7 U+0031 U+0030 U+00B3	743	869
+新增	shuxue	×10⁻³	U+00D7 U+0031 U+0030 U+207B U+00B3	743	869
+新增	shuxue	×10⁴	U+00D7 U+0031 U+0030 U+2074	743	869
+新增	shuxue	×10⁻⁴	U+00D7 U+0031 U+0030 U+207B U+2074	743	869
+新增	shuxue	×10⁵	U+00D7 U+0031 U+0030 U+2075	743	869
+新增	shuxue	×10⁻⁵	U+00D7 U+0031 U+0030 U+207B U+2075	743	869
+新增	shuxue	×10⁶	U+00D7 U+0031 U+0030 U+2076	743	869
+新增	shuxue	×10⁻⁶	U+00D7 U+0031 U+0030 U+207B U+2076	743	869
+新增	shuxue	×10⁷	U+00D7 U+0031 U+0030 U+2077	743	869
+新增	shuxue	×10⁻⁷	U+00D7 U+0031 U+0030 U+207B U+2077	743	869
+新增	shuxue	×10⁸	U+00D7 U+0031 U+0030 U+2078	743	869
+新增	shuxue	×10⁻⁸	U+00D7 U+0031 U+0030 U+207B U+2078	743	869
+新增	shuxue	×10⁹	U+00D7 U+0031 U+0030 U+2079	743	869
+新增	shuxue	×10⁻⁹	U+00D7 U+0031 U+0030 U+207B U+2079	743	869
+新增	shuxue	×10¹⁰	U+00D7 U+0031 U+0030 U+00B9 U+2070	743	869
+新增	shuxue	×10⁻¹⁰	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2070	743	869
+新增	shuxue	10¹¹	U+0031 U+0030 U+00B9 U+00B9	743	869
+新增	shuxue	×10¹¹	U+00D7 U+0031 U+0030 U+00B9 U+00B9	743	869
+新增	shuxue	10⁻¹¹	U+0031 U+0030 U+207B U+00B9 U+00B9	743	869
+新增	shuxue	×10⁻¹¹	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B9	743	869
+新增	shuxue	×10¹²	U+00D7 U+0031 U+0030 U+00B9 U+00B2	743	869
+新增	shuxue	×10⁻¹²	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B2	743	869
+新增	shuxue	10¹³	U+0031 U+0030 U+00B9 U+00B3	743	869
+新增	shuxue	×10¹³	U+00D7 U+0031 U+0030 U+00B9 U+00B3	743	869
+新增	shuxue	10⁻¹³	U+0031 U+0030 U+207B U+00B9 U+00B3	743	869
+新增	shuxue	×10⁻¹³	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B3	743	869
+新增	shuxue	10¹⁴	U+0031 U+0030 U+00B9 U+2074	743	869
+新增	shuxue	×10¹⁴	U+00D7 U+0031 U+0030 U+00B9 U+2074	743	869
+新增	shuxue	10⁻¹⁴	U+0031 U+0030 U+207B U+00B9 U+2074	743	869
+新增	shuxue	×10⁻¹⁴	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2074	743	869
+新增	shuxue	×10¹⁵	U+00D7 U+0031 U+0030 U+00B9 U+2075	743	869
+新增	shuxue	×10⁻¹⁵	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2075	743	869
+新增	shuxue	10¹⁶	U+0031 U+0030 U+00B9 U+2076	743	869
+新增	shuxue	×10¹⁶	U+00D7 U+0031 U+0030 U+00B9 U+2076	743	869
+新增	shuxue	10⁻¹⁶	U+0031 U+0030 U+207B U+00B9 U+2076	743	869
+新增	shuxue	×10⁻¹⁶	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2076	743	869
+新增	shuxue	10¹⁷	U+0031 U+0030 U+00B9 U+2077	743	869
+新增	shuxue	×10¹⁷	U+00D7 U+0031 U+0030 U+00B9 U+2077	743	869
+新增	shuxue	10⁻¹⁷	U+0031 U+0030 U+207B U+00B9 U+2077	743	869
+新增	shuxue	×10⁻¹⁷	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2077	743	869
+新增	shuxue	×10¹⁸	U+00D7 U+0031 U+0030 U+00B9 U+2078	743	869
+新增	shuxue	×10⁻¹⁸	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2078	743	869
+新增	shuxue	a⃗	U+0061 U+20D7	743	869
+新增	shuxue	b⃗	U+0062 U+20D7	743	869
+新增	shuxue	c⃗	U+0063 U+20D7	743	869
+新增	shuxue	d⃗	U+0064 U+20D7	743	869
+新增	shuxue	e⃗	U+0065 U+20D7	743	869
+新增	shuxue	f⃗	U+0066 U+20D7	743	869
+新增	shuxue	g⃗	U+0067 U+20D7	743	869
+新增	shuxue	h⃗	U+0068 U+20D7	743	869
+新增	shuxue	i⃗	U+0069 U+20D7	743	869
+新增	shuxue	j⃗	U+006A U+20D7	743	869
+新增	shuxue	k⃗	U+006B U+20D7	743	869
+新增	shuxue	l⃗	U+006C U+20D7	743	869
+新增	shuxue	m⃗	U+006D U+20D7	743	869
+新增	shuxue	n⃗	U+006E U+20D7	743	869
+新增	shuxue	o⃗	U+006F U+20D7	743	869
+新增	shuxue	p⃗	U+0070 U+20D7	743	869
+新增	shuxue	q⃗	U+0071 U+20D7	743	869
+新增	shuxue	r⃗	U+0072 U+20D7	743	869
+新增	shuxue	s⃗	U+0073 U+20D7	743	869
+新增	shuxue	t⃗	U+0074 U+20D7	743	869
+新增	shuxue	u⃗	U+0075 U+20D7	743	869
+新增	shuxue	v⃗	U+0076 U+20D7	743	869
+新增	shuxue	w⃗	U+0077 U+20D7	743	869
+新增	shuxue	x⃗	U+0078 U+20D7	743	869
+新增	shuxue	y⃗	U+0079 U+20D7	743	869
+新增	shuxue	z⃗	U+007A U+20D7	743	869
 新增	shuyujihe	∈	U+2208	0	1
 新增	shuzibianhao	1、	U+0031 U+3001	185	225
 新增	shuzibianhao	（1）	U+FF08 U+0031 U+FF09	185	225
@@ -3728,109 +6650,139 @@
 新增	suduzuhe	km/s	U+006B U+006D U+002F U+0073	0	6
 新增	suduzuhe	m/s²	U+006D U+002F U+0073 U+00B2	0	6
 新增	suoyisangedian	∴	U+2234	0	1
-新增	sxfh	x²	U+0078 U+00B2	743	843
-新增	sxfh	x³	U+0078 U+00B3	743	843
-新增	sxfh	xⁿ	U+0078 U+207F	743	843
-新增	sxfh	x⁻¹	U+0078 U+207B U+00B9	743	843
-新增	sxfh	y²	U+0079 U+00B2	743	843
-新增	sxfh	y³	U+0079 U+00B3	743	843
-新增	sxfh	yⁿ	U+0079 U+207F	743	843
-新增	sxfh	y⁻¹	U+0079 U+207B U+00B9	743	843
-新增	sxfh	z²	U+007A U+00B2	743	843
-新增	sxfh	z³	U+007A U+00B3	743	843
-新增	sxfh	zⁿ	U+007A U+207F	743	843
-新增	sxfh	z⁻¹	U+007A U+207B U+00B9	743	843
-新增	sxfh	a²	U+0061 U+00B2	743	843
-新增	sxfh	a³	U+0061 U+00B3	743	843
-新增	sxfh	aⁿ	U+0061 U+207F	743	843
-新增	sxfh	a⁻¹	U+0061 U+207B U+00B9	743	843
-新增	sxfh	b²	U+0062 U+00B2	743	843
-新增	sxfh	b³	U+0062 U+00B3	743	843
-新增	sxfh	bⁿ	U+0062 U+207F	743	843
-新增	sxfh	b⁻¹	U+0062 U+207B U+00B9	743	843
-新增	sxfh	n²	U+006E U+00B2	743	843
-新增	sxfh	n³	U+006E U+00B3	743	843
-新增	sxfh	nⁿ	U+006E U+207F	743	843
-新增	sxfh	n⁻¹	U+006E U+207B U+00B9	743	843
-新增	sxfh	t²	U+0074 U+00B2	743	843
-新增	sxfh	t³	U+0074 U+00B3	743	843
-新增	sxfh	tⁿ	U+0074 U+207F	743	843
-新增	sxfh	t⁻¹	U+0074 U+207B U+00B9	743	843
-新增	sxfh	10¹	U+0031 U+0030 U+00B9	743	843
-新增	sxfh	10⁻¹	U+0031 U+0030 U+207B U+00B9	743	843
-新增	sxfh	10²	U+0031 U+0030 U+00B2	743	843
-新增	sxfh	10⁻²	U+0031 U+0030 U+207B U+00B2	743	843
-新增	sxfh	10³	U+0031 U+0030 U+00B3	743	843
-新增	sxfh	10⁻³	U+0031 U+0030 U+207B U+00B3	743	843
-新增	sxfh	10⁴	U+0031 U+0030 U+2074	743	843
-新增	sxfh	10⁻⁴	U+0031 U+0030 U+207B U+2074	743	843
-新增	sxfh	10⁵	U+0031 U+0030 U+2075	743	843
-新增	sxfh	10⁻⁵	U+0031 U+0030 U+207B U+2075	743	843
-新增	sxfh	10⁶	U+0031 U+0030 U+2076	743	843
-新增	sxfh	10⁻⁶	U+0031 U+0030 U+207B U+2076	743	843
-新增	sxfh	10⁷	U+0031 U+0030 U+2077	743	843
-新增	sxfh	10⁻⁷	U+0031 U+0030 U+207B U+2077	743	843
-新增	sxfh	10⁸	U+0031 U+0030 U+2078	743	843
-新增	sxfh	10⁻⁸	U+0031 U+0030 U+207B U+2078	743	843
-新增	sxfh	10⁹	U+0031 U+0030 U+2079	743	843
-新增	sxfh	10⁻⁹	U+0031 U+0030 U+207B U+2079	743	843
-新增	sxfh	10¹⁰	U+0031 U+0030 U+00B9 U+2070	743	843
-新增	sxfh	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	743	843
-新增	sxfh	10¹²	U+0031 U+0030 U+00B9 U+00B2	743	843
-新增	sxfh	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	743	843
-新增	sxfh	10¹⁵	U+0031 U+0030 U+00B9 U+2075	743	843
-新增	sxfh	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	743	843
-新增	sxfh	10¹⁸	U+0031 U+0030 U+00B9 U+2078	743	843
-新增	sxfh	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	743	843
-新增	sxfh	×10¹	U+00D7 U+0031 U+0030 U+00B9	743	843
-新增	sxfh	×10⁻¹	U+00D7 U+0031 U+0030 U+207B U+00B9	743	843
-新增	sxfh	×10²	U+00D7 U+0031 U+0030 U+00B2	743	843
-新增	sxfh	×10⁻²	U+00D7 U+0031 U+0030 U+207B U+00B2	743	843
-新增	sxfh	×10³	U+00D7 U+0031 U+0030 U+00B3	743	843
-新增	sxfh	×10⁻³	U+00D7 U+0031 U+0030 U+207B U+00B3	743	843
-新增	sxfh	×10⁴	U+00D7 U+0031 U+0030 U+2074	743	843
-新增	sxfh	×10⁻⁴	U+00D7 U+0031 U+0030 U+207B U+2074	743	843
-新增	sxfh	×10⁵	U+00D7 U+0031 U+0030 U+2075	743	843
-新增	sxfh	×10⁻⁵	U+00D7 U+0031 U+0030 U+207B U+2075	743	843
-新增	sxfh	×10⁶	U+00D7 U+0031 U+0030 U+2076	743	843
-新增	sxfh	×10⁻⁶	U+00D7 U+0031 U+0030 U+207B U+2076	743	843
-新增	sxfh	×10⁷	U+00D7 U+0031 U+0030 U+2077	743	843
-新增	sxfh	×10⁻⁷	U+00D7 U+0031 U+0030 U+207B U+2077	743	843
-新增	sxfh	×10⁸	U+00D7 U+0031 U+0030 U+2078	743	843
-新增	sxfh	×10⁻⁸	U+00D7 U+0031 U+0030 U+207B U+2078	743	843
-新增	sxfh	×10⁹	U+00D7 U+0031 U+0030 U+2079	743	843
-新增	sxfh	×10⁻⁹	U+00D7 U+0031 U+0030 U+207B U+2079	743	843
-新增	sxfh	×10¹⁰	U+00D7 U+0031 U+0030 U+00B9 U+2070	743	843
-新增	sxfh	×10⁻¹⁰	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2070	743	843
-新增	sxfh	10¹¹	U+0031 U+0030 U+00B9 U+00B9	743	843
-新增	sxfh	×10¹¹	U+00D7 U+0031 U+0030 U+00B9 U+00B9	743	843
-新增	sxfh	10⁻¹¹	U+0031 U+0030 U+207B U+00B9 U+00B9	743	843
-新增	sxfh	×10⁻¹¹	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B9	743	843
-新增	sxfh	×10¹²	U+00D7 U+0031 U+0030 U+00B9 U+00B2	743	843
-新增	sxfh	×10⁻¹²	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B2	743	843
-新增	sxfh	10¹³	U+0031 U+0030 U+00B9 U+00B3	743	843
-新增	sxfh	×10¹³	U+00D7 U+0031 U+0030 U+00B9 U+00B3	743	843
-新增	sxfh	10⁻¹³	U+0031 U+0030 U+207B U+00B9 U+00B3	743	843
-新增	sxfh	×10⁻¹³	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B3	743	843
-新增	sxfh	10¹⁴	U+0031 U+0030 U+00B9 U+2074	743	843
-新增	sxfh	×10¹⁴	U+00D7 U+0031 U+0030 U+00B9 U+2074	743	843
-新增	sxfh	10⁻¹⁴	U+0031 U+0030 U+207B U+00B9 U+2074	743	843
-新增	sxfh	×10⁻¹⁴	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2074	743	843
-新增	sxfh	×10¹⁵	U+00D7 U+0031 U+0030 U+00B9 U+2075	743	843
-新增	sxfh	×10⁻¹⁵	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2075	743	843
-新增	sxfh	10¹⁶	U+0031 U+0030 U+00B9 U+2076	743	843
-新增	sxfh	×10¹⁶	U+00D7 U+0031 U+0030 U+00B9 U+2076	743	843
-新增	sxfh	10⁻¹⁶	U+0031 U+0030 U+207B U+00B9 U+2076	743	843
-新增	sxfh	×10⁻¹⁶	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2076	743	843
-新增	sxfh	10¹⁷	U+0031 U+0030 U+00B9 U+2077	743	843
-新增	sxfh	×10¹⁷	U+00D7 U+0031 U+0030 U+00B9 U+2077	743	843
-新增	sxfh	10⁻¹⁷	U+0031 U+0030 U+207B U+00B9 U+2077	743	843
-新增	sxfh	×10⁻¹⁷	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2077	743	843
-新增	sxfh	×10¹⁸	U+00D7 U+0031 U+0030 U+00B9 U+2078	743	843
-新增	sxfh	×10⁻¹⁸	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2078	743	843
+新增	sxfh	x²	U+0078 U+00B2	743	869
+新增	sxfh	x³	U+0078 U+00B3	743	869
+新增	sxfh	xⁿ	U+0078 U+207F	743	869
+新增	sxfh	x⁻¹	U+0078 U+207B U+00B9	743	869
+新增	sxfh	y²	U+0079 U+00B2	743	869
+新增	sxfh	y³	U+0079 U+00B3	743	869
+新增	sxfh	yⁿ	U+0079 U+207F	743	869
+新增	sxfh	y⁻¹	U+0079 U+207B U+00B9	743	869
+新增	sxfh	z²	U+007A U+00B2	743	869
+新增	sxfh	z³	U+007A U+00B3	743	869
+新增	sxfh	zⁿ	U+007A U+207F	743	869
+新增	sxfh	z⁻¹	U+007A U+207B U+00B9	743	869
+新增	sxfh	a²	U+0061 U+00B2	743	869
+新增	sxfh	a³	U+0061 U+00B3	743	869
+新增	sxfh	aⁿ	U+0061 U+207F	743	869
+新增	sxfh	a⁻¹	U+0061 U+207B U+00B9	743	869
+新增	sxfh	b²	U+0062 U+00B2	743	869
+新增	sxfh	b³	U+0062 U+00B3	743	869
+新增	sxfh	bⁿ	U+0062 U+207F	743	869
+新增	sxfh	b⁻¹	U+0062 U+207B U+00B9	743	869
+新增	sxfh	n²	U+006E U+00B2	743	869
+新增	sxfh	n³	U+006E U+00B3	743	869
+新增	sxfh	nⁿ	U+006E U+207F	743	869
+新增	sxfh	n⁻¹	U+006E U+207B U+00B9	743	869
+新增	sxfh	t²	U+0074 U+00B2	743	869
+新增	sxfh	t³	U+0074 U+00B3	743	869
+新增	sxfh	tⁿ	U+0074 U+207F	743	869
+新增	sxfh	t⁻¹	U+0074 U+207B U+00B9	743	869
+新增	sxfh	10¹	U+0031 U+0030 U+00B9	743	869
+新增	sxfh	10⁻¹	U+0031 U+0030 U+207B U+00B9	743	869
+新增	sxfh	10²	U+0031 U+0030 U+00B2	743	869
+新增	sxfh	10⁻²	U+0031 U+0030 U+207B U+00B2	743	869
+新增	sxfh	10³	U+0031 U+0030 U+00B3	743	869
+新增	sxfh	10⁻³	U+0031 U+0030 U+207B U+00B3	743	869
+新增	sxfh	10⁴	U+0031 U+0030 U+2074	743	869
+新增	sxfh	10⁻⁴	U+0031 U+0030 U+207B U+2074	743	869
+新增	sxfh	10⁵	U+0031 U+0030 U+2075	743	869
+新增	sxfh	10⁻⁵	U+0031 U+0030 U+207B U+2075	743	869
+新增	sxfh	10⁶	U+0031 U+0030 U+2076	743	869
+新增	sxfh	10⁻⁶	U+0031 U+0030 U+207B U+2076	743	869
+新增	sxfh	10⁷	U+0031 U+0030 U+2077	743	869
+新增	sxfh	10⁻⁷	U+0031 U+0030 U+207B U+2077	743	869
+新增	sxfh	10⁸	U+0031 U+0030 U+2078	743	869
+新增	sxfh	10⁻⁸	U+0031 U+0030 U+207B U+2078	743	869
+新增	sxfh	10⁹	U+0031 U+0030 U+2079	743	869
+新增	sxfh	10⁻⁹	U+0031 U+0030 U+207B U+2079	743	869
+新增	sxfh	10¹⁰	U+0031 U+0030 U+00B9 U+2070	743	869
+新增	sxfh	10⁻¹⁰	U+0031 U+0030 U+207B U+00B9 U+2070	743	869
+新增	sxfh	10¹²	U+0031 U+0030 U+00B9 U+00B2	743	869
+新增	sxfh	10⁻¹²	U+0031 U+0030 U+207B U+00B9 U+00B2	743	869
+新增	sxfh	10¹⁵	U+0031 U+0030 U+00B9 U+2075	743	869
+新增	sxfh	10⁻¹⁵	U+0031 U+0030 U+207B U+00B9 U+2075	743	869
+新增	sxfh	10¹⁸	U+0031 U+0030 U+00B9 U+2078	743	869
+新增	sxfh	10⁻¹⁸	U+0031 U+0030 U+207B U+00B9 U+2078	743	869
+新增	sxfh	×10¹	U+00D7 U+0031 U+0030 U+00B9	743	869
+新增	sxfh	×10⁻¹	U+00D7 U+0031 U+0030 U+207B U+00B9	743	869
+新增	sxfh	×10²	U+00D7 U+0031 U+0030 U+00B2	743	869
+新增	sxfh	×10⁻²	U+00D7 U+0031 U+0030 U+207B U+00B2	743	869
+新增	sxfh	×10³	U+00D7 U+0031 U+0030 U+00B3	743	869
+新增	sxfh	×10⁻³	U+00D7 U+0031 U+0030 U+207B U+00B3	743	869
+新增	sxfh	×10⁴	U+00D7 U+0031 U+0030 U+2074	743	869
+新增	sxfh	×10⁻⁴	U+00D7 U+0031 U+0030 U+207B U+2074	743	869
+新增	sxfh	×10⁵	U+00D7 U+0031 U+0030 U+2075	743	869
+新增	sxfh	×10⁻⁵	U+00D7 U+0031 U+0030 U+207B U+2075	743	869
+新增	sxfh	×10⁶	U+00D7 U+0031 U+0030 U+2076	743	869
+新增	sxfh	×10⁻⁶	U+00D7 U+0031 U+0030 U+207B U+2076	743	869
+新增	sxfh	×10⁷	U+00D7 U+0031 U+0030 U+2077	743	869
+新增	sxfh	×10⁻⁷	U+00D7 U+0031 U+0030 U+207B U+2077	743	869
+新增	sxfh	×10⁸	U+00D7 U+0031 U+0030 U+2078	743	869
+新增	sxfh	×10⁻⁸	U+00D7 U+0031 U+0030 U+207B U+2078	743	869
+新增	sxfh	×10⁹	U+00D7 U+0031 U+0030 U+2079	743	869
+新增	sxfh	×10⁻⁹	U+00D7 U+0031 U+0030 U+207B U+2079	743	869
+新增	sxfh	×10¹⁰	U+00D7 U+0031 U+0030 U+00B9 U+2070	743	869
+新增	sxfh	×10⁻¹⁰	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2070	743	869
+新增	sxfh	10¹¹	U+0031 U+0030 U+00B9 U+00B9	743	869
+新增	sxfh	×10¹¹	U+00D7 U+0031 U+0030 U+00B9 U+00B9	743	869
+新增	sxfh	10⁻¹¹	U+0031 U+0030 U+207B U+00B9 U+00B9	743	869
+新增	sxfh	×10⁻¹¹	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B9	743	869
+新增	sxfh	×10¹²	U+00D7 U+0031 U+0030 U+00B9 U+00B2	743	869
+新增	sxfh	×10⁻¹²	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B2	743	869
+新增	sxfh	10¹³	U+0031 U+0030 U+00B9 U+00B3	743	869
+新增	sxfh	×10¹³	U+00D7 U+0031 U+0030 U+00B9 U+00B3	743	869
+新增	sxfh	10⁻¹³	U+0031 U+0030 U+207B U+00B9 U+00B3	743	869
+新增	sxfh	×10⁻¹³	U+00D7 U+0031 U+0030 U+207B U+00B9 U+00B3	743	869
+新增	sxfh	10¹⁴	U+0031 U+0030 U+00B9 U+2074	743	869
+新增	sxfh	×10¹⁴	U+00D7 U+0031 U+0030 U+00B9 U+2074	743	869
+新增	sxfh	10⁻¹⁴	U+0031 U+0030 U+207B U+00B9 U+2074	743	869
+新增	sxfh	×10⁻¹⁴	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2074	743	869
+新增	sxfh	×10¹⁵	U+00D7 U+0031 U+0030 U+00B9 U+2075	743	869
+新增	sxfh	×10⁻¹⁵	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2075	743	869
+新增	sxfh	10¹⁶	U+0031 U+0030 U+00B9 U+2076	743	869
+新增	sxfh	×10¹⁶	U+00D7 U+0031 U+0030 U+00B9 U+2076	743	869
+新增	sxfh	10⁻¹⁶	U+0031 U+0030 U+207B U+00B9 U+2076	743	869
+新增	sxfh	×10⁻¹⁶	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2076	743	869
+新增	sxfh	10¹⁷	U+0031 U+0030 U+00B9 U+2077	743	869
+新增	sxfh	×10¹⁷	U+00D7 U+0031 U+0030 U+00B9 U+2077	743	869
+新增	sxfh	10⁻¹⁷	U+0031 U+0030 U+207B U+00B9 U+2077	743	869
+新增	sxfh	×10⁻¹⁷	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2077	743	869
+新增	sxfh	×10¹⁸	U+00D7 U+0031 U+0030 U+00B9 U+2078	743	869
+新增	sxfh	×10⁻¹⁸	U+00D7 U+0031 U+0030 U+207B U+00B9 U+2078	743	869
+新增	sxfh	a⃗	U+0061 U+20D7	743	869
+新增	sxfh	b⃗	U+0062 U+20D7	743	869
+新增	sxfh	c⃗	U+0063 U+20D7	743	869
+新增	sxfh	d⃗	U+0064 U+20D7	743	869
+新增	sxfh	e⃗	U+0065 U+20D7	743	869
+新增	sxfh	f⃗	U+0066 U+20D7	743	869
+新增	sxfh	g⃗	U+0067 U+20D7	743	869
+新增	sxfh	h⃗	U+0068 U+20D7	743	869
+新增	sxfh	i⃗	U+0069 U+20D7	743	869
+新增	sxfh	j⃗	U+006A U+20D7	743	869
+新增	sxfh	k⃗	U+006B U+20D7	743	869
+新增	sxfh	l⃗	U+006C U+20D7	743	869
+新增	sxfh	m⃗	U+006D U+20D7	743	869
+新增	sxfh	n⃗	U+006E U+20D7	743	869
+新增	sxfh	o⃗	U+006F U+20D7	743	869
+新增	sxfh	p⃗	U+0070 U+20D7	743	869
+新增	sxfh	q⃗	U+0071 U+20D7	743	869
+新增	sxfh	r⃗	U+0072 U+20D7	743	869
+新增	sxfh	s⃗	U+0073 U+20D7	743	869
+新增	sxfh	t⃗	U+0074 U+20D7	743	869
+新增	sxfh	u⃗	U+0075 U+20D7	743	869
+新增	sxfh	v⃗	U+0076 U+20D7	743	869
+新增	sxfh	w⃗	U+0077 U+20D7	743	869
+新增	sxfh	x⃗	U+0078 U+20D7	743	869
+新增	sxfh	y⃗	U+0079 U+20D7	743	869
+新增	sxfh	z⃗	U+007A U+20D7	743	869
+新增	sydth	ꜞ	U+A71E	0	1
 新增	syhl	SO₃	U+0053 U+004F U+2083	0	1
 新增	syhst	Fe₃O₄	U+0046 U+0065 U+2083 U+004F U+2084	0	1
 新增	sysgd	∴	U+2234	0	1
+新增	sysjt	ꜛ	U+A71B	0	1
+新增	syth	ꜝ	U+A71D	0	1
+新增	syxjt	ꜜ	U+A71C	0	1
 新增	szbh	1、	U+0031 U+3001	185	225
 新增	szbh	（1）	U+FF08 U+0031 U+FF09	185	225
 新增	szbh	2、	U+0032 U+3001	185	225
@@ -3938,6 +6890,7 @@
 新增	wkms	μg/L	U+03BC U+0067 U+002F U+004C	0	1
 新增	wmems	μmol/L	U+03BC U+006D U+006F U+006C U+002F U+004C	0	1
 新增	wshi	W·h	U+0057 U+00B7 U+0068	0	1
+新增	xasdshxhjq	𝼌	U+1DF0C	0	1
 新增	xb	ᵦ	U+1D66	40	44
 新增	xb	ᵨ	U+1D68	40	44
 新增	xb	ᵩ	U+1D69	40	44
@@ -3948,6 +6901,7 @@
 新增	xbh	ₕ	U+2095	0	1
 新增	xbi	ᵢ	U+1D62	0	1
 新增	xbk	ₖ	U+2096	0	1
+新增	xbkomgdcsg	𝽵	U+1DF75	0	1
 新增	xbm	ₘ	U+2098	0	1
 新增	xbn	ₙ	U+2099	0	1
 新增	xbo	ₒ	U+2092	0	1
@@ -3967,7 +6921,11 @@
 新增	xdencimi	xⁿ	U+0078 U+207F	0	1
 新增	xdesancifang	x³	U+0078 U+00B3	0	1
 新增	xdfym	x⁻¹	U+0078 U+207B U+00B9	0	1
+新增	xdlrehdjsg	𝼡	U+1DF21	0	1
 新增	xdncm	xⁿ	U+0078 U+207F	0	1
+新增	xdyfddzdyf	꭛	U+AB5B	0	1
+新增	xdytdxjjch	𝾓	U+1DF93	0	1
+新增	xehdjsghyd	𝼣	U+1DF23	0	1
 新增	xiabanyuano	ᴗ	U+1D17	0	1
 新增	xiabiao	ᵦ	U+1D66	37	41
 新增	xiabiao	ᵨ	U+1D68	37	41
@@ -4027,15 +6985,120 @@
 新增	xialianzhuoyinesecayin	d͜ʑ	U+0064 U+035C U+0291	0	1
 新增	xialianzhuoyinhousaicayin	d͜ʒ	U+0064 U+035C U+0292	0	1
 新增	xialianzhuoyinhousecayin	d͜ʒ	U+0064 U+035C U+0292	0	1
+新增	xianglh	h⃗	U+0068 U+20D7	0	1
+新增	xianglianga	a⃗	U+0061 U+20D7	0	1
+新增	xiangliangb	b⃗	U+0062 U+20D7	0	1
+新增	xiangliangc	c⃗	U+0063 U+20D7	0	1
+新增	xiangliangd	d⃗	U+0064 U+20D7	0	1
+新增	xiangliange	e⃗	U+0065 U+20D7	0	1
+新增	xiangliangf	f⃗	U+0066 U+20D7	0	1
+新增	xiangliangg	g⃗	U+0067 U+20D7	0	1
+新增	xiangliangh	h⃗	U+0068 U+20D7	0	1
+新增	xiangliangi	i⃗	U+0069 U+20D7	0	1
+新增	xiangliangj	j⃗	U+006A U+20D7	0	1
+新增	xiangliangk	k⃗	U+006B U+20D7	0	1
+新增	xiangliangl	l⃗	U+006C U+20D7	0	1
+新增	xiangliangm	m⃗	U+006D U+20D7	0	1
+新增	xiangliangn	n⃗	U+006E U+20D7	0	1
+新增	xiangliango	o⃗	U+006F U+20D7	0	1
+新增	xiangliangp	p⃗	U+0070 U+20D7	0	1
+新增	xiangliangq	q⃗	U+0071 U+20D7	0	1
+新增	xiangliangr	r⃗	U+0072 U+20D7	0	1
+新增	xiangliangs	s⃗	U+0073 U+20D7	0	1
+新增	xiangliangt	t⃗	U+0074 U+20D7	0	1
+新增	xiangliangu	u⃗	U+0075 U+20D7	0	1
+新增	xiangliangv	v⃗	U+0076 U+20D7	0	1
+新增	xiangliangw	w⃗	U+0077 U+20D7	0	1
+新增	xiangliangx	x⃗	U+0078 U+20D7	0	1
+新增	xiangliangy	y⃗	U+0079 U+20D7	0	1
+新增	xiangliangz	z⃗	U+007A U+20D7	0	1
+新增	xiangliangzimu	a⃗	U+0061 U+20D7	0	26
+新增	xiangliangzimu	b⃗	U+0062 U+20D7	0	26
+新增	xiangliangzimu	c⃗	U+0063 U+20D7	0	26
+新增	xiangliangzimu	d⃗	U+0064 U+20D7	0	26
+新增	xiangliangzimu	e⃗	U+0065 U+20D7	0	26
+新增	xiangliangzimu	f⃗	U+0066 U+20D7	0	26
+新增	xiangliangzimu	g⃗	U+0067 U+20D7	0	26
+新增	xiangliangzimu	h⃗	U+0068 U+20D7	0	26
+新增	xiangliangzimu	i⃗	U+0069 U+20D7	0	26
+新增	xiangliangzimu	j⃗	U+006A U+20D7	0	26
+新增	xiangliangzimu	k⃗	U+006B U+20D7	0	26
+新增	xiangliangzimu	l⃗	U+006C U+20D7	0	26
+新增	xiangliangzimu	m⃗	U+006D U+20D7	0	26
+新增	xiangliangzimu	n⃗	U+006E U+20D7	0	26
+新增	xiangliangzimu	o⃗	U+006F U+20D7	0	26
+新增	xiangliangzimu	p⃗	U+0070 U+20D7	0	26
+新增	xiangliangzimu	q⃗	U+0071 U+20D7	0	26
+新增	xiangliangzimu	r⃗	U+0072 U+20D7	0	26
+新增	xiangliangzimu	s⃗	U+0073 U+20D7	0	26
+新增	xiangliangzimu	t⃗	U+0074 U+20D7	0	26
+新增	xiangliangzimu	u⃗	U+0075 U+20D7	0	26
+新增	xiangliangzimu	v⃗	U+0076 U+20D7	0	26
+新增	xiangliangzimu	w⃗	U+0077 U+20D7	0	26
+新增	xiangliangzimu	x⃗	U+0078 U+20D7	0	26
+新增	xiangliangzimu	y⃗	U+0079 U+20D7	0	26
+新增	xiangliangzimu	z⃗	U+007A U+20D7	0	26
+新增	xianglj	j⃗	U+006A U+20D7	0	1
+新增	xianglx	x⃗	U+0078 U+20D7	0	1
+新增	xiangly	y⃗	U+0079 U+20D7	0	1
 新增	xiaosuangenlizi	NO₃⁻	U+004E U+004F U+2083 U+207B	0	1
 新增	xiaosuangenlizihuaxueshi	NO₃⁻	U+004E U+004F U+2083 U+207B	0	1
 新增	xiaosuanhuaxueshi	HNO₃	U+0048 U+004E U+004F U+2083	0	1
 新增	xiaosuda	NaHCO₃	U+004E U+0061 U+0048 U+0043 U+004F U+2083	0	1
 新增	xiaosudahuaxueshi	NaHCO₃	U+004E U+0061 U+0048 U+0043 U+004F U+2083	0	1
+新增	xiaoxbt	ꞵ	U+A7B5	0	1
+新增	xiaoxdha	𝽁	U+1DF41	0	1
+新增	xiaoxdhe	ꬳ	U+AB33	0	1
+新增	xiaoxdhh	𝽆	U+1DF46	0	1
 新增	xiaoxdxp	ᴨ	U+1D28	0	1
+新增	xiaoxh	ꜧ	U+A727	0	1
+新增	xiaoxieaa	ꜳ	U+A733	0	1
+新增	xiaoxieafanxiangzhongyangyuanyin	ꬱ	U+AB31	0	1
+新增	xiaoxieaidedaiegou	𝼯	U+1DF2F	0	1
+新增	xiaoxieaijixueaiyin	ꜥ	U+A725	0	1
+新增	xiaoxieaijixuealiefu	ꜣ	U+A723	0	1
+新增	xiaoxieairidaiegou	𝼘	U+1DF18	0	1
+新增	xiaoxieaishendaishuanghengxian	𝼋	U+1DF0B	0	1
+新增	xiaoxieaishendaishuanghengxianhejuanqu	𝼌	U+1DF0C	0	1
+新增	xiaoxieaishenherhezimu	𝽢	U+1DF62	0	1
+新增	xiaoxieao	ꜵ	U+A735	0	1
+新增	xiaoxieau	ꜷ	U+A737	0	1
+新增	xiaoxieav	ꜹ	U+A739	0	1
+新增	xiaoxieavdaishuipinghengxian	ꜻ	U+A73B	0	1
+新增	xiaoxieay	ꜽ	U+A73D	0	1
+新增	xiaoxiebana	𝽚	U+1DF5A	0	1
 新增	xiaoxiebangeh	ⱶ	U+2C76	0	1
+新增	xiaoxiebdaihuashi	ꞗ	U+A797	0	1
+新增	xiaoxiebeitadaiegou	𝼻	U+1DF3B	0	1
+新增	xiaoxiebikoudaotig	ꟑ	U+A7D1	0	1
+新增	xiaoxiebikououmigadaichangshugan	𝽵	U+1DF75	0	1
+新增	xiaoxiecdaidaihuanruanyingou	𝾑	U+1DF91	0	1
+新增	xiaoxiecdaidixiexian	𝾐	U+1DF90	0	1
+新增	xiaoxiecdaiegou	ꞔ	U+A794	0	1
+新增	xiaoxiecdaihengxian	ꞓ	U+A793	0	1
+新增	xiaoxiecdaijuanshegou	𝼝	U+1DF1D	0	1
+新增	xiaoxiecdaiyouhuan	𝾒	U+1DF92	0	1
+新增	xiaoxiechangsdaidingbuhuan	𝾖	U+1DF96	0	1
+新增	xiaoxiecon	ꝯ	U+A76F	0	1
 新增	xiaoxiedaidianyueyaxigema	ͼ	U+037C	0	1
 新增	xiaoxiedaigouw	ⱳ	U+2C73	0	1
+新增	xiaoxiedaihenga	𝽁	U+1DF41	0	1
+新增	xiaoxiedaihengaerfa	ꬰ	U+AB30	0	1
+新增	xiaoxiedaihengbikououmiga	𝽓	U+1DF53	0	1
+新增	xiaoxiedaihenge	ꬳ	U+AB33	0	1
+新增	xiaoxiedaihengenge	𝽏	U+1DF4F	0	1
+新增	xiaoxiedaihengh	𝽆	U+1DF46	0	1
+新增	xiaoxiedaihenghdaigou	𝽇	U+1DF47	0	1
+新增	xiaoxiedaihengk	𝽉	U+1DF49	0	1
+新增	xiaoxiedaihengkaikoue	𝽄	U+1DF44	0	1
+新增	xiaoxiedaihengkaikouo	𝽂	U+1DF42	0	1
+新增	xiaoxiedaihengm	𝽋	U+1DF4B	0	1
+新增	xiaoxiedaihengmdaigou	𝽌	U+1DF4C	0	1
+新增	xiaoxiedaihengn	𝽎	U+1DF4E	0	1
+新增	xiaoxiedaihengv	𝽒	U+1DF52	0	1
+新增	xiaoxiedaihengw	𝼿	U+1DF3F	0	1
+新增	xiaoxiedaihengxi	𝽔	U+1DF54	0	1
+新增	xiaoxiedaihengxuanzhuanh	𝼾	U+1DF3E	0	1
 新增	xiaoxiedaihuaa	ⱥ	U+2C65	0	1
 新增	xiaoxiedaijuanquv	ⱴ	U+2C74	0	1
 新增	xiaoxiedaiquekoue	ⱸ	U+2C78	0	1
@@ -4044,16 +7107,80 @@
 新增	xiaoxiedaixiashenbuz	ⱬ	U+2C6C	0	1
 新增	xiaoxiedaixiehuat	ⱦ	U+2C66	0	1
 新增	xiaoxiedaiyougouv	ⱱ	U+2C71	0	1
+新增	xiaoxiedaotid	ꝺ	U+A77A	0	1
+新增	xiaoxiedaotif	ꝼ	U+A77C	0	1
+新增	xiaoxiedaotir	ꞃ	U+A783	0	1
+新增	xiaoxiedaotis	ꞅ	U+A785	0	1
+新增	xiaoxiedaotit	ꞇ	U+A787	0	1
+新增	xiaoxiedaozhiaerfa	ꭤ	U+AB64	0	1
+新增	xiaoxiedaozhioe	ꭀ	U+AB40	0	1
+新增	xiaoxieddaiduanhuafugai	ꟈ	U+A7C8	0	1
+新增	xiaoxieddaigouheegou	𝼭	U+1DF2D	0	1
+新增	xiaoxieddaizhongweizuogou	𝼥	U+1DF25	0	1
+新增	xiaoxiederierhezimudaiegou	𝼒	U+1DF12	0	1
+新增	xiaoxiederierhezimudaijuanqu	𝼫	U+1DF2B	0	1
+新增	xiaoxiederierhezimudaijuanshegou	𝼙	U+1DF19	0	1
+新增	xiaoxiediaideerhezimu	𝼟	U+1DF1F	0	1
+新增	xiaoxiedilerierhezimu	𝼠	U+1DF20	0	1
+新增	xiaoxiedilerierhezimudaijuanshegou	𝼡	U+1DF21	0	1
+新增	xiaoxieduankail	ꝇ	U+A747	0	1
+新增	xiaoxiedum	ꝱ	U+A771	0	1
+新增	xiaoxiedyuantidaixiajiangjiaochahuan	𝾓	U+1DF93	0	1
+新增	xiaoxiedzerhezimudaiegou	𝼮	U+1DF2E	0	1
+新增	xiaoxiedzerhezimudaijuanshegou	ꭦ	U+AB66	0	1
+新增	xiaoxieedaihuashi	ꬴ	U+AB34	0	1
+新增	xiaoxieehuae	ꭡ	U+AB61	0	1
+新增	xiaoxieengedaiegou	𝼔	U+1DF14	0	1
+新增	xiaoxieengedaijiaochawei	ꬼ	U+AB3C	0	1
+新增	xiaoxieet	ꝫ	U+A76B	0	1
+新增	xiaoxiefanxiangbanh	ꟶ	U+A7F6	0	1
+新增	xiaoxiefanxiangcdaidian	ꜿ	U+A73F	0	1
 新增	xiaoxiefanxiangdaidianyueyaxigema	ͽ	U+037D	0	1
+新增	xiaoxiefanxiangenge	𝼇	U+1DF07	0	1
+新增	xiaoxiefanxiangk	𝼃	U+1DF03	0	1
+新增	xiaoxiefanxiangshouxietig	𝼁	U+1DF01	0	1
+新增	xiaoxiefanxiangsikelupuer	𝽭	U+1DF6D	0	1
+新增	xiaoxiefanxiangtherhezimu	𝽤	U+1DF64	0	1
+新增	xiaoxiefanxiangu	𝽿	U+1DF7F	0	1
 新增	xiaoxiefanxiangyueyaxigema	ͻ	U+037B	0	1
+新增	xiaoxiefanxiangz	𝽦	U+1DF66	0	1
+新增	xiaoxiefdaihua	ꞙ	U+A799	0	1
+新增	xiaoxiefeidaiegou	𝼳	U+1DF33	0	1
+新增	xiaoxiefenerhezimudaichanyin	𝼀	U+1DF00	0	1
+新增	xiaoxiefenlieo	𝽘	U+1DF58	0	1
+新增	xiaoxiefenlieu	𝽙	U+1DF59	0	1
 新增	xiaoxiefenyinyueta	ϊ	U+03CA	0	1
 新增	xiaoxiefenyinyupuxilong	ϋ	U+03CB	0	1
 新增	xiaoxiefenyinzhongyinyueta	ΐ	U+0390	0	1
 新增	xiaoxiefenyinzhongyinyupuxilong	ΰ	U+03B0	0	1
+新增	xiaoxiegamadaiegou	𝼱	U+1DF31	0	1
+新增	xiaoxiegdaihuaheegou	𝽅	U+1DF45	0	1
+新增	xiaoxiegdaiqingxiehua	ꞡ	U+A7A1	0	1
+新增	xiaoxiegetetie	ꬲ	U+AB32	0	1
+新增	xiaoxiegetetio	ꬽ	U+AB3D	0	1
+新增	xiaoxiegetetiodaihua	ꬾ	U+AB3E	0	1
+新增	xiaoxiegubolano	ꟁ	U+A7C1	0	1
 新增	xiaoxiegukepa	ϙ	U+03D9	0	1
 新增	xiaoxiegusangpi	ͳ	U+0373	0	1
+新增	xiaoxiehdaiegou	ꞕ	U+A795	0	1
+新增	xiaoxiehdaihuaheegou	𝼲	U+1DF32	0	1
+新增	xiaoxieheng	ꜧ	U+A727	0	1
 新增	xiaoxieheta	ͱ	U+0371	0	1
+新增	xiaoxiehoua	ꞻ	U+A7BB	0	1
+新增	xiaoxiehoui	ꞽ	U+A7BD	0	1
+新增	xiaoxiehouu	ꞿ	U+A7BF	0	1
+新增	xiaoxieidaidibubianwei	𝽰	U+1DF70	0	1
+新增	xiaoxieidaihuahejuanshegou	𝼚	U+1DF1A	0	1
+新增	xiaoxieie	𝽝	U+1DF5D	0	1
+新增	xiaoxieis	ꝭ	U+A76D	0	1
+新增	xiaoxiejixianaishen	ꭍ	U+AB4D	0	1
+新增	xiaoxiekaikouodaihua	ꬿ	U+AB3F	0	1
+新增	xiaoxiekaikouoe	ꭢ	U+AB62	0	1
 新增	xiaoxiekayi	ϗ	U+03D7	0	1
+新增	xiaoxiekdaiduijiaohua	ꝃ	U+A743	0	1
+新增	xiaoxiekdaihua	ꝁ	U+A741	0	1
+新增	xiaoxiekdaihuaheduijiaohua	ꝅ	U+A745	0	1
+新增	xiaoxiekdaiqingxiehua	ꞣ	U+A7A3	0	1
 新增	xiaoxiekepa	ϟ	U+03DF	0	1
 新增	xiaoxiekeputedeyi	ϯ	U+03EF	0	1
 新增	xiaoxiekeputefeiyi	ϥ	U+03E5	0	1
@@ -4062,18 +7189,150 @@
 新增	xiaoxiekeputekaiyi	ϧ	U+03E7	0	1
 新增	xiaoxiekeputexieyi	ϣ	U+03E3	0	1
 新增	xiaoxiekeputexima	ϭ	U+03ED	0	1
+新增	xiaoxiekuatelilve	ꜭ	U+A72D	0	1
+新增	xiaoxiekuatelilvedaidouhao	ꜯ	U+A72F	0	1
+新增	xiaoxielachangcherhezimu	𝽛	U+1DF5B	0	1
+新增	xiaoxielachangi	𝽱	U+1DF71	0	1
+新增	xiaoxielachangtherhezimu	𝽣	U+1DF63	0	1
+新增	xiaoxieldaidaozhihengwos	ꬷ	U+AB37	0	1
+新增	xiaoxieldaigaohua	ꝉ	U+A749	0	1
+新增	xiaoxieldaijuanshegouheyaodai	ꞎ	U+A78E	0	1
+新增	xiaoxieldaishuangzhongbubolangxian	ꬸ	U+AB38	0	1
+新增	xiaoxieldaiyaodaiheegou	𝼓	U+1DF13	0	1
+新增	xiaoxieldaiyugou	𝼑	U+1DF11	0	1
+新增	xiaoxieldaizhongbuquan	ꬹ	U+AB39	0	1
+新增	xiaoxieldaizhongweizuogou	𝼦	U+1DF26	0	1
+新增	xiaoxieleridaijuanqu	𝽧	U+1DF67	0	1
+新增	xiaoxieleridaijuanshegou	𝼅	U+1DF05	0	1
+新增	xiaoxielianzichangsdaixiashenbus	𝾕	U+1DF95	0	1
 新增	xiaoxielianziue	ᵫ	U+1D6B	0	1
+新增	xiaoxielum	ꝲ	U+A772	0	1
+新增	xiaoxiemadengr	ꭅ	U+AB45	0	1
+新增	xiaoxiemdaijiaochawei	ꬺ	U+AB3A	0	1
+新增	xiaoxiemum	ꝳ	U+A773	0	1
+新增	xiaoxiendaijiaochawei	ꬻ	U+AB3B	0	1
+新增	xiaoxiendaiqingxiehua	ꞥ	U+A7A5	0	1
+新增	xiaoxiendaixiashenbu	ꞑ	U+A791	0	1
+新增	xiaoxiendaizhongweizuogou	𝼧	U+1DF27	0	1
 新增	xiaoxieneixiaquano	ⱺ	U+2C7A	0	1
+新增	xiaoxienum	ꝴ	U+A774	0	1
+新增	xiaoxieodaichanghuafugai	ꝋ	U+A74B	0	1
+新增	xiaoxieodaihuan	ꝍ	U+A74D	0	1
+新增	xiaoxieodaijuanqu	𝽳	U+1DF73	0	1
+新增	xiaoxieodaijuanshegou	𝼛	U+1DF1B	0	1
+新增	xiaoxieoierhezimu	𝽞	U+1DF5E	0	1
+新增	xiaoxieoo	ꝏ	U+A74F	0	1
+新增	xiaoxieouerhezimu	𝽟	U+1DF5F	0	1
+新增	xiaoxieoumigadaihuan	𝽠	U+1DF60	0	1
 新增	xiaoxiepanfeiliyadigama	ͷ	U+0377	0	1
+新增	xiaoxiepdaihuachuanguoxiashenbu	ꝑ	U+A751	0	1
+新增	xiaoxiepdaihuashi	ꝓ	U+A753	0	1
+新增	xiaoxiepdaisongshuwei	ꝕ	U+A755	0	1
+新增	xiaoxieqdaiduijiaohua	ꝙ	U+A759	0	1
+新增	xiaoxieqdaiegou	𝼴	U+1DF34	0	1
+新增	xiaoxieqdaihuachuanguoxiashenbu	ꝗ	U+A757	0	1
+新增	xiaoxiequxianxings	ꟙ	U+A7D9	0	1
+新增	xiaoxierdaijiaochawei	ꭉ	U+AB49	0	1
+新增	xiaoxierdaiqingxiehua	ꞧ	U+A7A7	0	1
+新增	xiaoxierdaiweiheegou	𝼷	U+1DF37	0	1
+新增	xiaoxierdaiyugouheegou	𝼖	U+1DF16	0	1
+新增	xiaoxierdaizhongweizuogou	𝼨	U+1DF28	0	1
+新增	xiaoxierdaizuolianxian	𝽡	U+1DF61	0	1
+新增	xiaoxierum	ꝵ	U+A775	0	1
+新增	xiaoxierumyuanti	ꝝ	U+A75D	0	1
+新增	xiaoxieruof	ꬵ	U+AB35	0	1
+新增	xiaoxierwubing	ꭇ	U+AB47	0	1
+新增	xiaoxieryuanti	ꝛ	U+A75B	0	1
+新增	xiaoxieryuantidaihuan	𝾔	U+1DF94	0	1
+新增	xiaoxiesaerdiyue	ꞌ	U+A78C	0	1
+新增	xiaoxiesahayate	ꭠ	U+AB60	0	1
 新增	xiaoxiesang	ϻ	U+03FB	0	1
 新增	xiaoxiesangpi	ϡ	U+03E1	0	1
+新增	xiaoxiesdaiduanhuafugai	ꟊ	U+A7CA	0	1
+新增	xiaoxiesdaiduijiaohua	ꟍ	U+A7CD	0	1
+新增	xiaoxiesdaijuanqu	𝼞	U+1DF1E	0	1
+新增	xiaoxiesdaiqingxiehua	ꞩ	U+A7A9	0	1
+新增	xiaoxiesdaizhongweizuogou	𝼩	U+1DF29	0	1
 新增	xiaoxieshao	ϸ	U+03F8	0	1
+新增	xiaoxieshouxietigdaijiaochawei	ꬶ	U+AB36	0	1
+新增	xiaoxieshouxietir	ꭋ	U+AB4B	0	1
+新增	xiaoxieshouxietirdaiquan	ꭌ	U+AB4C	0	1
 新增	xiaoxieshuanghengl	ⱡ	U+2C61	0	1
+新增	xiaoxieshuangr	ꭈ	U+AB48	0	1
+新增	xiaoxieshuangrdaijiaochawei	ꭊ	U+AB4A	0	1
+新增	xiaoxieshuangsuoen	ꟓ	U+A7D3	0	1
+新增	xiaoxieshuangwen	ꟕ	U+A7D5	0	1
 新增	xiaoxiesitigema	ϛ	U+03DB	0	1
+新增	xiaoxiesuoendaihua	ꝥ	U+A765	0	1
+新增	xiaoxiesuoendaihuachuanguoxiashenbu	ꝧ	U+A767	0	1
+新增	xiaoxietdaigouhejuanshegou	𝼉	U+1DF09	0	1
+新增	xiaoxietdaizhongweizuogou	𝼪	U+1DF2A	0	1
+新增	xiaoxieteleixilve	ꜫ	U+A72B	0	1
+新增	xiaoxieteshenerhezimudaiegou	𝼗	U+1DF17	0	1
+新增	xiaoxieteshenerhezimudaijuanqu	𝼬	U+1DF2C	0	1
+新增	xiaoxieteshenerhezimudaijuanshegou	𝼜	U+1DF1C	0	1
+新增	xiaoxietixitaerhezimu	𝼤	U+1DF24	0	1
+新增	xiaoxietlerhezimudaijuanshegouheyaodai	𝼣	U+1DF23	0	1
+新增	xiaoxietlerhezimudaiyaodai	𝼢	U+1DF22	0	1
+新增	xiaoxietserhezimudaiegou	𝼸	U+1DF38	0	1
+新增	xiaoxietserhezimudaijuanshegou	ꭧ	U+AB67	0	1
+新增	xiaoxietum	ꝷ	U+A777	0	1
+新增	xiaoxietz	ꜩ	U+A729	0	1
+新增	xiaoxieudaidibuquekou	𝽽	U+1DF7D	0	1
+新增	xiaoxieudaiduanyoutui	ꭎ	U+AB4E	0	1
+新增	xiaoxieudaigouwei	𝽻	U+1DF7B	0	1
+新增	xiaoxieudaihua	ꞹ	U+A7B9	0	1
+新增	xiaoxieudaizuogou	ꭒ	U+AB52	0	1
+新增	xiaoxieuhengxiandaiduanyoutui	ꭏ	U+AB4F	0	1
+新增	xiaoxieui	ꭐ	U+AB50	0	1
+新增	xiaoxieum	ꝸ	U+A778	0	1
+新增	xiaoxieuo	ꭣ	U+AB63	0	1
+新增	xiaoxievdaiduijiaohua	ꝟ	U+A75F	0	1
+新增	xiaoxievdaigouheegou	𝼹	U+1DF39	0	1
+新增	xiaoxievy	ꝡ	U+A761	0	1
+新增	xiaoxiewende	ꝩ	U+A769	0	1
+新增	xiaoxiewherhezimu	𝽥	U+1DF65	0	1
+新增	xiaoxiewolapukeae	ꞛ	U+A79B	0	1
+新增	xiaoxiewolapukeoe	ꞝ	U+A79D	0	1
+新增	xiaoxiewolapukeue	ꞟ	U+A79F	0	1
 新增	xiaoxiewuweifei	ⱷ	U+2C77	0	1
+新增	xiaoxiexdaichangzuotui	ꭗ	U+AB57	0	1
+新增	xiaoxiexdaichangzuotuidaichenxian	ꭙ	U+AB59	0	1
+新增	xiaoxiexdaichangzuotuihediyouquan	ꭘ	U+AB58	0	1
+新增	xiaoxiexdaidiyouquan	ꭖ	U+AB56	0	1
+新增	xiaoxiexidaidiyouquan	ꭔ	U+AB54	0	1
+新增	xiaoxiexidaidizuochenxian	ꭕ	U+AB55	0	1
+新增	xiaoxiexidaiegou	𝼽	U+1DF3D	0	1
+新增	xiaoxiexigetez	ꝣ	U+A763	0	1
+新增	xiaoxiexitadaiegou	𝼼	U+1DF3C	0	1
+新增	xiaoxiexuanzhuanbikououmiga	𝽷	U+1DF77	0	1
 新增	xiaoxiexuanzhuandaiweir	ⱹ	U+2C79	0	1
+新增	xiaoxiexuanzhuandaotig	ꝿ	U+A77F	0	1
+新增	xiaoxiexuanzhuanl	ꞁ	U+A781	0	1
+新增	xiaoxiexuanzhuanoedaihua	ꭁ	U+AB41	0	1
+新增	xiaoxiexuanzhuanoedaishuipinghua	ꭂ	U+AB42	0	1
+新增	xiaoxiexuanzhuanokaikouo	ꭃ	U+AB43	0	1
+新增	xiaoxiexuanzhuanokaikouodaihua	ꭄ	U+AB44	0	1
+新增	xiaoxiexuanzhuanrdaichangtuihejuanshegou	𝼈	U+1DF08	0	1
+新增	xiaoxiexuanzhuanrdaiegou	𝼕	U+1DF15	0	1
+新增	xiaoxiexuanzhuanrdaihua	𝽐	U+1DF50	0	1
+新增	xiaoxiexuanzhuanrdaizhongbubolangxian	ꭨ	U+AB68	0	1
+新增	xiaoxiexuanzhuanrdaizhongweizuogou	𝽗	U+1DF57	0	1
+新增	xiaoxiexuanzhuantdaijuanqu	𝼍	U+1DF0D	0	1
+新增	xiaoxiexuanzhuanui	ꭑ	U+AB51	0	1
+新增	xiaoxiexuanzhuanydaiyaodai	𝼆	U+1DF06	0	1
+新增	xiaoxieyanzhuocayin	꟏	U+A7CF	0	1
+新增	xiaoxieydaidihua	𝽕	U+1DF55	0	1
+新增	xiaoxieydaiduanyoutui	ꭚ	U+AB5A	0	1
+新增	xiaoxieyinbiaotiadaihuawei	𝽩	U+1DF69	0	1
+新增	xiaoxieyinbiaotishuangyuanyinai	𝽯	U+1DF6F	0	1
+新增	xiaoxieyinbiaotith	𝽹	U+1DF79	0	1
+新增	xiaoxieyinbiaotiyuandinga	𝽫	U+1DF6B	0	1
+新增	xiaoxieyingshiw	ꟃ	U+A7C3	0	1
 新增	xiaoxieyuete	ϳ	U+03F3	0	1
+新增	xiaoxieyueyaee	𝽜	U+1DF5C	0	1
 新增	xiaoxieyueyaxigema	ϲ	U+03F2	0	1
+新增	xiaoxiezhongbusugelans	ꟗ	U+A7D7	0	1
 新增	xiaoxiezhongyinaerfa	ά	U+03AC	0	1
 新增	xiaoxiezhongyinaipuxilong	έ	U+03AD	0	1
 新增	xiaoxiezhongyinaomikerong	ό	U+03CC	0	1
@@ -4088,34 +7347,52 @@
 新增	xiaoxingdaxiec	ᴄ	U+1D04	0	1
 新增	xiaoxingdaxied	ᴅ	U+1D05	0	1
 新增	xiaoxingdaxiedaihengb	ᴃ	U+1D03	0	1
+新增	xiaoxingdaxiedaihenge	𝽃	U+1DF43	0	1
 新增	xiaoxingdaxiedaihuai	ᵻ	U+1D7B	0	1
 新增	xiaoxingdaxiedaihual	ᴌ	U+1D0C	0	1
 新增	xiaoxingdaxiedaihuau	ᵾ	U+1D7E	0	1
+新增	xiaoxingdaxiedaozhirdaiegou	𝼶	U+1DF36	0	1
 新增	xiaoxingdaxiee	ᴇ	U+1D07	0	1
+新增	xiaoxingdaxief	ꜰ	U+A730	0	1
 新增	xiaoxingdaxiefanxiangn	ᴎ	U+1D0E	0	1
 新增	xiaoxingdaxiefanxiangr	ᴙ	U+1D19	0	1
 新增	xiaoxingdaxiegama	ᴦ	U+1D26	0	1
+新增	xiaoxingdaxiegdaiegou	𝼰	U+1DF30	0	1
 新增	xiaoxingdaxiej	ᴊ	U+1D0A	0	1
 新增	xiaoxingdaxiek	ᴋ	U+1D0B	0	1
 新增	xiaoxingdaxiekaikouo	ᴐ	U+1D10	0	1
 新增	xiaoxingdaxielamuda	ᴧ	U+1D27	0	1
+新增	xiaoxingdaxieldaiyaodai	𝼄	U+1DF04	0	1
 新增	xiaoxingdaxiem	ᴍ	U+1D0D	0	1
 新增	xiaoxingdaxieo	ᴏ	U+1D0F	0	1
 新增	xiaoxingdaxieou	ᴕ	U+1D15	0	1
 新增	xiaoxingdaxiep	ᴘ	U+1D18	0	1
 新增	xiaoxingdaxiepai	ᴨ	U+1D28	0	1
 新增	xiaoxingdaxiepuxi	ᴪ	U+1D2A	0	1
+新增	xiaoxingdaxieq	ꞯ	U+A7AF	0	1
+新增	xiaoxingdaxierdaiegou	𝼵	U+1DF35	0	1
+新增	xiaoxingdaxierdaiyoutui	ꭆ	U+AB46	0	1
 新增	xiaoxingdaxierou	ᴩ	U+1D29	0	1
+新增	xiaoxingdaxierum	ꝶ	U+A776	0	1
+新增	xiaoxingdaxies	ꜱ	U+A731	0	1
 新增	xiaoxingdaxiet	ᴛ	U+1D1B	0	1
 新增	xiaoxingdaxieu	ᴜ	U+1D1C	0	1
 新增	xiaoxingdaxiev	ᴠ	U+1D20	0	1
 新增	xiaoxingdaxiew	ᴡ	U+1D21	0	1
 新增	xiaoxingdaxiexilieraier	ᴫ	U+1D2B	0	1
 新增	xiaoxingdaxiexuanzhuane	ⱻ	U+2C7B	0	1
+新增	xiaoxingdaxiexuanzhuang	𝼂	U+1DF02	0	1
+新增	xiaoxingdaxiexuanzhuank	𝼐	U+1DF10	0	1
+新增	xiaoxingdaxiexuanzhuanm	ꟺ	U+A7FA	0	1
 新增	xiaoxingdaxiexuanzhuanr	ᴚ	U+1D1A	0	1
 新增	xiaoxingdaxiez	ᴢ	U+1D22	0	1
 新增	xiaoxkp	ϟ	U+03DF	0	1
+新增	xiaoxlmd	ꟛ	U+A7DB	0	1
+新增	xiaoxomg	ꞷ	U+A7B7	0	1
+新增	xiaoxryt	ꝛ	U+A75B	0	1
 新增	xiaoxs	ϻ	U+03FB	0	1
+新增	xiaoxx	ꭓ	U+AB53	0	1
+新增	xiaoxxddyq	ꭖ	U+AB56	0	1
 新增	xiaoxyt	ϳ	U+03F3	0	1
 新增	xiaoxzyyt	ί	U+03AF	0	1
 新增	xila	Ͱ	U+0370	61	114
@@ -4239,6 +7516,7 @@
 新增	xilashuzijihao	ʹ	U+0374	0	1
 新增	xilawenhao	;	U+037E	0	1
 新增	xilaxiabiaoyueta	ͺ	U+037A	0	1
+新增	xilaxiaoxingdaxieoumiga	ꭥ	U+AB65	0	1
 新增	xilayuanyinbianti	Ά	U+0386	0	20
 新增	xilayuanyinbianti	Έ	U+0388	0	20
 新增	xilayuanyinbianti	Ή	U+0389	0	20
@@ -4313,13 +7591,22 @@
 新增	xilazimu	ϋ	U+03CB	60	113
 新增	xilazimu	ΐ	U+0390	60	113
 新增	xilazimu	ΰ	U+03B0	60	113
+新增	xiushibiandazuiyin	𐞷	U+107B7	0	1
 新增	xiushibusongqifu	˭	U+02ED	0	1
 新增	xiushichangyinxian	ˉ	U+02C9	0	1
+新增	xiushichidazuiyin	𐞶	U+107B6	0	1
+新增	xiushichiyindazuiyin	𐞸	U+107B8	0	1
 新增	xiushidaigouxiaoxieh	ʱ	U+02B1	0	1
 新增	xiushidaigouxuanzhuanxiaoxier	ʵ	U+02B5	0	1
 新增	xiushidanpie	ʹ	U+02B9	0	1
 新增	xiushidaomaofu	ˇ	U+02C7	0	1
+新增	xiushidaozhihouseyin	𐞼	U+107BC	0	1
 新增	xiushidaozhixiaoxingdaxier	ʶ	U+02B6	0	1
+新增	xiushidaxiec	ꟲ	U+A7F2	0	1
+新增	xiushidaxief	ꟳ	U+A7F3	0	1
+新增	xiushidaxiehdaihua	ꟸ	U+A7F8	0	1
+新增	xiushidaxieq	ꟴ	U+A7F4	0	1
+新增	xiushidaxies	꟱	U+A7F1	0	1
 新增	xiushididiaojieshu	˼	U+02FC	0	1
 新增	xiushididiaokaishi	˻	U+02FB	0	1
 新增	xiushidiweibolanghao	˷	U+02F7	0	1
@@ -4332,32 +7619,182 @@
 新增	xiushidiweizhongyinfu	ˎ	U+02CE	0	1
 新增	xiushidiweizuojiantou	˿	U+02FF	0	1
 新增	xiushidiweizuojiantoujian	˱	U+02F1	0	1
+新增	xiushidiyiyangyinfu	ꞈ	U+A788	0	1
+新增	xiushiduandenghaofuhao	꞊	U+A78A	0	1
 新增	xiushiduanyinfu	˘	U+02D8	0	1
+新增	xiushiduanyinfudaidaozhiduanyinfu	꭛	U+AB5B	0	1
 新增	xiushifanweigou	˛	U+02DB	0	1
 新增	xiushifanxiangdouhao	ʽ	U+02BD	0	1
 新增	xiushifanxianghouseyin	ˁ	U+02C1	0	1
+新增	xiushifanxianghouseyindaihua	𐞴	U+107B4	0	1
 新增	xiushigaodiaojieshu	˺	U+02FA	0	1
 新增	xiushigaodiaokaishi	˹	U+02F9	0	1
+新增	xiushihouseyindaihua	𐞳	U+107B3	0	1
 新增	xiushijiahao	˖	U+02D6	0	1
 新增	xiushijianhao	˗	U+02D7	0	1
 新增	xiushijianyinfu	ˊ	U+02CA	0	1
 新增	xiushijiaochazhongyinfu	˟	U+02DF	0	1
 新增	xiushijiaxingfu	˽	U+02FD	0	1
+新增	xiushijuanshedazuiyindaijuanshegou	𐞹	U+107B9	0	1
 新增	xiushijuzhongyoubanhuan	˒	U+02D2	0	1
 新增	xiushijuzhongzuobanhuan	˓	U+02D3	0	1
 新增	xiushikaikoujiaxingfu	˾	U+02FE	0	1
+新增	xiushilachangc	𐞽	U+107BD	0	1
+新增	xiushimaohao	꞉	U+A789	0	1
 新增	xiushipiehao	ʼ	U+02BC	0	1
+新增	xiushishangbiaobansanjiaomaohao	𐞂	U+10782	0	1
+新增	xiushishangbiaosanjiaomaohao	𐞁	U+10781	0	1
 新增	xiushishangdian	˙	U+02D9	0	1
 新增	xiushishangdingfu	˔	U+02D4	0	1
 新增	xiushishangjiantoujian	˄	U+02C4	0	1
 新增	xiushishangquan	˚	U+02DA	0	1
 新增	xiushishangyimaohao	˸	U+02F8	0	1
+新增	xiushishengdiaofuhao	꜀	U+A700	0	32
+新增	xiushishengdiaofuhao	꜁	U+A701	0	32
+新增	xiushishengdiaofuhao	꜂	U+A702	0	32
+新增	xiushishengdiaofuhao	꜃	U+A703	0	32
+新增	xiushishengdiaofuhao	꜄	U+A704	0	32
+新增	xiushishengdiaofuhao	꜅	U+A705	0	32
+新增	xiushishengdiaofuhao	꜆	U+A706	0	32
+新增	xiushishengdiaofuhao	꜇	U+A707	0	32
+新增	xiushishengdiaofuhao	꜈	U+A708	0	32
+新增	xiushishengdiaofuhao	꜉	U+A709	0	32
+新增	xiushishengdiaofuhao	꜊	U+A70A	0	32
+新增	xiushishengdiaofuhao	꜋	U+A70B	0	32
+新增	xiushishengdiaofuhao	꜌	U+A70C	0	32
+新增	xiushishengdiaofuhao	꜍	U+A70D	0	32
+新增	xiushishengdiaofuhao	꜎	U+A70E	0	32
+新增	xiushishengdiaofuhao	꜏	U+A70F	0	32
+新增	xiushishengdiaofuhao	꜐	U+A710	0	32
+新增	xiushishengdiaofuhao	꜑	U+A711	0	32
+新增	xiushishengdiaofuhao	꜒	U+A712	0	32
+新增	xiushishengdiaofuhao	꜓	U+A713	0	32
+新增	xiushishengdiaofuhao	꜔	U+A714	0	32
+新增	xiushishengdiaofuhao	꜕	U+A715	0	32
+新增	xiushishengdiaofuhao	꜖	U+A716	0	32
+新增	xiushishengdiaofuhao	ꜗ	U+A717	0	32
+新增	xiushishengdiaofuhao	ꜘ	U+A718	0	32
+新增	xiushishengdiaofuhao	ꜙ	U+A719	0	32
+新增	xiushishengdiaofuhao	ꜚ	U+A71A	0	32
+新增	xiushishengdiaofuhao	ꜛ	U+A71B	0	32
+新增	xiushishengdiaofuhao	ꜜ	U+A71C	0	32
+新增	xiushishengdiaofuhao	ꜝ	U+A71D	0	32
+新增	xiushishengdiaofuhao	ꜞ	U+A71E	0	32
+新增	xiushishengdiaofuhao	ꜟ	U+A71F	0	32
+新增	xiushishuangchundazuiyin	𐞵	U+107B5	0	1
 新增	xiushishuangjianyinfu	˝	U+02DD	0	1
 新增	xiushishuangpie	ʺ	U+02BA	0	1
 新增	xiushishuangpiehao	ˮ	U+02EE	0	1
+新增	xiushius	ꝰ	U+A770	0	1
 新增	xiushixiadingfu	˕	U+02D5	0	1
 新增	xiushixiajiantoujian	˅	U+02C5	0	1
 新增	xiushixiaobolanghao	˜	U+02DC	0	1
+新增	xiushixiaoxieae	𐞃	U+10783	0	1
+新增	xiushixiaoxieairidaijuanqu	𝿦	U+1DFE6	0	1
+新增	xiushixiaoxieairidaijuanshegou	𝿧	U+1DFE7	0	1
+新增	xiushixiaoxieaishendaijuanqu	𝿢	U+1DFE2	0	1
+新增	xiushixiaoxieaishendaijuanshegou	𝿣	U+1DFE3	0	1
+新增	xiushixiaoxieaishendaishuanghengxian	𐞿	U+107BF	0	1
+新增	xiushixiaoxiebdaigou	𐞅	U+10785	0	1
+新增	xiushixiaoxiebdaihua	𝿒	U+1DFD2	0	1
+新增	xiushixiaoxiebiantifanxiangaishen	𝿬	U+1DFEC	0	1
+新增	xiushixiaoxiebikoufanxiangkaikoue	𐞏	U+1078F	0	1
+新增	xiushixiaoxiebikououmiga	𐞤	U+107A4	0	1
+新增	xiushixiaoxiecdaigou	𝿺	U+1DFFA	0	1
+新增	xiushixiaoxiedaihengw	𝿛	U+1DFDB	0	1
+新增	xiushixiaoxiedaihengxuanzhuanh	𝿘	U+1DFD8	0	1
+新增	xiushixiaoxiedberhezimu	𝿞	U+1DFDE	0	1
+新增	xiushixiaoxieddaiegou	𝿵	U+1DFF5	0	1
+新增	xiushixiaoxieddaigou	𐞌	U+1078C	0	1
+新增	xiushixiaoxieddaigouhewei	𐞍	U+1078D	0	1
+新增	xiushixiaoxieddaihua	𝿓	U+1DFD3	0	1
+新增	xiushixiaoxieddaijuanqu	𝿯	U+1DFEF	0	1
+新增	xiushixiaoxieddaiwei	𐞋	U+1078B	0	1
+新增	xiushixiaoxiederierhezimu	𐞊	U+1078A	0	1
+新增	xiushixiaoxiederierhezimudaijuanqu	𝿠	U+1DFE0	0	1
+新增	xiushixiaoxiederierhezimudaijuanshegou	𝿡	U+1DFE1	0	1
+新增	xiushixiaoxiedzerhezimu	𐞇	U+10787	0	1
+新增	xiushixiaoxiedzerhezimudaijuanqu	𐞉	U+10789	0	1
+新增	xiushixiaoxiedzerhezimudaijuanshegou	𐞈	U+10788	0	1
+新增	xiushixiaoxiefanxiange	𐞎	U+1078E	0	1
+新增	xiushixiaoxiefanxiangrdaiyugou	𝿫	U+1DFEB	0	1
+新增	xiushixiaoxiefenerhezimu	𐞐	U+10790	0	1
+新增	xiushixiaoxiefenlieo	𝿎	U+1DFCE	0	1
+新增	xiushixiaoxiefenlieu	𝿏	U+1DFCF	0	1
+新增	xiushixiaoxiegdaigou	𐞓	U+10793	0	1
+新增	xiushixiaoxiegdaihua	𝿔	U+1DFD4	0	1
+新增	xiushixiaoxiehdaiegou	𝿶	U+1DFF6	0	1
+新增	xiushixiaoxiehdaihua	𐞕	U+10795	0	1
+新增	xiushixiaoxieheng	ꭜ	U+AB5C	0	1
+新增	xiushixiaoxiehengdaigou	𐞗	U+10797	0	1
+新增	xiushixiaoxiejdaihua	𝿙	U+1DFD9	0	1
+新增	xiushixiaoxiekdaigou	𝿻	U+1DFFB	0	1
+新增	xiushixiaoxieldaidaozhihengwos	ꭝ	U+AB5D	0	1
+新增	xiushixiaoxieldaihengxian	𝿖	U+1DFD6	0	1
+新增	xiushixiaoxieldaihua	𝿕	U+1DFD5	0	1
+新增	xiushixiaoxieldaijuanqu	𝿰	U+1DFF0	0	1
+新增	xiushixiaoxieldaijuanshegouheyaodai	𐞝	U+1079D	0	1
+新增	xiushixiaoxieldaiyaodai	𐞛	U+1079B	0	1
+新增	xiushixiaoxieldaizhongbubolangxian	ꭞ	U+AB5E	0	1
+新增	xiushixiaoxieleri	𐞞	U+1079E	0	1
+新增	xiushixiaoxieleridaijuanshegou	𐞟	U+1079F	0	1
+新增	xiushixiaoxielianzioe	ꟹ	U+A7F9	0	1
+新增	xiushixiaoxielserhezimu	𐞙	U+10799	0	1
+新增	xiushixiaoxielzerhezimu	𐞚	U+1079A	0	1
+新增	xiushixiaoxiendaichangyoutui	𝿜	U+1DFDC	0	1
+新增	xiushixiaoxiendaiegou	𝿷	U+1DFF7	0	1
+新增	xiushixiaoxiendaijuanqu	𝿱	U+1DFF1	0	1
+新增	xiushixiaoxieodaihua	𐞢	U+107A2	0	1
+新增	xiushixiaoxiepdaigou	𝿼	U+1DFFC	0	1
+新增	xiushixiaoxieqdaigou	𝿽	U+1DFFD	0	1
+新增	xiushixiaoxieqperhezimu	𝿟	U+1DFDF	0	1
+新增	xiushixiaoxierdaichangtui	𝿝	U+1DFDD	0	1
+新增	xiushixiaoxierdaiwei	𐞨	U+107A8	0	1
+新增	xiushixiaoxierdaiyugou	𐞩	U+107A9	0	1
+新增	xiushixiaoxiesdaiegou	𝿸	U+1DFF8	0	1
+新增	xiushixiaoxiesdaijuanqu	𐞺	U+107BA	0	1
+新增	xiushixiaoxietcerhezimudaijuanqu	𐞫	U+107AB	0	1
+新增	xiushixiaoxietdaigou	𝿾	U+1DFFE	0	1
+新增	xiushixiaoxietdaigouhejuanshegou	𝿿	U+1DFFF	0	1
+新增	xiushixiaoxietdaijuanqu	𝿲	U+1DFF2	0	1
+新增	xiushixiaoxietdaijuanshegou	𐞯	U+107AF	0	1
+新增	xiushixiaoxieteshenerhezimu	𐞮	U+107AE	0	1
+新增	xiushixiaoxieteshenerhezimudaijuanqu	𝿤	U+1DFE4	0	1
+新增	xiushixiaoxieteshenerhezimudaijuanshegou	𝿥	U+1DFE5	0	1
+新增	xiushixiaoxietserhezimu	𐞬	U+107AC	0	1
+新增	xiushixiaoxietserhezimudaijuanshegou	𐞭	U+107AD	0	1
+新增	xiushixiaoxieudaizuogou	ꭟ	U+AB5F	0	1
+新增	xiushixiaoxievdaiyougou	𐞰	U+107B0	0	1
+新增	xiushixiaoxiewudianjdaihuahegou	𐞘	U+10798	0	1
+新增	xiushixiaoxiexilaoumiga	𝿴	U+1DFF4	0	1
+新增	xiushixiaoxiexilapuxi	𝿳	U+1DFF3	0	1
+新增	xiushixiaoxiexuanzhuanhdaiyugou	𝿭	U+1DFED	0	1
+新增	xiushixiaoxiexuanzhuanhdaiyugouhewei	𝿮	U+1DFEE	0	1
+新增	xiushixiaoxiexuanzhuank	𐞾	U+107BE	0	1
+新增	xiushixiaoxiexuanzhuanrdaichangtui	𐞦	U+107A6	0	1
+新增	xiushixiaoxiexuanzhuanrdaichangtuihejuanshegou	𐞧	U+107A7	0	1
+新增	xiushixiaoxiexuanzhuanrdaihua	𝿗	U+1DFD7	0	1
+新增	xiushixiaoxiexuanzhuanrdaizhongweizuogou	𝿍	U+1DFCD	0	1
+新增	xiushixiaoxiexuanzhuant	𐞻	U+107BB	0	1
+新增	xiushixiaoxiexuanzhuanw	ꭩ	U+AB69	0	1
+新增	xiushixiaoxiexuanzhuany	𐞠	U+107A0	0	1
+新增	xiushixiaoxiexuanzhuanydaiyaodai	𐞡	U+107A1	0	1
+新增	xiushixiaoxieyangjiao	𐞑	U+10791	0	1
+新增	xiushixiaoxieyupuxilongdaihua	𝿚	U+1DFDA	0	1
+新增	xiushixiaoxiezdaiegou	𝿹	U+1DFF9	0	1
+新增	xiushixiaoxingdaxiea	𝿩	U+1DFE9	0	1
+新增	xiushixiaoxingdaxieaa	𐞀	U+10780	0	1
+新增	xiushixiaoxingdaxieb	𐞄	U+10784	0	1
+新增	xiushixiaoxingdaxied	𝿨	U+1DFE8	0	1
+新增	xiushixiaoxingdaxiee	𝿪	U+1DFEA	0	1
+新增	xiushixiaoxingdaxieg	𐞒	U+10792	0	1
+新增	xiushixiaoxingdaxiegdaigou	𐞔	U+10794	0	1
+新增	xiushixiaoxingdaxieh	𐞖	U+10796	0	1
+新增	xiushixiaoxingdaxieldaiyaodai	𐞜	U+1079C	0	1
+新增	xiushixiaoxingdaxieoe	𐞣	U+107A3	0	1
+新增	xiushixiaoxingdaxiep	𝿑	U+1DFD1	0	1
+新增	xiushixiaoxingdaxier	𐞪	U+107AA	0	1
+新增	xiushixiaoxingdaxiey	𐞲	U+107B2	0	1
 新增	xiushixilieren	ᵸ	U+1D78	0	1
 新增	xiushixuanzhuandouhao	ʻ	U+02BB	0	1
 新增	xiushixuanzhuanxiaoxier	ʴ	U+02B4	0	1
@@ -4365,11 +7802,14 @@
 新增	xiushiyinqushengfu	˪	U+02EA	0	1
 新增	xiushiyiyangfu	ˆ	U+02C6	0	1
 新增	xiushiyoubanhuan	ʾ	U+02BE	0	1
+新增	xiushiyoudingfu	꭫	U+AB6B	0	1
 新增	xiushiyoujiantoujian	˃	U+02C3	0	1
 新增	xiushizhongweishuangjianyinfu	˶	U+02F6	0	1
 新增	xiushizhongweishuangzhongyinfu	˵	U+02F5	0	1
 新增	xiushizhongweizhongyinfu	˴	U+02F4	0	1
 新增	xiushizhongyinfu	ˋ	U+02CB	0	1
+新增	xiushizhongyinhedidiao	꜡	U+A721	0	1
+新增	xiushizhongyinhegaodiao	꜠	U+A720	0	1
 新增	xiushizhuoyinfu	ˬ	U+02EC	0	1
 新增	xiushizimu	ʰ	U+02B0	3	83
 新增	xiushizimu	ʲ	U+02B2	3	83
@@ -4452,11 +7892,19 @@
 新增	xiushizimu	˾	U+02FE	3	83
 新增	xiushizimu	˿	U+02FF	3	83
 新增	xiushizuobanhuan	ʿ	U+02BF	0	1
+新增	xiushizuodingfu	꭪	U+AB6A	0	1
 新增	xiushizuojiantoujian	˂	U+02C2	0	1
 新增	xiusjh	˗	U+02D7	0	1
 新增	xiusyqsf	˫	U+02EB	0	1
 新增	xiuszyf	ˬ	U+02EC	0	1
+新增	xjsdzydjsg	𐞹	U+107B9	0	1
+新增	xla	a⃗	U+0061 U+20D7	0	1
+新增	xlb	b⃗	U+0062 U+20D7	0	1
+新增	xlc	c⃗	U+0063 U+20D7	0	1
+新增	xld	d⃗	U+0064 U+20D7	0	1
 新增	xldwszjh	͵	U+0375	0	1
+新增	xle	e⃗	U+0065 U+20D7	0	1
+新增	xlf	f⃗	U+0066 U+20D7	0	1
 新增	xlfh	ʹ	U+0374	0	8
 新增	xlfh	͵	U+0375	0	8
 新增	xlfh	ͺ	U+037A	0	8
@@ -4467,8 +7915,11 @@
 新增	xlfh	϶	U+03F6	0	8
 新增	xlfxyyapxl	϶	U+03F6	0	1
 新增	xlfyzyf	΅	U+0385	0	1
+新增	xlg	g⃗	U+0067 U+20D7	0	1
+新增	xli	i⃗	U+0069 U+20D7	0	1
 新增	xlif	x³	U+0078 U+00B3	0	1
 新增	xlifang	x³	U+0078 U+00B3	0	1
+新增	xlk	k⃗	U+006B U+20D7	0	1
 新增	xlkz	Ͱ	U+0370	12	65
 新增	xlkz	ͱ	U+0371	12	65
 新增	xlkz	Ͳ	U+0372	12	65
@@ -4522,17 +7973,30 @@
 新增	xlkz	ϋ	U+03CB	12	65
 新增	xlkz	ΐ	U+0390	12	65
 新增	xlkz	ΰ	U+03B0	12	65
+新增	xll	l⃗	U+006C U+20D7	0	1
+新增	xlm	m⃗	U+006D U+20D7	0	1
+新增	xln	n⃗	U+006E U+20D7	0	1
+新增	xlo	o⃗	U+006F U+20D7	0	1
+新增	xlp	p⃗	U+0070 U+20D7	0	1
+新增	xlq	q⃗	U+0071 U+20D7	0	1
 新增	xlqcyscy	t͜s	U+0074 U+035C U+0073	0	1
 新增	xlqjsscy	t͜ʂ	U+0074 U+035C U+0282	0	1
 新增	xlqyescy	t͜ɕ	U+0074 U+035C U+0255	0	1
 新增	xlqyhscy	t͜ʃ	U+0074 U+035C U+0283	0	1
+新增	xlr	r⃗	U+0072 U+20D7	0	1
+新增	xls	s⃗	U+0073 U+20D7	0	1
 新增	xlsd	·	U+0387	0	1
 新增	xlsqcyscy	t͜sʰ	U+0074 U+035C U+0073 U+02B0	0	1
 新增	xlsqjsscy	t͜ʂʰ	U+0074 U+035C U+0282 U+02B0	0	1
 新增	xlsqyescy	t͜ɕʰ	U+0074 U+035C U+0255 U+02B0	0	1
 新增	xlszjh	ʹ	U+0374	0	1
+新增	xlt	t⃗	U+0074 U+20D7	0	1
+新增	xlu	u⃗	U+0075 U+20D7	0	1
+新增	xlv	v⃗	U+0076 U+20D7	0	1
+新增	xlw	w⃗	U+0077 U+20D7	0	1
 新增	xlwh	;	U+037E	0	1
 新增	xlxbyt	ͺ	U+037A	0	1
+新增	xlxxdxomg	ꭥ	U+AB65	0	1
 新增	xlyybt	Ά	U+0386	0	20
 新增	xlyybt	Έ	U+0388	0	20
 新增	xlyybt	Ή	U+0389	0	20
@@ -4553,6 +8017,8 @@
 新增	xlyybt	ϋ	U+03CB	0	20
 新增	xlyybt	ΐ	U+0390	0	20
 新增	xlyybt	ΰ	U+03B0	0	20
+新增	xlz	z⃗	U+007A U+20D7	0	1
+新增	xlzcsdxsbs	𝾕	U+1DF95	0	1
 新增	xlzcyscy	d͜z	U+0064 U+035C U+007A	0	1
 新增	xlzjsscy	d͜ʐ	U+0064 U+035C U+0290	0	1
 新增	xlzm	Ͱ	U+0370	60	113
@@ -4608,18 +8074,51 @@
 新增	xlzm	ϋ	U+03CB	60	113
 新增	xlzm	ΐ	U+0390	60	113
 新增	xlzm	ΰ	U+03B0	60	113
+新增	xlzmfh	a⃗	U+0061 U+20D7	0	26
+新增	xlzmfh	b⃗	U+0062 U+20D7	0	26
+新增	xlzmfh	c⃗	U+0063 U+20D7	0	26
+新增	xlzmfh	d⃗	U+0064 U+20D7	0	26
+新增	xlzmfh	e⃗	U+0065 U+20D7	0	26
+新增	xlzmfh	f⃗	U+0066 U+20D7	0	26
+新增	xlzmfh	g⃗	U+0067 U+20D7	0	26
+新增	xlzmfh	h⃗	U+0068 U+20D7	0	26
+新增	xlzmfh	i⃗	U+0069 U+20D7	0	26
+新增	xlzmfh	j⃗	U+006A U+20D7	0	26
+新增	xlzmfh	k⃗	U+006B U+20D7	0	26
+新增	xlzmfh	l⃗	U+006C U+20D7	0	26
+新增	xlzmfh	m⃗	U+006D U+20D7	0	26
+新增	xlzmfh	n⃗	U+006E U+20D7	0	26
+新增	xlzmfh	o⃗	U+006F U+20D7	0	26
+新增	xlzmfh	p⃗	U+0070 U+20D7	0	26
+新增	xlzmfh	q⃗	U+0071 U+20D7	0	26
+新增	xlzmfh	r⃗	U+0072 U+20D7	0	26
+新增	xlzmfh	s⃗	U+0073 U+20D7	0	26
+新增	xlzmfh	t⃗	U+0074 U+20D7	0	26
+新增	xlzmfh	u⃗	U+0075 U+20D7	0	26
+新增	xlzmfh	v⃗	U+0076 U+20D7	0	26
+新增	xlzmfh	w⃗	U+0077 U+20D7	0	26
+新增	xlzmfh	x⃗	U+0078 U+20D7	0	26
+新增	xlzmfh	y⃗	U+0079 U+20D7	0	26
+新增	xlzmfh	z⃗	U+007A U+20D7	0	26
 新增	xlzyescy	d͜ʑ	U+0064 U+035C U+0291	0	1
 新增	xlzyf	΄	U+0384	0	1
 新增	xlzyhscy	d͜ʒ	U+0064 U+035C U+0292	0	1
 新增	xpingfang	x²	U+0078 U+00B2	0	1
+新增	xsbdzy	𐞷	U+107B7	0	1
+新增	xsbkfxkke	𐞏	U+1078F	0	1
 新增	xsbsqf	˭	U+02ED	0	1
+新增	xscdzy	𐞶	U+107B6	0	1
+新增	xscydzy	𐞸	U+107B8	0	1
 新增	xscyx	ˉ	U+02C9	0	1
+新增	xsddhfh	꞊	U+A78A	0	1
 新增	xsddjs	˼	U+02FC	0	1
 新增	xsddks	˻	U+02FB	0	1
 新增	xsdgxxh	ʱ	U+02B1	0	1
 新增	xsdgxzxxr	ʵ	U+02B5	0	1
 新增	xsdmf	ˇ	U+02C7	0	1
 新增	xsdp	ʹ	U+02B9	0	1
+新增	xsdrehdjq	𝿠	U+1DFE0	0	1
+新增	xsdrehdjsg	𝿡	U+1DFE1	0	1
 新增	xsdwblh	˷	U+02F7	0	1
 新增	xsdwcyx	ˍ	U+02CD	0	1
 新增	xsdwjyf	ˏ	U+02CF	0	1
@@ -4630,14 +8129,26 @@
 新增	xsdwzjt	˿	U+02FF	0	1
 新增	xsdwzjtj	˱	U+02F1	0	1
 新增	xsdwzyf	ˎ	U+02CE	0	1
+新增	xsdxc	ꟲ	U+A7F2	0	1
+新增	xsdxf	ꟳ	U+A7F3	0	1
+新增	xsdxhdh	ꟸ	U+A7F8	0	1
+新增	xsdxq	ꟴ	U+A7F4	0	1
+新增	xsdxs	꟱	U+A7F1	0	1
 新增	xsdyf	˘	U+02D8	0	1
+新增	xsdyyyf	ꞈ	U+A788	0	1
+新增	xsdzehdjq	𐞉	U+10789	0	1
+新增	xsdzehdjsg	𐞈	U+10788	0	1
+新增	xsdzhsy	𐞼	U+107BC	0	1
 新增	xsdzxxdxr	ʶ	U+02B6	0	1
+新增	xsedhcgxsb	ꝧ	U+A767	0	1
 新增	xsfwg	˛	U+02DB	0	1
 新增	xsfxdh	ʽ	U+02BD	0	1
 新增	xsfxhsy	ˁ	U+02C1	0	1
+新增	xsfxhsydh	𐞴	U+107B4	0	1
 新增	xsgdjs	˺	U+02FA	0	1
 新增	xsgdks	˹	U+02F9	0	1
 新增	xsglz	NO₃⁻	U+004E U+004F U+2083 U+207B	0	1
+新增	xshsydh	𐞳	U+107B3	0	1
 新增	xshxs	HNO₃	U+0048 U+004E U+004F U+2083	0	1
 新增	xsjczyf	˟	U+02DF	0	1
 新增	xsjh	˖	U+02D6	0	1
@@ -4646,26 +8157,165 @@
 新增	xsjzybh	˒	U+02D2	0	1
 新增	xsjzzbh	˓	U+02D3	0	1
 新增	xskkjxf	˾	U+02FE	0	1
+新增	xslcc	𐞽	U+107BD	0	1
+新增	xslddzhws	ꭝ	U+AB5D	0	1
+新增	xsldjsghyd	𐞝	U+1079D	0	1
+新增	xsldzbblx	ꭞ	U+AB5E	0	1
+新增	xsmh	꞉	U+A789	0	1
 新增	xsph	ʼ	U+02BC	0	1
+新增	xssbbsjmh	𐞂	U+10782	0	1
+新增	xssbsjmh	𐞁	U+10781	0	1
+新增	xsscdzy	𐞵	U+107B5	0	1
 新增	xssd	˙	U+02D9	0	1
 新增	xssdf	˔	U+02D4	0	1
+新增	xssdfh	꜀	U+A700	0	32
+新增	xssdfh	꜁	U+A701	0	32
+新增	xssdfh	꜂	U+A702	0	32
+新增	xssdfh	꜃	U+A703	0	32
+新增	xssdfh	꜄	U+A704	0	32
+新增	xssdfh	꜅	U+A705	0	32
+新增	xssdfh	꜆	U+A706	0	32
+新增	xssdfh	꜇	U+A707	0	32
+新增	xssdfh	꜈	U+A708	0	32
+新增	xssdfh	꜉	U+A709	0	32
+新增	xssdfh	꜊	U+A70A	0	32
+新增	xssdfh	꜋	U+A70B	0	32
+新增	xssdfh	꜌	U+A70C	0	32
+新增	xssdfh	꜍	U+A70D	0	32
+新增	xssdfh	꜎	U+A70E	0	32
+新增	xssdfh	꜏	U+A70F	0	32
+新增	xssdfh	꜐	U+A710	0	32
+新增	xssdfh	꜑	U+A711	0	32
+新增	xssdfh	꜒	U+A712	0	32
+新增	xssdfh	꜓	U+A713	0	32
+新增	xssdfh	꜔	U+A714	0	32
+新增	xssdfh	꜕	U+A715	0	32
+新增	xssdfh	꜖	U+A716	0	32
+新增	xssdfh	ꜗ	U+A717	0	32
+新增	xssdfh	ꜘ	U+A718	0	32
+新增	xssdfh	ꜙ	U+A719	0	32
+新增	xssdfh	ꜚ	U+A71A	0	32
+新增	xssdfh	ꜛ	U+A71B	0	32
+新增	xssdfh	ꜜ	U+A71C	0	32
+新增	xssdfh	ꜝ	U+A71D	0	32
+新增	xssdfh	ꜞ	U+A71E	0	32
+新增	xssdfh	ꜟ	U+A71F	0	32
 新增	xssjtj	˄	U+02C4	0	1
 新增	xssjyf	˝	U+02DD	0	1
 新增	xssp	ʺ	U+02BA	0	1
 新增	xssph	ˮ	U+02EE	0	1
 新增	xssq	˚	U+02DA	0	1
 新增	xssymh	˸	U+02F8	0	1
+新增	xstcehdjq	𐞫	U+107AB	0	1
+新增	xstdghjsg	𝿿	U+1DFFF	0	1
+新增	xstseh	𐞮	U+107AE	0	1
+新增	xstsehdjq	𝿤	U+1DFE4	0	1
+新增	xstsehdjsg	𐞭	U+107AD	0	1
+新增	xsus	ꝰ	U+A770	0	1
+新增	xswdjdhhg	𐞘	U+10798	0	1
 新增	xsxblh	˜	U+02DC	0	1
 新增	xsxdf	˕	U+02D5	0	1
 新增	xsxjtj	˅	U+02C5	0	1
 新增	xsxlee	ᵸ	U+1D78	0	1
+新增	xsxxae	𐞃	U+10783	0	1
+新增	xsxxardjq	𝿦	U+1DFE6	0	1
+新增	xsxxardjsg	𝿧	U+1DFE7	0	1
+新增	xsxxasdjq	𝿢	U+1DFE2	0	1
+新增	xsxxasdjsg	𝿣	U+1DFE3	0	1
+新增	xsxxasdshx	𐞿	U+107BF	0	1
+新增	xsxxbdg	𐞅	U+10785	0	1
+新增	xsxxbdh	𝿒	U+1DFD2	0	1
+新增	xsxxbkomg	𐞤	U+107A4	0	1
+新增	xsxxbtfxas	𝿬	U+1DFEC	0	1
+新增	xsxxcdg	𝿺	U+1DFFA	0	1
+新增	xsxxdbehzm	𝿞	U+1DFDE	0	1
+新增	xsxxddeg	𝿵	U+1DFF5	0	1
+新增	xsxxddg	𐞌	U+1078C	0	1
+新增	xsxxddghw	𐞍	U+1078D	0	1
+新增	xsxxddh	𝿓	U+1DFD3	0	1
+新增	xsxxddjq	𝿯	U+1DFEF	0	1
+新增	xsxxddw	𐞋	U+1078B	0	1
+新增	xsxxdhw	𝿛	U+1DFDB	0	1
+新增	xsxxdhxzh	𝿘	U+1DFD8	0	1
+新增	xsxxdrehzm	𐞊	U+1078A	0	1
+新增	xsxxdxa	𝿩	U+1DFE9	0	1
+新增	xsxxdxaa	𐞀	U+10780	0	1
+新增	xsxxdxb	𐞄	U+10784	0	1
+新增	xsxxdxd	𝿨	U+1DFE8	0	1
+新增	xsxxdxe	𝿪	U+1DFEA	0	1
+新增	xsxxdxg	𐞒	U+10792	0	1
+新增	xsxxdxgdg	𐞔	U+10794	0	1
+新增	xsxxdxh	𐞖	U+10796	0	1
+新增	xsxxdxldyd	𐞜	U+1079C	0	1
+新增	xsxxdxoe	𐞣	U+107A3	0	1
+新增	xsxxdxp	𝿑	U+1DFD1	0	1
+新增	xsxxdxr	𐞪	U+107AA	0	1
+新增	xsxxdxy	𐞲	U+107B2	0	1
+新增	xsxxdzehzm	𐞇	U+10787	0	1
+新增	xsxxfehzm	𐞐	U+10790	0	1
+新增	xsxxflo	𝿎	U+1DFCE	0	1
+新增	xsxxflu	𝿏	U+1DFCF	0	1
+新增	xsxxfxe	𐞎	U+1078E	0	1
+新增	xsxxfxrdyg	𝿫	U+1DFEB	0	1
+新增	xsxxgdg	𐞓	U+10793	0	1
+新增	xsxxgdh	𝿔	U+1DFD4	0	1
+新增	xsxxh	ꭜ	U+AB5C	0	1
+新增	xsxxhdeg	𝿶	U+1DFF6	0	1
+新增	xsxxhdg	𐞗	U+10797	0	1
+新增	xsxxhdh	𐞕	U+10795	0	1
+新增	xsxxjdh	𝿙	U+1DFD9	0	1
+新增	xsxxkdg	𝿻	U+1DFFB	0	1
+新增	xsxxldh	𝿕	U+1DFD5	0	1
+新增	xsxxldhx	𝿖	U+1DFD6	0	1
+新增	xsxxldjq	𝿰	U+1DFF0	0	1
+新增	xsxxldyd	𐞛	U+1079B	0	1
+新增	xsxxlr	𐞞	U+1079E	0	1
+新增	xsxxlrdjsg	𐞟	U+1079F	0	1
+新增	xsxxlsehzm	𐞙	U+10799	0	1
+新增	xsxxlzehzm	𐞚	U+1079A	0	1
+新增	xsxxlzoe	ꟹ	U+A7F9	0	1
+新增	xsxxndcyt	𝿜	U+1DFDC	0	1
+新增	xsxxndeg	𝿷	U+1DFF7	0	1
+新增	xsxxndjq	𝿱	U+1DFF1	0	1
+新增	xsxxodh	𐞢	U+107A2	0	1
+新增	xsxxpdg	𝿼	U+1DFFC	0	1
+新增	xsxxqdg	𝿽	U+1DFFD	0	1
+新增	xsxxqpehzm	𝿟	U+1DFDF	0	1
+新增	xsxxrdct	𝿝	U+1DFDD	0	1
+新增	xsxxrdw	𐞨	U+107A8	0	1
+新增	xsxxrdyg	𐞩	U+107A9	0	1
+新增	xsxxsdeg	𝿸	U+1DFF8	0	1
+新增	xsxxsdjq	𐞺	U+107BA	0	1
+新增	xsxxtdg	𝿾	U+1DFFE	0	1
+新增	xsxxtdjq	𝿲	U+1DFF2	0	1
+新增	xsxxtdjsg	𐞯	U+107AF	0	1
+新增	xsxxtsehzm	𐞬	U+107AC	0	1
+新增	xsxxudzg	ꭟ	U+AB5F	0	1
+新增	xsxxvdyg	𐞰	U+107B0	0	1
+新增	xsxxxlomg	𝿴	U+1DFF4	0	1
+新增	xsxxxlpx	𝿳	U+1DFF3	0	1
+新增	xsxxxzhdyg	𝿭	U+1DFED	0	1
+新增	xsxxxzk	𐞾	U+107BE	0	1
+新增	xsxxxzrdct	𐞦	U+107A6	0	1
+新增	xsxxxzrdh	𝿗	U+1DFD7	0	1
+新增	xsxxxzt	𐞻	U+107BB	0	1
+新增	xsxxxzw	ꭩ	U+AB69	0	1
+新增	xsxxxzy	𐞠	U+107A0	0	1
+新增	xsxxxzydyd	𐞡	U+107A1	0	1
+新增	xsxxyj	𐞑	U+10791	0	1
+新增	xsxxypxldh	𝿚	U+1DFDA	0	1
+新增	xsxxzdeg	𝿹	U+1DFF9	0	1
 新增	xsxzdh	ʻ	U+02BB	0	1
+新增	xsxzhdyghw	𝿮	U+1DFEE	0	1
+新增	xsxzrdzwzg	𝿍	U+1DFCD	0	1
 新增	xsxzxxr	ʴ	U+02B4	0	1
 新增	xsybh	ʾ	U+02BE	0	1
+新增	xsydf	꭫	U+AB6B	0	1
 新增	xsyjtj	˃	U+02C3	0	1
 新增	xsyqsf	˪	U+02EA	0	1
 新增	xsyyf	ˆ	U+02C6	0	1
 新增	xszbh	ʿ	U+02BF	0	1
+新增	xszdf	꭪	U+AB6A	0	1
 新增	xszjtj	˂	U+02C2	0	1
 新增	xszm	ʰ	U+02B0	3	83
 新增	xszm	ʲ	U+02B2	3	83
@@ -4751,17 +8401,74 @@
 新增	xszwszyf	˵	U+02F5	0	1
 新增	xszwzyf	˴	U+02F4	0	1
 新增	xszyf	ˋ	U+02CB	0	1
+新增	xszyhdd	꜡	U+A721	0	1
+新增	xszyhgd	꜠	U+A720	0	1
 新增	xuanzhuanae	ᴂ	U+1D02	0	1
 新增	xuanzhuankaikoue	ᴈ	U+1D08	0	1
 新增	xuanzhuanoe	ᴔ	U+1D14	0	1
 新增	xuanzhuanxiaoxieg	ᵷ	U+1D77	0	1
 新增	xuanzhuanxiaoxiei	ᴉ	U+1D09	0	1
+新增	xxaa	ꜳ	U+A733	0	1
+新增	xxaddeg	𝼯	U+1DF2F	0	1
+新增	xxafxzyyy	ꬱ	U+AB31	0	1
+新增	xxajxalf	ꜣ	U+A723	0	1
+新增	xxajxay	ꜥ	U+A725	0	1
+新增	xxao	ꜵ	U+A735	0	1
+新增	xxardeg	𝼘	U+1DF18	0	1
+新增	xxasdshx	𝼋	U+1DF0B	0	1
+新增	xxashehzm	𝽢	U+1DF62	0	1
+新增	xxau	ꜷ	U+A737	0	1
+新增	xxav	ꜹ	U+A739	0	1
+新增	xxavdsphx	ꜻ	U+A73B	0	1
+新增	xxay	ꜽ	U+A73D	0	1
+新增	xxba	𝽚	U+1DF5A	0	1
+新增	xxbdhs	ꞗ	U+A797	0	1
 新增	xxbgh	ⱶ	U+2C76	0	1
+新增	xxbkdtg	ꟑ	U+A7D1	0	1
+新增	xxbtdeg	𝼻	U+1DF3B	0	1
+新增	xxcddhryg	𝾑	U+1DF91	0	1
+新增	xxcddxx	𝾐	U+1DF90	0	1
+新增	xxcdeg	ꞔ	U+A794	0	1
+新增	xxcdhx	ꞓ	U+A793	0	1
+新增	xxcdjsg	𝼝	U+1DF1D	0	1
+新增	xxcdyh	𝾒	U+1DF92	0	1
+新增	xxcon	ꝯ	U+A76F	0	1
+新增	xxcsddbh	𝾖	U+1DF96	0	1
+新增	xxdadehzm	𝼟	U+1DF1F	0	1
+新增	xxdczthdyq	ꭘ	U+AB58	0	1
+新增	xxdddhfg	ꟈ	U+A7C8	0	1
+新增	xxddgheg	𝼭	U+1DF2D	0	1
 新增	xxddyyxgm	ͼ	U+037C	0	1
+新增	xxddzwzg	𝼥	U+1DF25	0	1
 新增	xxdgw	ⱳ	U+2C73	0	1
 新增	xxdha	ⱥ	U+2C65	0	1
+新增	xxdhaef	ꬰ	U+AB30	0	1
+新增	xxdhbkomg	𝽓	U+1DF53	0	1
+新增	xxdheg	𝽏	U+1DF4F	0	1
+新增	xxdhhdg	𝽇	U+1DF47	0	1
+新增	xxdhk	𝽉	U+1DF49	0	1
+新增	xxdhkke	𝽄	U+1DF44	0	1
+新增	xxdhkko	𝽂	U+1DF42	0	1
+新增	xxdhm	𝽋	U+1DF4B	0	1
+新增	xxdhmdg	𝽌	U+1DF4C	0	1
+新增	xxdhn	𝽎	U+1DF4E	0	1
+新增	xxdhv	𝽒	U+1DF52	0	1
+新增	xxdhw	𝼿	U+1DF3F	0	1
+新增	xxdhx	𝽔	U+1DF54	0	1
+新增	xxdhxzh	𝼾	U+1DF3E	0	1
 新增	xxdjqv	ⱴ	U+2C74	0	1
+新增	xxdkl	ꝇ	U+A747	0	1
+新增	xxdlrehzm	𝼠	U+1DF20	0	1
 新增	xxdqke	ⱸ	U+2C78	0	1
+新增	xxdrehdeg	𝼒	U+1DF12	0	1
+新增	xxdrehdjq	𝼫	U+1DF2B	0	1
+新增	xxdrehdjsg	𝼙	U+1DF19	0	1
+新增	xxdtd	ꝺ	U+A77A	0	1
+新增	xxdtf	ꝼ	U+A77C	0	1
+新增	xxdtr	ꞃ	U+A783	0	1
+新增	xxdts	ꞅ	U+A785	0	1
+新增	xxdtt	ꞇ	U+A787	0	1
+新增	xxdum	ꝱ	U+A771	0	1
 新增	xxdxa	ᴀ	U+1D00	0	1
 新增	xxdxad	ᴆ	U+1D06	0	1
 新增	xxdxae	ᴁ	U+1D01	0	1
@@ -4769,24 +8476,34 @@
 新增	xxdxc	ᴄ	U+1D04	0	1
 新增	xxdxd	ᴅ	U+1D05	0	1
 新增	xxdxdhb	ᴃ	U+1D03	0	1
+新增	xxdxdhe	𝽃	U+1DF43	0	1
 新增	xxdxdhi	ᵻ	U+1D7B	0	1
 新增	xxdxdhl	ᴌ	U+1D0C	0	1
 新增	xxdxdhu	ᵾ	U+1D7E	0	1
+新增	xxdxdzrdeg	𝼶	U+1DF36	0	1
 新增	xxdxe	ᴇ	U+1D07	0	1
+新增	xxdxf	ꜰ	U+A730	0	1
 新增	xxdxfxn	ᴎ	U+1D0E	0	1
 新增	xxdxfxr	ᴙ	U+1D19	0	1
+新增	xxdxgdeg	𝼰	U+1DF30	0	1
 新增	xxdxgm	ᴦ	U+1D26	0	1
 新增	xxdxht	ⱦ	U+2C66	0	1
 新增	xxdxj	ᴊ	U+1D0A	0	1
 新增	xxdxk	ᴋ	U+1D0B	0	1
 新增	xxdxkko	ᴐ	U+1D10	0	1
+新增	xxdxldyd	𝼄	U+1DF04	0	1
 新增	xxdxlmd	ᴧ	U+1D27	0	1
 新增	xxdxm	ᴍ	U+1D0D	0	1
 新增	xxdxo	ᴏ	U+1D0F	0	1
 新增	xxdxou	ᴕ	U+1D15	0	1
 新增	xxdxp	ᴘ	U+1D18	0	1
 新增	xxdxpx	ᴪ	U+1D2A	0	1
+新增	xxdxq	ꞯ	U+A7AF	0	1
 新增	xxdxr	ᴩ	U+1D29	0	1
+新增	xxdxrdeg	𝼵	U+1DF35	0	1
+新增	xxdxrdyt	ꭆ	U+AB46	0	1
+新增	xxdxrum	ꝶ	U+A776	0	1
+新增	xxdxs	ꜱ	U+A731	0	1
 新增	xxdxsbh	ⱨ	U+2C68	0	1
 新增	xxdxsbk	ⱪ	U+2C6A	0	1
 新增	xxdxsbz	ⱬ	U+2C6C	0	1
@@ -4796,18 +8513,67 @@
 新增	xxdxw	ᴡ	U+1D21	0	1
 新增	xxdxxleae	ᴫ	U+1D2B	0	1
 新增	xxdxxze	ⱻ	U+2C7B	0	1
+新增	xxdxxzg	𝼂	U+1DF02	0	1
+新增	xxdxxzk	𝼐	U+1DF10	0	1
+新增	xxdxxzm	ꟺ	U+A7FA	0	1
 新增	xxdxxzr	ᴚ	U+1D1A	0	1
 新增	xxdxz	ᴢ	U+1D22	0	1
 新增	xxdygv	ⱱ	U+2C71	0	1
+新增	xxdzaef	ꭤ	U+AB64	0	1
+新增	xxdzehdeg	𝼮	U+1DF2E	0	1
+新增	xxdzehdjsg	ꭦ	U+AB66	0	1
+新增	xxdzoe	ꭀ	U+AB40	0	1
+新增	xxedhs	ꬴ	U+AB34	0	1
+新增	xxegdeg	𝼔	U+1DF14	0	1
+新增	xxegdjcw	ꬼ	U+AB3C	0	1
+新增	xxehe	ꭡ	U+AB61	0	1
+新增	xxet	ꝫ	U+A76B	0	1
 新增	xxfddyyxgm	ͽ	U+037D	0	1
+新增	xxfdeg	𝼳	U+1DF33	0	1
+新增	xxfdh	ꞙ	U+A799	0	1
+新增	xxfehzmdcy	𝼀	U+1DF00	0	1
+新增	xxflo	𝽘	U+1DF58	0	1
+新增	xxflu	𝽙	U+1DF59	0	1
+新增	xxfxbh	ꟶ	U+A7F6	0	1
+新增	xxfxcdd	ꜿ	U+A73F	0	1
+新增	xxfxeg	𝼇	U+1DF07	0	1
+新增	xxfxk	𝼃	U+1DF03	0	1
+新增	xxfxsklpe	𝽭	U+1DF6D	0	1
+新增	xxfxsxtg	𝼁	U+1DF01	0	1
+新增	xxfxthehzm	𝽤	U+1DF64	0	1
+新增	xxfxu	𝽿	U+1DF7F	0	1
 新增	xxfxyyxgm	ͻ	U+037B	0	1
+新增	xxfxz	𝽦	U+1DF66	0	1
 新增	xxfyypxl	ϋ	U+03CB	0	1
 新增	xxfyyt	ϊ	U+03CA	0	1
 新增	xxfyzyypxl	ΰ	U+03B0	0	1
 新增	xxfyzyyt	ΐ	U+0390	0	1
+新增	xxgblo	ꟁ	U+A7C1	0	1
+新增	xxgdhheg	𝽅	U+1DF45	0	1
+新增	xxgdqxh	ꞡ	U+A7A1	0	1
 新增	xxgkp	ϙ	U+03D9	0	1
+新增	xxgmdeg	𝼱	U+1DF31	0	1
 新增	xxgsp	ͳ	U+0373	0	1
+新增	xxgtte	ꬲ	U+AB32	0	1
+新增	xxgtto	ꬽ	U+AB3D	0	1
+新增	xxgttodh	ꬾ	U+AB3E	0	1
+新增	xxha	ꞻ	U+A7BB	0	1
+新增	xxhdeg	ꞕ	U+A795	0	1
+新增	xxhdhheg	𝼲	U+1DF32	0	1
+新增	xxhi	ꞽ	U+A7BD	0	1
 新增	xxht	ͱ	U+0371	0	1
+新增	xxhu	ꞿ	U+A7BF	0	1
+新增	xxiddbbw	𝽰	U+1DF70	0	1
+新增	xxidhhjsg	𝼚	U+1DF1A	0	1
+新增	xxie	𝽝	U+1DF5D	0	1
+新增	xxis	ꝭ	U+A76D	0	1
+新增	xxjxas	ꭍ	U+AB4D	0	1
+新增	xxkddjh	ꝃ	U+A743	0	1
+新增	xxkdh	ꝁ	U+A741	0	1
+新增	xxkdhhdjh	ꝅ	U+A745	0	1
+新增	xxkdqxh	ꞣ	U+A7A3	0	1
+新增	xxkkodh	ꬿ	U+AB3F	0	1
+新增	xxkkoe	ꭢ	U+AB62	0	1
 新增	xxkptdy	ϯ	U+03EF	0	1
 新增	xxkptfy	ϥ	U+03E5	0	1
 新增	xxkptgjy	ϫ	U+03EB	0	1
@@ -4815,17 +8581,141 @@
 新增	xxkptky	ϧ	U+03E7	0	1
 新增	xxkptxm	ϭ	U+03ED	0	1
 新增	xxkptxy	ϣ	U+03E3	0	1
+新增	xxktll	ꜭ	U+A72D	0	1
+新增	xxktllddh	ꜯ	U+A72F	0	1
 新增	xxky	ϗ	U+03D7	0	1
+新增	xxlcchehzm	𝽛	U+1DF5B	0	1
+新增	xxlci	𝽱	U+1DF71	0	1
+新增	xxlcthehzm	𝽣	U+1DF63	0	1
+新增	xxlddzhws	ꬷ	U+AB37	0	1
+新增	xxldgh	ꝉ	U+A749	0	1
+新增	xxldjsghyd	ꞎ	U+A78E	0	1
+新增	xxldszbblx	ꬸ	U+AB38	0	1
+新增	xxldydheg	𝼓	U+1DF13	0	1
+新增	xxldyg	𝼑	U+1DF11	0	1
+新增	xxldzbq	ꬹ	U+AB39	0	1
+新增	xxldzwzg	𝼦	U+1DF26	0	1
+新增	xxlrdjq	𝽧	U+1DF67	0	1
+新增	xxlrdjsg	𝼅	U+1DF05	0	1
+新增	xxlum	ꝲ	U+A772	0	1
 新增	xxlzue	ᵫ	U+1D6B	0	1
+新增	xxmdjcw	ꬺ	U+AB3A	0	1
+新增	xxmdr	ꭅ	U+AB45	0	1
+新增	xxmum	ꝳ	U+A773	0	1
+新增	xxndjcw	ꬻ	U+AB3B	0	1
+新增	xxndqxh	ꞥ	U+A7A5	0	1
+新增	xxndxsb	ꞑ	U+A791	0	1
+新增	xxndzwzg	𝼧	U+1DF27	0	1
+新增	xxnum	ꝴ	U+A774	0	1
 新增	xxnxqo	ⱺ	U+2C7A	0	1
+新增	xxodchfg	ꝋ	U+A74B	0	1
+新增	xxodh	ꝍ	U+A74D	0	1
+新增	xxodjq	𝽳	U+1DF73	0	1
+新增	xxodjsg	𝼛	U+1DF1B	0	1
+新增	xxoiehzm	𝽞	U+1DF5E	0	1
+新增	xxomgdh	𝽠	U+1DF60	0	1
+新增	xxoo	ꝏ	U+A74F	0	1
+新增	xxouehzm	𝽟	U+1DF5F	0	1
+新增	xxpdhcgxsb	ꝑ	U+A751	0	1
+新增	xxpdhs	ꝓ	U+A753	0	1
+新增	xxpdssw	ꝕ	U+A755	0	1
 新增	xxpflydgm	ͷ	U+0377	0	1
+新增	xxqddjh	ꝙ	U+A759	0	1
+新增	xxqdeg	𝼴	U+1DF34	0	1
+新增	xxqdhcgxsb	ꝗ	U+A757	0	1
+新增	xxqxxs	ꟙ	U+A7D9	0	1
+新增	xxrdcthjsg	𝼈	U+1DF08	0	1
+新增	xxrdjcw	ꭉ	U+AB49	0	1
+新增	xxrdqxh	ꞧ	U+A7A7	0	1
+新增	xxrdwheg	𝼷	U+1DF37	0	1
+新增	xxrdygheg	𝼖	U+1DF16	0	1
+新增	xxrdzlx	𝽡	U+1DF61	0	1
+新增	xxrdzwzg	𝼨	U+1DF28	0	1
+新增	xxrf	ꬵ	U+AB35	0	1
+新增	xxrum	ꝵ	U+A775	0	1
+新增	xxrumyt	ꝝ	U+A75D	0	1
+新增	xxrwb	ꭇ	U+AB47	0	1
+新增	xxrytdh	𝾔	U+1DF94	0	1
 新增	xxs	ϸ	U+03F8	0	1
+新增	xxsddhfg	ꟊ	U+A7CA	0	1
+新增	xxsddjh	ꟍ	U+A7CD	0	1
+新增	xxsdjq	𝼞	U+1DF1E	0	1
+新增	xxsdqxh	ꞩ	U+A7A9	0	1
+新增	xxsdzwzg	𝼩	U+1DF29	0	1
+新增	xxsedh	ꝥ	U+A765	0	1
+新增	xxsedy	ꞌ	U+A78C	0	1
 新增	xxshl	ⱡ	U+2C61	0	1
+新增	xxshyt	ꭠ	U+AB60	0	1
 新增	xxsp	ϡ	U+03E1	0	1
+新增	xxsr	ꭈ	U+AB48	0	1
+新增	xxsrdjcw	ꭊ	U+AB4A	0	1
+新增	xxsse	ꟓ	U+A7D3	0	1
 新增	xxstgm	ϛ	U+03DB	0	1
+新增	xxsw	ꟕ	U+A7D5	0	1
+新增	xxsxtgdjcw	ꬶ	U+AB36	0	1
+新增	xxsxtr	ꭋ	U+AB4B	0	1
+新增	xxsxtrdq	ꭌ	U+AB4C	0	1
+新增	xxtdghjsg	𝼉	U+1DF09	0	1
+新增	xxtdzwzg	𝼪	U+1DF2A	0	1
+新增	xxtlehdyd	𝼢	U+1DF22	0	1
+新增	xxtlxl	ꜫ	U+A72B	0	1
+新增	xxtsehdeg	𝼗	U+1DF17	0	1
+新增	xxtsehdjq	𝼬	U+1DF2C	0	1
+新增	xxtsehdjsg	ꭧ	U+AB67	0	1
+新增	xxtum	ꝷ	U+A777	0	1
+新增	xxtxtehzm	𝼤	U+1DF24	0	1
+新增	xxtz	ꜩ	U+A729	0	1
+新增	xxuddbqk	𝽽	U+1DF7D	0	1
+新增	xxuddyt	ꭎ	U+AB4E	0	1
+新增	xxudgw	𝽻	U+1DF7B	0	1
+新增	xxudh	ꞹ	U+A7B9	0	1
+新增	xxudzg	ꭒ	U+AB52	0	1
+新增	xxuhxddyt	ꭏ	U+AB4F	0	1
+新增	xxui	ꭐ	U+AB50	0	1
+新增	xxum	ꝸ	U+A778	0	1
+新增	xxuo	ꭣ	U+AB63	0	1
+新增	xxvddjh	ꝟ	U+A75F	0	1
+新增	xxvdgheg	𝼹	U+1DF39	0	1
+新增	xxvy	ꝡ	U+A761	0	1
+新增	xxwd	ꝩ	U+A769	0	1
+新增	xxwhehzm	𝽥	U+1DF65	0	1
+新增	xxwlpkae	ꞛ	U+A79B	0	1
+新增	xxwlpkoe	ꞝ	U+A79D	0	1
+新增	xxwlpkue	ꞟ	U+A79F	0	1
 新增	xxwwf	ⱷ	U+2C77	0	1
+新增	xxxdczt	ꭗ	U+AB57	0	1
+新增	xxxdcztdcx	ꭙ	U+AB59	0	1
+新增	xxxddyq	ꭔ	U+AB54	0	1
+新增	xxxddzcx	ꭕ	U+AB55	0	1
+新增	xxxdeg	𝼽	U+1DF3D	0	1
+新增	xxxgtz	ꝣ	U+A763	0	1
+新增	xxxtdeg	𝼼	U+1DF3C	0	1
+新增	xxxzbkomg	𝽷	U+1DF77	0	1
+新增	xxxzdtg	ꝿ	U+A77F	0	1
 新增	xxxzdwr	ⱹ	U+2C79	0	1
+新增	xxxzl	ꞁ	U+A781	0	1
+新增	xxxzoedh	ꭁ	U+AB41	0	1
+新增	xxxzoedsph	ꭂ	U+AB42	0	1
+新增	xxxzokko	ꭃ	U+AB43	0	1
+新增	xxxzokkodh	ꭄ	U+AB44	0	1
+新增	xxxzrdeg	𝼕	U+1DF15	0	1
+新增	xxxzrdh	𝽐	U+1DF50	0	1
+新增	xxxzrdzwzg	𝽗	U+1DF57	0	1
+新增	xxxztdjq	𝼍	U+1DF0D	0	1
+新增	xxxzui	ꭑ	U+AB51	0	1
+新增	xxxzydyd	𝼆	U+1DF06	0	1
+新增	xxybtadhw	𝽩	U+1DF69	0	1
+新增	xxybtsyyai	𝽯	U+1DF6F	0	1
+新增	xxybtth	𝽹	U+1DF79	0	1
+新增	xxybtyda	𝽫	U+1DF6B	0	1
+新增	xxyddh	𝽕	U+1DF55	0	1
+新增	xxyddyt	ꭚ	U+AB5A	0	1
+新增	xxysw	ꟃ	U+A7C3	0	1
+新增	xxyyee	𝽜	U+1DF5C	0	1
 新增	xxyyxgm	ϲ	U+03F2	0	1
+新增	xxyzcy	꟏	U+A7CF	0	1
+新增	xxzbsgls	ꟗ	U+A7D7	0	1
+新增	xxzrdzbblx	ꭨ	U+AB68	0	1
 新增	xxzyaef	ά	U+03AC	0	1
 新增	xxzyamkr	ό	U+03CC	0	1
 新增	xxzyapxl	έ	U+03AD	0	1
@@ -4835,6 +8725,7 @@
 新增	xzae	ᴂ	U+1D02	0	1
 新增	xzkke	ᴈ	U+1D08	0	1
 新增	xzoe	ᴔ	U+1D14	0	1
+新增	xzrdcthjsg	𐞧	U+107A7	0	1
 新增	xzxxg	ᵷ	U+1D77	0	1
 新增	xzxxi	ᴉ	U+1D09	0	1
 新增	yangebaohanfuhao	⊋	U+228B	0	1
@@ -4883,14 +8774,23 @@
 新增	yanglizilei	Cu²⁺	U+0043 U+0075 U+00B2 U+207A	0	10
 新增	yanglizilei	Al³⁺	U+0041 U+006C U+00B3 U+207A	0	10
 新增	yanglizilei	NH₄⁺	U+004E U+0048 U+2084 U+207A	0	10
+新增	yangpdh	꜁	U+A701	0	1
 新增	yangpdz	˧˥	U+02E7 U+02E5	0	1
+新增	yangpingdiaohao	꜁	U+A701	0	1
 新增	yangpingdiaozhi	˧˥	U+02E7 U+02E5	0	1
 新增	yangq	O₂	U+004F U+2082	0	1
+新增	yangqdh	꜅	U+A705	0	1
 新增	yangqi	O₂	U+004F U+2082	0	1
 新增	yangqihuaxueshi	O₂	U+004F U+2082	0	1
+新增	yangqudiaohao	꜅	U+A705	0	1
+新增	yangrdh	꜇	U+A707	0	1
+新增	yangrudiaohao	꜇	U+A707	0	1
+新增	yangsdh	꜃	U+A703	0	1
+新增	yangshangdiaohao	꜃	U+A703	0	1
 新增	yanhuafu	ˤ	U+02E4	0	1
 新增	yanhuafuhao	ˤ	U+02E4	0	1
 新增	yansuanhuaxueshi	HCl	U+0048 U+0043 U+006C	0	1
+新增	yanzhuocayindaiegou	𝼺	U+1DF3A	0	1
 新增	yaosanh	⼳	U+2F33	0	1
 新增	yaqi	Ar	U+0041 U+0072	0	1
 新增	yaqihuaxueshi	Ar	U+0041 U+0072	0	1
@@ -5314,8 +9214,12 @@
 新增	yinlizilei	CO₃²⁻	U+0043 U+004F U+2083 U+00B2 U+207B	0	7
 新增	yinlizilei	HCO₃⁻	U+0048 U+0043 U+004F U+2083 U+207B	0	7
 新增	yinlizilei	PO₄³⁻	U+0050 U+004F U+2084 U+00B3 U+207B	0	7
+新增	yinpingdiaohao	꜀	U+A700	0	1
 新增	yinpingdiaozhi	˥˥	U+02E5 U+02E5	0	1
+新增	yinqudiaohao	꜄	U+A704	0	1
+新增	yinrudiaohao	꜆	U+A706	0	1
 新增	yinsanh	⼵	U+2F35	0	1
+新增	yinshangdiaohao	꜂	U+A702	0	1
 新增	yinweijihao	∵	U+2235	0	1
 新增	yinweisangedian	∵	U+2235	0	1
 新增	yinweixiexian	//	U+002F U+002F	0	1
@@ -5337,10 +9241,15 @@
 新增	youjiwulei	C₆H₁₂O₆	U+0043 U+2086 U+0048 U+2081 U+2082 U+004F U+2086	0	6
 新增	youjiwulei	C₁₂H₂₂O₁₁	U+0043 U+2081 U+2082 U+0048 U+2082 U+2082 U+004F U+2081 U+2081	0	6
 新增	youqiejinyouyige	∃!	U+2203 U+0021	0	1
+新增	youxiajiaoxing	ꜚ	U+A71A	0	1
+新增	ypdh	꜀	U+A700	0	1
 新增	ypdz	˥˥	U+02E5 U+02E5	0	1
 新增	ypingfang	y²	U+0079 U+00B2	0	1
+新增	yqdh	꜄	U+A704	0	1
 新增	yqhxs	Ar	U+0041 U+0072	0	1
 新增	yqjyyg	∃!	U+2203 U+0021	0	1
+新增	yrdh	꜆	U+A706	0	1
+新增	ysdh	꜂	U+A702	0	1
 新增	yssyjh	∈	U+2208	0	1
 新增	ysuan	CH₃COOH	U+0043 U+0048 U+2083 U+0043 U+004F U+004F U+0048	0	1
 新增	ytlz	Fe²⁺	U+0046 U+0065 U+00B2 U+207A	0	1
@@ -5636,6 +9545,7 @@
 新增	ywsgd	∵	U+2235	0	1
 新增	ywxx	//	U+002F U+002F	0	1
 新增	yxhxs	C₂H₄	U+0043 U+2082 U+0048 U+2084	0	1
+新增	yxjx	ꜚ	U+A71A	0	1
 新增	yyfkuoh	[]	U+005B U+005D	0	1
 新增	yyhd	NO	U+004E U+004F	0	1
 新增	yyht	CO	U+0043 U+004F	0	1
@@ -5923,6 +9833,7 @@
 新增	yykzzf	ᶘ	U+1D98	0	92
 新增	yykzzf	ᶙ	U+1D99	0	92
 新增	yykzzf	ᶚ	U+1D9A	0	92
+新增	yzcydeg	𝼺	U+1DF3A	0	1
 新增	zbtmm	Mbit/s	U+004D U+0062 U+0069 U+0074 U+002F U+0073	0	1
 新增	zdecf	z²	U+007A U+00B2	0	1
 新增	zdeercifang	z²	U+007A U+00B2	0	1
@@ -5933,6 +9844,11 @@
 新增	zdesancifang	z³	U+007A U+00B3	0	1
 新增	zdfym	z⁻¹	U+007A U+207B U+00B9	0	1
 新增	zdncm	zⁿ	U+007A U+207F	0	1
+新增	zgcddf	꜖	U+A716	0	1
+新增	zgcgdf	꜒	U+A712	0	1
+新增	zgddf	꜕	U+A715	0	1
+新增	zggdf	꜓	U+A713	0	1
+新增	zgzdf	꜔	U+A714	0	1
 新增	zhanweixiushizimu	ʰ	U+02B0	0	80
 新增	zhanweixiushizimu	ʲ	U+02B2	0	80
 新增	zhanweixiushizimu	ʳ	U+02B3	0	80
@@ -6234,6 +10150,11 @@
 新增	zuijianzhenfenshu	⁵⁄₁₂	U+2075 U+2044 U+2081 U+2082	0	45
 新增	zuijianzhenfenshu	⁷⁄₁₂	U+2077 U+2044 U+2081 U+2082	0	45
 新增	zuijianzhenfenshu	¹¹⁄₁₂	U+00B9 U+00B9 U+2044 U+2081 U+2082	0	45
+新增	zuoganchaodidiaofu	꜖	U+A716	0	1
+新增	zuoganchaogaodiaofu	꜒	U+A712	0	1
+新增	zuogandidiaofu	꜕	U+A715	0	1
+新增	zuogangaodiaofu	꜓	U+A713	0	1
+新增	zuoganzhongdiaofu	꜔	U+A714	0	1
 新增	zwxszm	ʰ	U+02B0	0	80
 新增	zwxszm	ʲ	U+02B2	0	80
 新增	zwxszm	ʳ	U+02B3	0	80

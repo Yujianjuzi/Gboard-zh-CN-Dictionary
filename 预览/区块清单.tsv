@@ -1,5 +1,5 @@
 起点	终点	区块原名	已分配码位（含私用和代理）	输出涉及码位	状态
-0000	007F	Basic Latin	128	79	部分收录
+0000	007F	Basic Latin	128	84	部分收录
 0080	00FF	Latin-1 Supplement	128	94	部分收录
 0100	017F	Latin Extended-A	128	128	已覆盖全部已分配码位
 0180	024F	Latin Extended-B	208	208	已覆盖全部已分配码位
@@ -74,7 +74,7 @@
 2000	206F	General Punctuation	111	72	部分收录
 2070	209F	Superscripts and Subscripts	46	46	已覆盖全部已分配码位
 20A0	20CF	Currency Symbols	37	37	已覆盖全部已分配码位
-20D0	20FF	Combining Diacritical Marks for Symbols	33	1	部分收录
+20D0	20FF	Combining Diacritical Marks for Symbols	33	2	部分收录
 2100	214F	Letterlike Symbols	80	80	已覆盖全部已分配码位
 2150	218F	Number Forms	60	60	已覆盖全部已分配码位
 2190	21FF	Arrows	112	112	已覆盖全部已分配码位
@@ -126,8 +126,8 @@ A4D0	A4FF	Lisu	48	0	暂缓，其他文字系统
 A500	A63F	Vai	300	0	暂缓，其他文字系统
 A640	A69F	Cyrillic Extended-B	96	0	暂缓，其他文字系统
 A6A0	A6FF	Bamum	88	0	暂缓，其他文字系统
-A700	A71F	Modifier Tone Letters	32	0	暂缓，其他文字系统
-A720	A7FF	Latin Extended-D	206	0	暂缓，专用或历史字符
+A700	A71F	Modifier Tone Letters	32	32	已覆盖全部已分配码位
+A720	A7FF	Latin Extended-D	206	206	已覆盖全部已分配码位
 A800	A82F	Syloti Nagri	45	0	暂缓，其他文字系统
 A830	A83F	Common Indic Number Forms	10	0	暂缓，专用或历史字符
 A840	A87F	Phags-pa	56	0	暂缓，其他文字系统
@@ -143,7 +143,7 @@ AA60	AA7F	Myanmar Extended-A	32	0	暂缓，其他文字系统
 AA80	AADF	Tai Viet	72	0	暂缓，其他文字系统
 AAE0	AAFF	Meetei Mayek Extensions	23	0	暂缓，其他文字系统
 AB00	AB2F	Ethiopic Extended-A	32	0	暂缓，其他文字系统
-AB30	AB6F	Latin Extended-E	62	0	暂缓，专用或历史字符
+AB30	AB6F	Latin Extended-E	62	62	已覆盖全部已分配码位
 AB70	ABBF	Cherokee Supplement	80	0	暂缓，其他文字系统
 ABC0	ABFF	Meetei Mayek	56	0	暂缓，其他文字系统
 AC00	D7AF	Hangul Syllables	11172	0	暂缓，其他文字系统
@@ -186,7 +186,7 @@ FFF0	FFFF	Specials	5	0	不单独输入
 10570	105BF	Vithkuqi	70	0	暂缓，其他文字系统
 105C0	105FF	Todhri	52	0	暂缓，其他文字系统
 10600	1077F	Linear A	341	0	暂缓，其他文字系统
-10780	107BF	Latin Extended-F	62	1	部分收录
+10780	107BF	Latin Extended-F	62	62	已覆盖全部已分配码位
 10800	1083F	Cypriot Syllabary	55	0	暂缓，其他文字系统
 10840	1085F	Imperial Aramaic	31	0	暂缓，其他文字系统
 10860	1087F	Palmyrene	32	0	暂缓，其他文字系统
@@ -306,7 +306,7 @@ FFF0	FFFF	Specials	5	0	不单独输入
 1D400	1D7FF	Mathematical Alphanumeric Symbols	997	997	已覆盖全部已分配码位
 1D800	1DAAF	Sutton SignWriting	672	0	暂缓，其他文字系统
 1DB00	1DBFF	Miscellaneous Symbols and Arrows Extended	29	29	已覆盖全部已分配码位
-1DF00	1DFFF	Latin Extended-G	188	0	暂缓，专用或历史字符
+1DF00	1DFFF	Latin Extended-G	188	188	已覆盖全部已分配码位
 1E000	1E02F	Glagolitic Supplement	38	0	暂缓，其他文字系统
 1E030	1E08F	Cyrillic Extended-D	63	0	暂缓，其他文字系统
 1E100	1E14F	Nyiakeng Puachue Hmong	71	0	暂缓，其他文字系统

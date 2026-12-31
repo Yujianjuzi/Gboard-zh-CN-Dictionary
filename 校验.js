@@ -57,6 +57,11 @@ let outputs=new Set
   assert.deepStrictEqual(local.get('erweidiaozhi'),new Set(levels.flatMap(a=>levels.map(b=>a+b))))
   for(const [k,c] of Object.entries({dzsanwu:'˧˥',diaozhiwuyi:'˥˩',liandufu:'‿',songqifu:'ʰ',yinweixiexian:'//',shupailiudianshengluehao:'︙︙',shupailiudianshenglvehao:'︙︙'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
   if(file==='PersonalDictionary.zip'){
+   const assigned=read('.cache/UnicodeData.txt').map(l=>parseInt(l.split(';')[0],16))
+   for(const [start,end,s] of [[0xa720,0xa7ff,'d'],[0xab30,0xab6f,'e'],[0x10780,0x107bf,'f'],[0x1df00,0x1dfff,'g']]){
+    const block=new Set(assigned.filter(i=>i>=start&&i<=end).map(i=>String.fromCodePoint(i)))
+    for(const code of ['ldkz'+s,'ladingkuozhan'+s])assert.deepStrictEqual(local.get(code),block,code)
+   }
    const latinC=new Set(Array.from({length:32},(_,i)=>String.fromCodePoint(0x2c60+i)))
    for(const k of ['ldkzc','ladingkuozhanc'])assert.deepStrictEqual(local.get(k),latinC)
   }
@@ -68,6 +73,10 @@ let outputs=new Set
   }
   assert.deepStrictEqual(local.get('xlfh'),new Set('ʹ͵ͺ;΄΅·϶'))
   for(const k of ['keputezimu','kptzm','kepute'])assert.deepStrictEqual(local.get(k),new Set('ϢϣϤϥϦϧϨϩϪϫϬϭϮϯ'))
+  assert.deepStrictEqual(local.get('xssdfh'),new Set(Array.from({length:32},(_,i)=>String.fromCodePoint(0xa700+i))))
+  assert.deepStrictEqual(local.get('hybs'),new Set('꜀꜁꜂꜃꜄꜅꜆꜇'))
+  assert.deepStrictEqual(local.get('xlzmfh'),local.get('xiangliangzimu'))
+  assert.deepStrictEqual(local.get('xiangliangzimu'),new Set([...'abcdefghijklmnopqrstuvwxyz'].map(c=>c+'\u20d7')))
   const modifiers=new Set(Array.from({length:80},(_,i)=>String.fromCodePoint(0x2b0+i)))
   for(const k of ['zhanweixiushizimu','zwxszm'])assert.deepStrictEqual(local.get(k),modifiers)
   for(const k of ['xszm','xiushizimu'])for(const c of modifiers)assert(local.get(k).has(c))
