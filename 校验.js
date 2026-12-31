@@ -48,6 +48,70 @@ let outputs=new Set
  }
  const file=f.split('/').pop()
  if(['PersonalDictionary.zip','精简版.zip'].includes(file)){
+  assert.deepStrictEqual(local.get('putonghuadiaozhi'),new Set(['˥˥','˧˥','˨˩˦','˥˩']))
+  assert.deepStrictEqual(local.get('diaozhifuhao'),new Set('˥˦˧˨˩'))
+  for(const [k,c] of Object.entries({dhyi:'1、',qkershi:'（20）',zhuzhongyinfuhao:'ˈ',lianxieqingchiyinsaicayin:'t͡s'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  for(const [k,format] of [['dunhaobianhao',i=>i+'、'],['quanjiaokuohaobianhao',i=>'（'+i+'）']])
+   assert.deepStrictEqual(local.get(k),new Set(Array.from({length:20},(_,i)=>format(i+1))),k)
+  const levels=['˩','˨','˧','˦','˥']
+  assert.deepStrictEqual(local.get('erweidiaozhi'),new Set(levels.flatMap(a=>levels.map(b=>a+b))))
+  for(const [k,c] of Object.entries({dzsanwu:'˧˥',diaozhiwuyi:'˥˩',liandufu:'‿',songqifu:'ʰ',yinweixiexian:'//',shupailiudianshengluehao:'︙︙',shupailiudianshenglvehao:'︙︙'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  if(file==='PersonalDictionary.zip'){
+   const assigned=read('.cache/UnicodeData.txt').map(l=>parseInt(l.split(';')[0],16))
+   for(const [start,end,s] of [[0xa720,0xa7ff,'d'],[0xab30,0xab6f,'e'],[0x10780,0x107bf,'f'],[0x1df00,0x1dfff,'g']]){
+    const block=new Set(assigned.filter(i=>i>=start&&i<=end).map(i=>String.fromCodePoint(i)))
+    for(const code of ['ldkz'+s,'ladingkuozhan'+s])assert.deepStrictEqual(local.get(code),block,code)
+   }
+   const latinC=new Set(Array.from({length:32},(_,i)=>String.fromCodePoint(0x2c60+i)))
+   for(const k of ['ldkzc','ladingkuozhanc'])assert.deepStrictEqual(local.get(k),latinC)
+  }
+  const shortUnique=new Set([...local].filter(([k,v])=>k.length<=8&&v.size===1).map(([,v])=>[...v][0]))
+  for(const c of local.get('kangxi'))assert(shortUnique.has(c),c)
+  for(const [start,n,keys] of [[0x1d00,128,['yykz','yuyinkuozhan']],[0x1d80,64,['yykzbc','yuyinkuozhanbuchong']]]){
+   const expected=new Set(Array.from({length:n},(_,i)=>String.fromCodePoint(start+i)))
+   for(const k of keys)assert.deepStrictEqual(local.get(k),expected,k)
+  }
+  assert.deepStrictEqual(local.get('xlfh'),new Set('ʹ͵ͺ;΄΅·϶'))
+  for(const k of ['keputezimu','kptzm','kepute'])assert.deepStrictEqual(local.get(k),new Set('ϢϣϤϥϦϧϨϩϪϫϬϭϮϯ'))
+  assert.deepStrictEqual(local.get('xssdfh'),new Set(Array.from({length:32},(_,i)=>String.fromCodePoint(0xa700+i))))
+  assert.deepStrictEqual(local.get('hybs'),new Set('꜀꜁꜂꜃꜄꜅꜆꜇'))
+  assert.deepStrictEqual(local.get('xlzmfh'),local.get('xiangliangzimu'))
+  assert.deepStrictEqual(local.get('xiangliangzimu'),new Set([...'abcdefghijklmnopqrstuvwxyz'].map(c=>c+'\u20d7')))
+  const modifiers=new Set(Array.from({length:80},(_,i)=>String.fromCodePoint(0x2b0+i)))
+  for(const k of ['zhanweixiushizimu','zwxszm'])assert.deepStrictEqual(local.get(k),modifiers)
+  for(const k of ['xszm','xiushizimu'])for(const c of modifiers)assert(local.get(k).has(c))
+  assert.deepStrictEqual(local.get('xiaoxiezhongyinaerfa'),new Set(['ά']))
+  const longVowels=new Set([...'iyɨʉɯuɪʏʊeøɘɵɤoəɛœɜɞʌɔæɐaɶɑɒ'].map(c=>c+'ː'))
+  assert.deepStrictEqual(local.get('changyuanyin'),longVowels)
+  const nasalVowels=new Set([...longVowels].map(c=>(c[0]+'\u0303').normalize('NFC')))
+  assert.deepStrictEqual(local.get('bihuayuanyin'),nasalVowels)
+  assert.deepStrictEqual(local.get('bihuachangyuanyin'),new Set([...nasalVowels].map(c=>c+'ː')))
+  assert.deepStrictEqual(local.get('banchangyuanyin'),new Set([...longVowels].map(c=>c[0]+'ˑ')))
+  for(const c of nasalVowels)if(c!==c.normalize('NFD'))assert(![...local.values()].some(v=>v.has(c.normalize('NFD'))))
+  const upper=new Set('t͡s t͡sʰ t͡ʂ t͡ʂʰ t͡ɕ t͡ɕʰ t͡ʃ d͡ʒ d͡z d͡ʑ d͡ʐ'.split(' '))
+  const lower=new Set([...upper].map(c=>c.replace('͡','͜')))
+  for(const key of ['saicayin','secayin']){
+   assert.deepStrictEqual(local.get('shanglian'+key),upper)
+   assert.deepStrictEqual(local.get('xialian'+key),lower)
+   assert.deepStrictEqual(local.get(key),new Set([...upper,...lower,...'ʣʤʥʦʧʨ']))
+   assert.deepStrictEqual(local.get('qingchiyin'+key),new Set(['ʦ']))
+  }
+  const proper=local.get('zuijianzhenfenshu')
+  assert.deepStrictEqual(local.get('lvlizi'),new Set(['Al³⁺','Cl⁻']))
+  for(const [k,c] of Object.entries({lvyanglizi:'Al³⁺',lvyinlizi:'Cl⁻',eryanghuatan:'CO₂',shuifenzi:'H₂O',chengyishidefusancifang:'×10⁻³',qujiaoji:'∩',qubingji:'∪',cunzaiqieweiyi:'∃!'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  for(const c of local.get('shidemi'))assert(local.get('kexuejishufa').has('×'+c))
+  assert.deepStrictEqual(local.get('lizishi'),new Set([...local.get('yanglizi'),...local.get('yinlizi')]))
+  for(const [k,c] of Object.entries({pingfangmi:'㎡',pingfangmizuhe:'m²',gonglimeixiaoshi:'km/h',qianwashi:'kWh',haokemeisheng:'mg/L',weikemeisheng:'μg/L',haoanshi:'mAh',sheshiduzuhe:'°C',xpingfang:'x²',xdencifang:'xⁿ',shidefusancifang:'10⁻³',shidefushiercifang:'10⁻¹²'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
+  for(const [k,n] of Object.entries({zuhedanwei:75,zimumici:28,shidemi:36,kexuejishufa:36,huaxueshi:64}))assert.equal(local.get(k).size,n,k)
+  assert.equal(proper.size,45)
+  const values=new Set([...proper].map(c=>c.normalize('NFKC')))
+  assert.equal(values.size,45)
+  for(let b=2;b<=12;b++)for(let a=1;a<b;a++){
+   let reduced=true
+   for(let i=2;i<=a;i++)if(a%i===0&&b%i===0)reduced=false
+   assert.equal(values.has(a+'⁄'+b),reduced)
+  }
+  for(const [k,c] of Object.entries({erfenzhiyi:'½',qifenzhier:'²⁄₇',shierfenzhiwu:'⁵⁄₁₂',shierfenzhishiyi:'¹¹⁄₁₂'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
   for(const [k,c] of Object.entries({zuixiaohua:'🗕',zuidahua:'🗖',guanbichuangkou:'🗙',fangdaziti:'🗚',suoxiaoziti:'🗛',jianshu:'🖦',shangbingxiajiao:'⩆',shangjiaoxiabing:'⩇'}))assert.deepStrictEqual(local.get(k),new Set([c]),file+k)
   assert.deepStrictEqual(local.get('celiangjiaojiantou'),new Set('⦨⦩⦪⦫⦬⦭⦮⦯'))
   for(const line of read('资料/补充图标.txt').filter(Boolean)){
@@ -110,8 +174,9 @@ for(const [c,k] of Object.entries({'↷':'chongzuo','⏒':'yunlvshangchangxiadua
  const missing=[...unique].filter(([,ks])=>!ks.length).map(([c])=>c)
  const long=[...unique].filter(([,ks])=>!ks.some(k=>k.length<=10)).map(([c])=>c)
  assert(!long.length,'缺少十字母以内独占码 '+long.join(''))
- const base='αβγδεζηθικλμνξοπρστυφχψω',letters=base+base.toUpperCase(),extra='ςϐϑϒϕϖϰϱϴϵϜϝ'
+ const base='αβγδεζηθικλμνξοπρστυφχψω',letters=base+base.toUpperCase(),variants='ΆΈΉΊΌΎΏάέήίόύώΪΫϊϋΐΰ',extra='ςϐϑϒϕϖϰϱϴϵϜϝͰͱͲͳͶͷͿϳϏϗϘϙϚϛϞϟϠϡϹϲϷϸϺϻϽͻϾͼϿͽϓϔϼ'+variants
  for(const [k,cs] of Object.entries({
+  xlyybt:variants,xilayuanyinbianti:variants,
   xlzm:letters+extra,xilazimu:letters+extra,jcxlzm:letters,xlkz:extra,
   xiladaxie:base.toUpperCase(),xilaxiaoxie:base,
   guhanyubiaodian:'𖿢𖿣',xiaozier:'𖿲𖿳',yangqin:'𖿴𖿵𖿶',jiamingchongfufu:'〱〲〳〴〵',
@@ -172,7 +237,8 @@ const light=content.replace(/\n$/,'').split('\n').filter((line,i)=>{
  if(i<2)return true
  let [k,c]=line.split('\t')
  let core=cats.get(c).some(g=>['构字描述','康熙部首'].includes(g))
- return core||cats.get(c).includes('数学符号')||(!filtered.has(c)&&!cats.get(c).some(g=>['计算机制图','花体字母','拉丁扩展字母','炼金术符号'].includes(g)))
+ const nasal=all.has('bihuayuanyin\t'+c)
+ return core||nasal||cats.get(c).includes('数学符号')||(!filtered.has(c)&&!cats.get(c).some(g=>['计算机制图','花体字母','拉丁扩展字母','炼金术符号'].includes(g)))
 })
 fs.writeFileSync('预览/精简版.zip',zip.zipSync({'dictionary.txt':zip.strToU8(light.join('\n')+'\n')},{mtime:new Date(2026,0,1)}))
 const trial={kangxi:214,jg:5,bw:9,shenglvehao:null,pozhehao:null,shuminghao:null,zhongguoguoqi:null,xiangyouzoulu:null,huoshangzhixin:null,msansheng:null,daxiegama:null,pingfangmi:null}
@@ -201,6 +267,7 @@ fs.writeFileSync('预览/检查结果.tsv',['文件\t输出种数\t映射数',..
 
 
 require('./查询')(all,cats,read)
+require('./查询校验')()
 
 
 

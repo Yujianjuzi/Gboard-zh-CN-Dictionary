@@ -214,6 +214,15 @@ for(const [g,k] of [['上标','shangbiaozifu'],['下标','xiabiaozifu'],['带圈
 }
 require('./口语')({groups,Glossary,add,py})
 require('./补充图标')({groups,Glossary,add,py,data})
+require('./常用分数')({groups,Glossary,add,py})
+require('./科学组合')({groups,Glossary,add,py})
+require('./语言与编号')({groups,Glossary,add,py})
+require('./调值与标点')({groups,Glossary,add,py})
+require('./音标组合')({groups,Glossary,add,py})
+require('./拉丁与部首')({groups,Glossary,add,py})
+require('./修饰与希腊')({groups,Glossary,add,py})
+require('./语音扩展')({groups,Glossary,add,py})
+require('./拉丁扩展')({groups,Glossary,add,py,data})
 const out='预览/',save=(f,s)=>fs.writeFileSync(out+f,s)
 fs.mkdirSync(out,{recursive:true})
 let codes=new Set,rows=new Set,src=[],check=[]
@@ -243,7 +252,7 @@ save('名称对照.tsv',['字符\t码位\t中文检索词（含自动生成别�
 save('词条.tsv',src.join('\n'))
 save('表情待核.txt',missing.join('\n'))
 const dict=lines('ids/dictionary.txt').slice(0,2).join('\n')+'\n'+[...rows].join('\n')+'\n'
-for(let [k,n] of Object.entries({kangxi:214,bushou:214,kangxibushou:214,kxbs:214,jg:5,bw:9,ids:19,xq:0,kxnbs:0,xlzm:60,jcxlzm:48,xlkz:12})){
+for(let [k,n] of Object.entries({kangxi:214,bushou:214,kangxibushou:214,kxbs:214,jg:5,bw:9,ids:19,xq:0,kxnbs:0,xlzm:113,jcxlzm:48,xlkz:65})){
  if([...rows].filter(r=>r.split('\t')[0]===k).length!==n)throw Error(k)}
 for(let [g,m] of groups)for(let [c,ks] of m)if(g==='康熙部首'&&ks.size<5)throw Error(c)
 const index=new Map,reverse=new Map
@@ -277,7 +286,7 @@ console.log(core.length)
 
 const packs={
  '常用标点与图标':'成对符号 重复符号 标点符号 半角符号 全角符号 常用图标',
- '字母与音标':'拼音声调 希腊字母 国际音标 拉丁扩展字母',
+ '字母与音标':'拼音声调 希腊字母 希腊符号 科普特字母 国际音标 语音扩展 拉丁扩展字母',
  '棋牌与音乐':'中国象棋 国际象棋 麻将 多米诺骨牌 扑克牌 音乐符号',
  '数学与货币':'数学符号 货币符号 分数 计量单位',
  '数字与排版':'时间符号 组合汉字符号 数字编号 带圈数字 罗马数字 分数 上标 下标 成对符号 重复符号 标点符号 竖排标点 制表符号 方块元素',
