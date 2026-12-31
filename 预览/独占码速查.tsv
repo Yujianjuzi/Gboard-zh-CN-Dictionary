@@ -39,7 +39,7 @@
 ⼒	lierhua	
 ⼓	baobu	baoerhua
 ⼔	bierhua	
-⼕	fangerhua	
+⼕	fangerh	fangerhua
 ⼖	xierhua	
 ⼗	shierhua	
 ⼘	bubu	boerhua buerhua puerhua
@@ -57,43 +57,43 @@
 ⼤	da	dabu dasanhua daisanhua
 ⼥	nvbu	nvsanhua rusanhua
 ⼦	zisanhua	
-⼧	miansanhua	
+⼧	miansanh	miansanhua
 ⼨	cun	cunbu cunsanhua
 ⼩	xiaobu	xiaosanhua
-⼪	yousanhua	wangsanhua
+⼪	wangsanh	yousanhua wangsanhua
 ⼫	stbu	shitibu
-⼬	caosanhua	chesanhua
+⼬	chesanh	caosanhua chesanhua
 ⼭	sfbu	shanfengbu
 ⼮	sgbu	sanguaibu chuansanhua
 ⼯	gzbu	gongzuobu
 ⼰	zijibu	
-⼱	jinsanhua	
-⼲	gansanhua	
-⼳	yaosanhua	
+⼱	jinsanh	jinsanhua
+⼲	gansanh	gansanhua
+⼳	yaosanh	yaosanhua
 ⼴	guang	guangbu ansanhua guangsanhua
-⼵	yinsanhua	
+⼵	yinsanh	yinsanhua
 ⼶	nzdb	nongzidibu
 ⼷	yisanhua	
 ⼸	gjbu	gongjianbu
-⼹	xuesanhua	
-⼺	xiansanhua	
-⼻	chisanhua	
+⼹	jisanh	xuesanhua
+⼺	shansanh	xiansanhua
+⼻	chisanh	chisanhua
 ⼼	xinsihua	
 ⼽	gesihua	
 ⼾	husihua	
-⼿	shousihua	
+⼿	shousih	shousihua
 ⽀	zcbu	zhichibu
 ⽁	pusihua	
 ⽂	wenbu	wensihua
 ⽃	dousihua	
 ⽄	jinsihua	
-⽅	fangsihua	
+⽅	fangsih	fangsihua
 ⽆	mobu	mosihua
 ⽇	ribu	risihua
 ⽈	zybu	ziyuebu
 ⽉	ylbu	yueliangbu
 ⽊	musihua	
-⽋	qiansihua	
+⽋	qiansih	qiansihua
 ⽌	tzbu	tingzhibu
 ⽍	daisihua	
 ⽎	shusihua	
@@ -135,11 +135,11 @@
 ⽲	hebu	hewuhua
 ⽳	xuewuhua	
 ⽴	liwuhua	
-⽵	zhuliuhua	
+⽵	zhuliuh	zhuliuhua
 ⽶	damibu	
 ⽷	siliuhua	
 ⽸	fou	foubu fouliuhua
-⽹	wangliuhua	
+⽹	wangliuh	wangliuhua
 ⽺	yangbu	yangliuhua xiangliuhua
 ⽻	ymbu	yumaobu
 ⽼	laobu	laoliuhua
@@ -147,17 +147,17 @@
 ⽾	leibu	leiliuhua
 ⽿	edbu	erduobu
 ⾀	yuzibu	
-⾁	rouliuhua	
-⾂	chenliuhua	
+⾁	rouliuh	rouliuhua
+⾂	chenliuh	chenliuhua
 ⾃	ziliuhua	
-⾄	zhiliuhua	
-⾅	jiuliuhua	
+⾄	zhiliuh	zhiliuhua
+⾅	jiuliuh	jiuliuhua
 ⾆	shebu	sheliuhua
 ⾇	chuanzb	chuanzibu chuanliuhua
 ⾈	zhou	zhoubu zhouliuhua
 ⾉	genbu	genliuhua
 ⾊	se	sebu shai shaibu seliuhua shailiuhua
-⾋	caoliuhua	
+⾋	caoliuh	caoliuhua
 ⾌	huliuhua	
 ⾍	chong	chongbu chongliuhua
 ⾎	xiebu	xieliuhua xueliuhua
@@ -178,7 +178,7 @@
 ⾝	shenbu	shenqihua
 ⾞	jubu	juqihua cheqihua
 ⾟	xinqihua	
-⾠	chenqihua	
+⾠	chenqih	chenqihua
 ⾡	chuobu	chuoqihua
 ⾢	yiqihua	
 ⾣	youqihua	
@@ -193,31 +193,31 @@
 ⾬	yubahua	
 ⾭	qingbu	qingbahua
 ⾮	feibahua	
-⾯	mianjiuhua	
+⾯	mianjiuh	mianjiuhua
 ⾰	gejiuhua	jijiuhua
-⾱	weijiuhua	
-⾲	jiujiuhua	
-⾳	yinjiuhua	
+⾱	weijiuh	weijiuhua
+⾲	jiujiuh	jiujiuhua
+⾳	yinjiuh	yinjiuhua
 ⾴	yebu	yejiuhua
 ⾵	fengbu	fengjiuhua
-⾶	feijiuhua	
+⾶	feijiuh	feijiuhua
 ⾷	sijiuhua	yijiuhua shijiuhua
-⾸	shoujiuhua	
+⾸	shoujiuh	shoujiuhua
 ⾹	xzbu	xiangzibu xiangjiuhua
 ⾺	mashihua	
 ⾻	gushihua	
 ⾼	gao	gaobu gaoshihua
 ⾽	biao	biaobu biaoshihua
-⾾	doushihua	
+⾾	doushih	doushihua
 ⾿	changzb	changzibu changshihua
 ⿀	geshihua	lishihua
-⿁	guishihua	
-⿂	yushiyihua	
+⿁	guishih	guishihua
+⿂	yushiyih	yushiyihua
 ⿃	diao	diaobu niaobu diaoshiyihua niaoshiyihua
 ⿄	lsbu	lushuibu
 ⿅	mhlb	meihualubu
 ⿆	maibu	maishiyihua
-⿇	mashiyihua	
+⿇	mashiyih	mashiyihua
 ⿈	huangbu	huangshierhua
 ⿉	smib	shumibu shushierhua
 ⿊	heibu	heishierhua
@@ -226,8 +226,8 @@
 ⿍	dingbu	dingshisanhua
 ⿎	guzibu	gushisanhua
 ⿏	laosb	laoshubu shushisanhua
-⿐	bishisihua	
-⿑	qishisihua	zhaishisihua
+⿐	bishisih	bishisihua
+⿑	qishisih	qishisihua zhaishisihua
 ⿒	swhbs	chishiwuhua shiwuhuabushou
 ⿓	longbu	longshiliuhua
 ⿔	jun	junbu qiubu guishiliuhua junshiliuhua qiushiliuhua
@@ -2395,6 +2395,7 @@ t⁻¹	tdfym	tdefuyimi tdefuyicifang
 ⁻	sbjian	shangbiaojian shangbiaojianhao
 ⁼	sbdh	shangbiaodenghao
 𐞥	shangbiaoq	
+ⱽ	sbdxv	shangbiaodaxiev
 ₀	xbling	xiabiaoling
 ₁	xbyi	xiabiaoyi
 ₂	xbe	xiabiaoer
@@ -5134,6 +5135,36 @@ d͜ʐ	xlzjsscy	xialianzhuojuanshesecayin xialianzhuojuanshesaicayin
 ỽ	zgwesxxw	zhongguweiershixiaoxiewei
 Ỿ	dxdhuany	daxiedaihuany
 ỿ	xxdhuany	xiaoxiedaihuany
+Ⱡ	dxshl	daxieshuanghengl
+ⱡ	xxshl	xiaoxieshuanghengl
+Ɫ	dxdzblxl	daxiedaizhongbolangxianl
+Ᵽ	dxdhp	daxiedaihuap
+Ɽ	dxdwr	daxiedaiweir
+ⱥ	xxdha	xiaoxiedaihuaa
+ⱦ	xxdxht	xiaoxiedaixiehuat
+Ⱨ	dxdxsbh	daxiedaixiashenbuh
+ⱨ	xxdxsbh	xiaoxiedaixiashenbuh
+Ⱪ	dxdxsbk	daxiedaixiashenbuk
+ⱪ	xxdxsbk	xiaoxiedaixiashenbuk
+Ⱬ	dxdxsbz	daxiedaixiashenbuz
+ⱬ	xxdxsbz	xiaoxiedaixiashenbuz
+Ɑ	dxldaef	daxieladingaerfa
+Ɱ	daxdgm	daxiedaigoum
+Ɐ	dxxza	daxiexuanzhuana
+Ɒ	dxxzaef	daxiexuanzhuanaerfa
+ⱱ	xxdygv	xiaoxiedaiyougouv
+Ⱳ	dxdgw	daxiedaigouw
+ⱳ	xxdgw	xiaoxiedaigouw
+ⱴ	xxdjqv	xiaoxiedaijuanquv
+Ⱶ	dxbgh	daxiebangeh
+ⱶ	xxbgh	xiaoxiebangeh
+ⱷ	xxwwf	xiaoxiewuweifei
+ⱸ	xxdqke	xiaoxiedaiquekoue
+ⱹ	xxxzdwr	xiaoxiexuanzhuandaiweir
+ⱺ	xxnxqo	xiaoxieneixiaquano
+ⱻ	xxdxxze	xiaoxingdaxiexuanzhuane
+Ȿ	dxhws	daxiehuaweis
+Ɀ	dxhwz	daxiehuaweiz
 𝐀	ctdxa	cutidaxiea cudaxieladinga
 𝐁	ctdxb	cutidaxieb cudaxieladingb
 𝐂	ctdxc	cutidaxiec cudaxieladingc

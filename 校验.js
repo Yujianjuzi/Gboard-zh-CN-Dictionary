@@ -56,6 +56,12 @@ let outputs=new Set
   const levels=['˩','˨','˧','˦','˥']
   assert.deepStrictEqual(local.get('erweidiaozhi'),new Set(levels.flatMap(a=>levels.map(b=>a+b))))
   for(const [k,c] of Object.entries({dzsanwu:'˧˥',diaozhiwuyi:'˥˩',liandufu:'‿',songqifu:'ʰ',yinweixiexian:'//',shupailiudianshengluehao:'︙︙',shupailiudianshenglvehao:'︙︙'}))assert.deepStrictEqual(local.get(k),new Set([c]),k)
+  if(file==='PersonalDictionary.zip'){
+   const latinC=new Set(Array.from({length:32},(_,i)=>String.fromCodePoint(0x2c60+i)))
+   for(const k of ['ldkzc','ladingkuozhanc'])assert.deepStrictEqual(local.get(k),latinC)
+  }
+  const shortUnique=new Set([...local].filter(([k,v])=>k.length<=8&&v.size===1).map(([,v])=>[...v][0]))
+  for(const c of local.get('kangxi'))assert(shortUnique.has(c),c)
   const longVowels=new Set([...'iyɨʉɯuɪʏʊeøɘɵɤoəɛœɜɞʌɔæɐaɶɑɒ'].map(c=>c+'ː'))
   assert.deepStrictEqual(local.get('changyuanyin'),longVowels)
   const nasalVowels=new Set([...longVowels].map(c=>(c[0]+'\u0303').normalize('NFC')))

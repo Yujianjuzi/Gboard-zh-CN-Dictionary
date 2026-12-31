@@ -219,6 +219,7 @@ require('./科学组合')({groups,Glossary,add,py})
 require('./语言与编号')({groups,Glossary,add,py})
 require('./调值与标点')({groups,Glossary,add,py})
 require('./音标组合')({groups,Glossary,add,py})
+require('./拉丁与部首')({groups,Glossary,add,py})
 const out='预览/',save=(f,s)=>fs.writeFileSync(out+f,s)
 fs.mkdirSync(out,{recursive:true})
 let codes=new Set,rows=new Set,src=[],check=[]

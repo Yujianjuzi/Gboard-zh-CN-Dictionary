@@ -96,7 +96,7 @@
 2A00	2AFF	Supplemental Mathematical Operators	256	256	已覆盖全部已分配码位
 2B00	2BFF	Miscellaneous Symbols and Arrows	254	254	已覆盖全部已分配码位
 2C00	2C5F	Glagolitic	96	0	暂缓，其他文字系统
-2C60	2C7F	Latin Extended-C	32	1	部分收录
+2C60	2C7F	Latin Extended-C	32	32	已覆盖全部已分配码位
 2C80	2CFF	Coptic	123	0	暂缓，其他文字系统
 2D00	2D2F	Georgian Supplement	40	0	暂缓，其他文字系统
 2D30	2D7F	Tifinagh	59	0	暂缓，其他文字系统
